@@ -97,12 +97,46 @@
   {
    "type": "line",
    "line": 2,
-   "audio": "06_line3.mp3"
+   "audio": "06_line3.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      0.94
+     ],
+     [
+      1.7,
+      2.67
+     ],
+     [
+      3.6,
+      4.48
+     ]
+    ],
+    "meaning_at": 5.2
+   }
   },
   {
    "type": "line",
    "line": 3,
-   "audio": "07_line4.mp3"
+   "audio": "07_line4.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      0.84
+     ],
+     [
+      1.46,
+      2.51
+     ],
+     [
+      2.94,
+      3.35
+     ]
+    ],
+    "meaning_at": 3.94
+   }
   },
   {
    "type": "learn",
