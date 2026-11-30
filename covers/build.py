@@ -25,7 +25,7 @@ for name,f,t,(x,y,w,h),te,en,men,mte in cov:
 .mean .a{{font:800 40px/1.2 'Baloo Tammudu 2';color:#3b1c00}} .mean .b{{font:800 30px/1.3 'Baloo Tammudu 2';color:#B4462E;margin-top:6px}}
 .bot{{position:absolute;top:1590px;width:100%;text-align:center}} .pill{{display:inline-block;background:#D6336C;color:#fff;font:46px 'Luckiest Guy';padding:22px 50px 14px;border-radius:60px;border:5px solid #fff;box-shadow:0 8px 20px #0007}}
 </style></head><body><div class="bg"></div><div class="shade"></div>
-<div class="top">తెలుగు శ్లోకాలు · Slokas for Kids</div>
+<div class="top">తెలుగు శ్లోకాలు · Telugu Slokas</div>
 <div class="art"></div><div class="te">{html.escape(te)}</div><div class="en">{html.escape(en)}</div>
 <div class="mean"><div class="a">{html.escape(men)}</div><div class="b">{html.escape(mte)}</div></div>
 <div class="bot"><span class="pill">▶ SING ALONG!</span></div></body></html>'''
