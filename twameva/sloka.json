@@ -1,0 +1,334 @@
+{
+ "id": "twameva",
+ "character": "krishna",
+ "bg": "radial-gradient(circle at 50% 38%, #FFF8E1 0%, #FFD98A 28%, #7FA8E8 62%, #24306E 100%)",
+ "petal_color": "#FFE08A",
+ "title_top": "LET'S LEARN",
+ "title_main": "TWAMEVA!",
+ "title_te": "త్వమేవ మాతా చ పితా",
+ "hero_label": "MY EVERYTHING",
+ "lines": [
+  {
+   "te": "త్వమేవ మాతా చ పితా త్వమేవ",
+   "tr": "Twameva Mata Cha Pita Twameva",
+   "mean_te": "దేవుడా, నువ్వే నా అమ్మ, నువ్వే నా నాన్న",
+   "mean_en": "God, you are my mother and my father"
+  },
+  {
+   "te": "త్వమేవ బంధుశ్చ సఖా త్వమేవ",
+   "tr": "Twameva Bandhushcha Sakha Twameva",
+   "mean_te": "నువ్వే నా బంధువు, నువ్వే నా స్నేహితుడు",
+   "mean_en": "You are my family and my friend"
+  },
+  {
+   "te": "త్వమేవ విద్యా ద్రవిణం త్వమేవ",
+   "tr": "Twameva Vidya Dravinam Twameva",
+   "mean_te": "నువ్వే నా చదువు, నువ్వే నా సంపద",
+   "mean_en": "You are my learning and my wealth"
+  },
+  {
+   "te": "త్వమేవ సర్వం మమ దేవ దేవ",
+   "tr": "Twameva Sarvam Mama Deva Deva",
+   "mean_te": "ఓ దేవదేవా, నాకు అన్నీ నువ్వే",
+   "mean_en": "O God of gods, you are my everything"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3",
+   "fix": {
+    "words": [
+     [
+      0.03,
+      0.73
+     ],
+     [
+      1.33,
+      2.11
+     ],
+     [
+      2.48,
+      2.69
+     ],
+     [
+      3.38,
+      3.91
+     ],
+     [
+      4.64,
+      5.14
+     ]
+    ],
+    "meaning_at": 6.06
+   }
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3",
+   "fix": {
+    "words": [
+     [
+      0.03,
+      0.75
+     ],
+     [
+      1.23,
+      2.16
+     ],
+     [
+      2.63,
+      3.34
+     ],
+     [
+      3.81,
+      4.49
+     ]
+    ],
+    "meaning_at": 5.23
+   }
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3",
+   "fix": {
+    "words": [
+     [
+      0.03,
+      0.79
+     ],
+     [
+      1.44,
+      2.11
+     ],
+     [
+      2.76,
+      3.43
+     ],
+     [
+      4.06,
+      4.77
+     ]
+    ],
+    "meaning_at": 5.8
+   }
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3",
+   "fix": {
+    "words": [
+     [
+      0.16,
+      0.99
+     ],
+     [
+      1.41,
+      2.14
+     ],
+     [
+      2.83,
+      3.3
+     ],
+     [
+      3.35,
+      3.85
+     ],
+     [
+      3.9,
+      4.33
+     ]
+    ],
+    "meaning_at": 5.04
+   }
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "జై శ్రీ కృష్ణ!",
+   "caption_en": "JAI SHRI KRISHNA!"
+  }
+ ],
+ "word_timings": {
+  "10_sung.mp3": [
+   [
+    0.45,
+    1.33
+   ],
+   [
+    1.38,
+    1.95
+   ],
+   [
+    2.0,
+    2.27
+   ],
+   [
+    2.32,
+    2.89
+   ],
+   [
+    2.94,
+    4.1
+   ],
+   [
+    4.55,
+    5.45
+   ],
+   [
+    5.5,
+    6.39
+   ],
+   [
+    6.44,
+    7.02
+   ],
+   [
+    7.07,
+    8.25
+   ],
+   [
+    9.35,
+    10.26
+   ],
+   [
+    10.31,
+    10.9
+   ],
+   [
+    10.95,
+    11.85
+   ],
+   [
+    11.9,
+    13.1
+   ],
+   [
+    13.6,
+    14.55
+   ],
+   [
+    14.6,
+    15.21
+   ],
+   [
+    15.26,
+    15.87
+   ],
+   [
+    15.92,
+    16.54
+   ],
+   [
+    16.59,
+    17.4
+   ]
+  ],
+  "02_full.mp3": [
+   [
+    0.03,
+    1.23
+   ],
+   [
+    1.35,
+    2.11
+   ],
+   [
+    2.26,
+    2.34
+   ],
+   [
+    2.47,
+    2.72
+   ],
+   [
+    3.35,
+    4.21
+   ],
+   [
+    5.33,
+    6.2
+   ],
+   [
+    6.25,
+    7.21
+   ],
+   [
+    7.71,
+    8.45
+   ],
+   [
+    8.66,
+    9.59
+   ],
+   [
+    10.6,
+    11.4
+   ],
+   [
+    11.45,
+    12.2
+   ],
+   [
+    12.73,
+    13.37
+   ],
+   [
+    13.93,
+    14.74
+   ],
+   [
+    15.85,
+    16.6
+   ],
+   [
+    16.65,
+    17.35
+   ],
+   [
+    17.9,
+    18.3
+   ],
+   [
+    18.35,
+    18.8
+   ],
+   [
+    18.85,
+    19.24
+   ]
+  ]
+ }
+}
