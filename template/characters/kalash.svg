@@ -14,6 +14,7 @@
       <ellipse cx="300" cy="664" rx="232" ry="38" fill="none" stroke="#2E86DE" stroke-width="10" stroke-dasharray="2 22"/>
       <ellipse cx="300" cy="664" rx="196" ry="28" fill="none" stroke="#E63946" stroke-width="10" stroke-dasharray="2 20"/>
     </g>
+    <g id="headNod"><g id="head">
     <g id="armL"><path d="M148 420 Q90 400 80 340" fill="none" stroke-width="30"/><path d="M148 420 Q90 400 80 340" fill="none" stroke="#FFC93C" stroke-width="18"/><circle cx="80" cy="334" r="22" fill="#FFC93C"/></g>
     <g id="armR"><path d="M452 420 Q510 400 520 340" fill="none" stroke-width="30"/><path d="M452 420 Q510 400 520 340" fill="none" stroke="#FFC93C" stroke-width="18"/><circle cx="520" cy="334" r="22" fill="#FFC93C"/></g>
     <!-- the pot -->
@@ -45,7 +46,9 @@
       <ellipse cx="250" cy="400" rx="26" ry="30" fill="#fff"/><ellipse cx="350" cy="400" rx="26" ry="30" fill="#fff"/>
       <g id="pupils"><circle cx="254" cy="404" r="13" fill="#2B1407"/><circle cx="354" cy="404" r="13" fill="#2B1407"/><circle cx="258" cy="398" r="4" fill="#fff" stroke="none"/><circle cx="358" cy="398" r="4" fill="#fff" stroke="none"/></g>
       <ellipse cx="215" cy="448" rx="20" ry="11" fill="#FF8FB1" stroke="none" opacity=".7"/><ellipse cx="385" cy="448" rx="20" ry="11" fill="#FF8FB1" stroke="none" opacity=".7"/>
+      <g id="lids" data-o="300 368" stroke="none" fill="#F2B83A"><rect x="222" y="368" width="56" height="64"/><rect x="322" y="368" width="56" height="64"/></g>
       <path id="smile" d="M262 450 Q300 486 338 450" fill="#C2410C"/>
       <circle cx="300" cy="350" r="9" fill="#E63946"/>
     </g>
+    </g></g>
   </svg>
