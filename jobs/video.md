@@ -38,7 +38,7 @@ Write the scene plan from the meaning first (`RULES.md`, Content): one "we see X
 Every reel item carries `data.meta`: the YouTube title and description and the Instagram and Facebook captions, which the publisher posts as they are. Write the reel's `"post"` entry in `reels.json`, in the owner's caption style (see the guru and karpura entries):
 
 - `name`, `name_te`: the sloka's common name in English and Telugu.
-- `hook`: one line, 1 or 2 emojis that fit the deity, the sloka's best-known words, " – ", what it is "for Kids", one closing emoji. Example: "🙏✨ Guru Brahma Guru Vishnu – A Beautiful Sloka for Kids 🌸".
+- `hook`: one line, 1 or 2 emojis that fit the deity, the sloka's best-known words, " – ", what it is, one closing emoji. Don't write "for Kids": it narrows who Instagram shows the reel to. Example: "🙏✨ Guru Brahma Guru Vishnu – A Beautiful Sloka 🌸".
 - `blurb`: two warm sentences to parents: what it teaches the child, then "Let this … fill their hearts with …", ending in " ❤️🪔".
 - `blessing`: the deity's greeting, like "🙏 Jai Guru Deva!" or "🙏 Har Har Mahadev!".
 - `when`: when it is said, in English then Telugu.
