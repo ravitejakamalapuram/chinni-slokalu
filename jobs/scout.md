@@ -11,7 +11,7 @@ Suggest new sloka reel ideas and send them to the Inbox for approval. Nothing el
 5. For each, add an Inbox item:
    - `id` `sloka-idea-<short-slug>`, `type` `idea`, `status` `pending`, `title` `<Sloka name> (idea)`
    - `summary`: the sloka in Telugu script, then a 2-3 line simple meaning in English, then a 3-5 line scene plan: one picture-story action per line that a child who can't read still gets (see `RULES.md`, Content).
-   - `data`: `{"app":"Chinni Slokalu","icon":"🪔","group":"Ideas","sloka":"<slug>","text_te":"...","meaning":"...","scenes":["..."]}`
+   - `data`: `{"app":"Chinni Slokalu","icon":"🪔","group":"Ideas","sloka":"<slug>","text_te":"...","meaning":"...","scenes":["..."],"occasion":{"keys":["..."],"weekdays":["..."]}}`, `occasion` as in `RULES.md`, When it posts.
 6. Finish with one short line: which ideas were sent, or why none.
 
 ## Backlog (in order)
