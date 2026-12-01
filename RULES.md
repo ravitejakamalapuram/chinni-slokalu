@@ -14,9 +14,17 @@ These are the owner's decisions. Follow them on every reel; ask before breaking 
 
 ## Voices
 - Spoken parts: Gemini TTS. New reels use voice Achernar (owner, 2026-11-26); reels already voiced in Leda keep Leda, including their redos. Free quota is about 10 clips per model per day, resetting 1:30 PM IST, shared by every run: never make several reels in parallel.
-- Sung finale: ElevenLabs Music, one take (`generations_count` 1), checked before any retry; keep about 10k credits in reserve. When credits run out, use the free fallback: a chant in the reel's own spoken voice over a synthesized drone (`voice-tests/bgm.py`).
+- Every song must be very melodious (owner, 2026-12-01): a real tune a child hums back, not a flat chant. This holds for every sung part of every reel, now and later.
+- Sung finale: ElevenLabs Music, one take (`generations_count` 1), checked before any retry; keep about 10k credits in reserve. Prompt it as a song, not a chant: "a sweet, melodious Telugu devotional lullaby for children, Carnatic raga <Mohanam, Hamsadhwani, Kalyani or Shivaranjani, picked for the mood>, soft warm female voice singing clearly with gentle bhava, slow 70-85 BPM, veena, flute, tanpura and soft mridangam, each line sung twice with a small melodic variation, clear Sanskrit pronunciation", then the exact lyrics in Telugu script.
+- Check the take before using it: listen for a tune that rises and falls (not one note), every word of the sloka sung in order and clearly (have Gemini transcribe it and compare with `sloka.json`), and no noise or cut-off ending. One retry at most; say in the Inbox summary what was off.
+- When ElevenLabs credits are short, make the song in Gemini's "Create music" (owner's Pro account, Chrome on the Mac: a one-line style prompt like the one above plus a "Lyrics:" block, Vocals on) and check it the same way. The old chant-over-drone fallback (`voice-tests/bgm.py`) is no longer good enough for a new reel: if neither route gives a melodious take, put the idea back to `approved` and try the next day.
 - One voice per reel, never mixed. Reels already made with ElevenLabs Janaki stay as they are.
 - Never pay ElevenLabs for word timings; derive them from silence or Gemini.
+
+## When it posts
+
+- Every reel says which days matter for it: `occasion` in its `reels.json` entry and `data.occasion` on its Inbox item, `{"keys": [...], "weekdays": [...]}`. Keys are festival keys of the publisher's calendar (`howtohero-studio/publisher/festivals.json`, e.g. `hanuman-jayanti`, `maha-shivaratri`, `ekadashi`, `pradosham`, `vijayadashami`); weekdays are the deity's days (`mon` Shiva, `tue`/`sat` Hanuman, `thu` Guru/Dattatreya, `fri` Lakshmi/Devi, `sun` Surya). Use the sloka's real purpose: Shami sloka is said on Vijayadashami, Bilva for Shiva on Mondays, Pradosham and Shivaratri.
+- The publisher then posts it on its festival when that is within the "Festival window" (Inbox Settings, Chinni Slokalu; 7 days), else on its weekday this week, else in the normal queue. It never holds a reel longer than the window, so a Dasara sloka made in December just goes in the queue.
 
 ## Storage
 - Voice clips live in Drive `Chinni Slokalu/Sources`, listed in `sources.json`, never in git. Each reel's Inbox item `sloka-<id>` names its clips so the Inbox can hand them out.
