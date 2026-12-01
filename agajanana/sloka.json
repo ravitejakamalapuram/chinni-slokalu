@@ -1,0 +1,226 @@
+{
+ "id": "agajanana",
+ "character": "ganesha",
+ "bg": "radial-gradient(circle at 50% 38%, #FFF8E1 0%, #FFE0B2 30%, #FFB74D 62%, #8E3B1F 100%)",
+ "petal_color": "#FF8FB1",
+ "title_top": "LET'S LEARN",
+ "title_main": "AGAJANANA!",
+ "title_te": "అగజానన పద్మార్కం",
+ "hero_label": "VINAYAKA",
+ "lines": [
+  {
+   "te": "అగజానన పద్మార్కం",
+   "tr": "Agajanana Padmarkam",
+   "mean_te": "అమ్మ పార్వతి ముఖ కమలాన్ని వికసింపజేసే సూర్యుడు",
+   "mean_en": "The sun that makes Mother Parvati's lotus face bloom"
+  },
+  {
+   "te": "గజాననమ్ అహర్నిశమ్",
+   "tr": "Gajananam Aharnisham",
+   "mean_te": "ఏనుగు ముఖం గల స్వామిని, రాత్రింబవళ్ళు",
+   "mean_en": "The elephant-faced Lord, day and night"
+  },
+  {
+   "te": "అనేకదం తం భక్తానాం",
+   "tr": "Anekadam Tam Bhaktanam",
+   "mean_te": "భక్తులకు ఎన్నో వరాలు ఇచ్చే స్వామిని",
+   "mean_en": "Who gives his devotees many gifts"
+  },
+  {
+   "te": "ఏకదంతమ్ ఉపాస్మహే",
+   "tr": "Ekadantam Upasmahe",
+   "mean_te": "ఒక్క దంతం గల ఆ స్వామిని పూజిద్దాం",
+   "mean_en": "We pray to the one-tusked Lord"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      1.26
+     ],
+     [
+      2.24,
+      3.36
+     ]
+    ],
+    "meaning_at": 4.25
+   }
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      1.89
+     ],
+     [
+      2.89,
+      3.9
+     ]
+    ],
+    "meaning_at": 4.71
+   }
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      0.91
+     ],
+     [
+      1.62,
+      2.01
+     ],
+     [
+      2.68,
+      3.59
+     ]
+    ],
+    "meaning_at": 4.41
+   }
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      1.07
+     ],
+     [
+      1.86,
+      2.79
+     ]
+    ],
+    "meaning_at": 3.67
+   }
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "జై గణేశ!",
+   "caption_en": "JAI GANESHA!"
+  }
+ ],
+ "word_timings": {
+  "02_full.mp3": [
+   [
+    0.05,
+    1.3
+   ],
+   [
+    1.71,
+    3.03
+   ],
+   [
+    3.88,
+    5.26
+   ],
+   [
+    5.42,
+    6.64
+   ],
+   [
+    7.85,
+    9.49
+   ],
+   [
+    9.8,
+    10.34
+   ],
+   [
+    10.62,
+    11.73
+   ],
+   [
+    12.62,
+    13.98
+   ],
+   [
+    14.17,
+    15.87
+   ]
+  ],
+  "10_sung.mp3": [
+   [
+    4.15,
+    6.95
+   ],
+   [
+    7.65,
+    10.2
+   ],
+   [
+    11.2,
+    13.85
+   ],
+   [
+    13.95,
+    16.5
+   ],
+   [
+    17.7,
+    20.2
+   ],
+   [
+    20.5,
+    21.4
+   ],
+   [
+    21.9,
+    24.5
+   ],
+   [
+    25.1,
+    28.4
+   ],
+   [
+    28.6,
+    32.3
+   ]
+  ]
+ }
+}
