@@ -1,0 +1,236 @@
+{
+ "id": "shadananam",
+ "character": "kumara",
+ "bg": "radial-gradient(circle at 50% 38%, #FFF3E0 0%, #FFCCBC 30%, #F4511E 64%, #6A1B1B 100%)",
+ "petal_color": "#FF5C7A",
+ "title_top": "LET'S LEARN",
+ "title_main": "SHADANANAM!",
+ "title_te": "షడాననం",
+ "hero_label": "SUBRAHMANYA",
+ "lines": [
+  {
+   "te": "షడాననం కుంకుమ రక్తవర్ణం",
+   "tr": "Shadananam Kumkuma Raktavarnam",
+   "mean_te": "ఆరు ముఖాలు గల, కుంకుమ లాగా ఎర్రని స్వామి",
+   "mean_en": "The six-faced Lord, red like kumkum"
+  },
+  {
+   "te": "మహామతిం దివ్య మయూర వాహనమ్",
+   "tr": "Mahamatim Divya Mayura Vahanam",
+   "mean_te": "గొప్ప తెలివి గల, దివ్యమైన నెమలి మీద వచ్చే స్వామి",
+   "mean_en": "Most wise, riding the divine peacock"
+  },
+  {
+   "te": "రుద్రస్య సూనుం సురసైన్య నాథం",
+   "tr": "Rudrasya Sunum Surasainya Natham",
+   "mean_te": "శివుని కొడుకు, దేవతల సైన్యానికి నాయకుడు",
+   "mean_en": "Son of Shiva, leader of the gods' army"
+  },
+  {
+   "te": "గుహం సదాహం శరణం ప్రపద్యే",
+   "tr": "Guham Sadaham Sharanam Prapadye",
+   "mean_te": "ఆ గుహ స్వామినే నేను ఎప్పుడూ శరణు కోరుతాను",
+   "mean_en": "I always take refuge in Guha"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      1.04
+     ],
+     [
+      1.88,
+      2.52
+     ],
+     [
+      3.1,
+      4.16
+     ]
+    ],
+    "meaning_at": 4.89
+   }
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      1.26
+     ],
+     [
+      2.52,
+      3.26
+     ],
+     [
+      4.34,
+      5.18
+     ],
+     [
+      6.22,
+      7.0
+     ]
+    ],
+    "meaning_at": 7.96
+   }
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      1.05
+     ],
+     [
+      1.84,
+      2.82
+     ],
+     [
+      3.64,
+      4.86
+     ],
+     [
+      5.15,
+      6.35
+     ]
+    ],
+    "meaning_at": 7.19
+   }
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      0.9
+     ],
+     [
+      1.8,
+      3.3
+     ],
+     [
+      4.07,
+      4.99
+     ],
+     [
+      5.76,
+      6.77
+     ]
+    ],
+    "meaning_at": 7.6
+   }
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "హరోం హర!",
+   "caption_en": "HAROM HARA!"
+  }
+ ],
+ "word_timings": {
+  "10_sung.mp3": [
+   [
+    4.3,
+    5.8
+   ],
+   [
+    5.8,
+    6.9
+   ],
+   [
+    6.9,
+    8.5
+   ],
+   [
+    13.6,
+    15.07
+   ],
+   [
+    15.07,
+    15.8
+   ],
+   [
+    15.8,
+    16.9
+   ],
+   [
+    16.9,
+    18.0
+   ],
+   [
+    18.3,
+    19.4
+   ],
+   [
+    19.4,
+    20.1
+   ],
+   [
+    20.1,
+    21.6
+   ],
+   [
+    21.6,
+    22.3
+   ],
+   [
+    22.9,
+    23.7
+   ],
+   [
+    23.7,
+    24.8
+   ],
+   [
+    24.8,
+    26.0
+   ],
+   [
+    26.0,
+    27.1
+   ]
+  ]
+ }
+}
