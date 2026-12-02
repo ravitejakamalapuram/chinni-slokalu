@@ -1,6 +1,6 @@
 # Video job (daily 2:11 PM IST)
 
-Make at most ONE reel per run. Follow `README.md` and `RULES.md` in this repo. Render here in the cloud; never copy reels to the owner's Mac (no disk space).
+Make at most `reelsPerRun` reels per run, one at a time: the steps below make one reel, then start again at step 1 for the next (the owner's number on the Inbox card "Chinni Slokalu", Settings, Publishing rules: read it with `{"action":"settings"}`, `apps["Chinni Slokalu"].values.reelsPerRun`; 1 when the value is missing or the Inbox can't be reached; 0 means the job is paused: stop and say so). Follow `README.md` and `RULES.md` in this repo. Render here in the cloud; never copy reels to the owner's Mac (no disk space).
 
 ## 1. Pick and claim the work
 
@@ -8,7 +8,7 @@ In this order:
 
 a. A rejected redo: a `video` item of app "Chinni Slokalu" with status `rejected`, either `sloka-video-*` or `sloka-<reel id>` (see `RULES.md`, Redos). A rejected item is closed, so `claim` refuses it: first `update` it to status `building` with `ifVersion`, then `claim` it. Read `data.rejections`: fix the reasons dated after the item was last redone (normally just the newest one). Older reasons were fixed by earlier runs, so don't redo that work. A reason about pronunciation or the voice is a voice redo (`RULES.md`, Redos); a reason about the pictures is a visual redo.
 
-b. Otherwise an approved idea: `list` `type` `idea`, `status` `approved`, `"limit":1000`, keep only `data.app` "Chinni Slokalu". Take the one whose festival (`data.occasion.keys`, looked up in `howtohero-studio/publisher/festivals.json`, recurring keys like `ekadashi` and `pradosham` don't count) comes soonest within the next 21 days; if none has one, the one with `data.priority` set (lowest first, e.g. the owner's own list), else the oldest. A reel made just before its festival is the one that gets the views. `claim` it by `id`, then `update` it to status `building` with `ifVersion`. Don't use `claimNext`: it has no app filter and takes other apps' ideas. Use the idea's text, meaning, scene plan and any approval note.
+b. Otherwise an approved idea: `list` `type` `idea`, `status` `approved`, `"limit":1000`, keep only `data.app` "Chinni Slokalu". Take the one whose festival (`data.occasion.keys`, looked up in `howtohero-studio/publisher/festivals.json`, recurring keys like `ekadashi` and `pradosham` don't count) comes soonest within the next `buildAheadDays` days (the same Inbox card; 21 when missing or unreachable); if none has one, the one with `data.priority` set (lowest first, e.g. the owner's own list), else the oldest. A reel made just before its festival is the one that gets the views. `claim` it by `id`, then `update` it to status `building` with `ifVersion`. Don't use `claimNext`: it has no app filter and takes other apps' ideas. Use the idea's text, meaning, scene plan and any approval note.
 
 If neither exists, finish with one line saying nothing was approved.
 
