@@ -1308,5 +1308,55 @@
   "id": "1lZ45pZscJAn9KTMp8Q3gZRnG4Xmqqfpv",
   "sha256": "3c739e419335f4f13e600d9e6507485323c4b39d0ead9256a8bf7892f901443e",
   "size": 858706
+ },
+ "krishnaya/audio/01_intro.mp3": {
+  "id": "1_PMuGUEo1ma9kINokC2iD2dr6M7CeZRS",
+  "sha256": "1ff65fcc9604549ede04e973ec18abd3ca1a7accb17e94346e555eb11830d642",
+  "size": 251565
+ },
+ "krishnaya/audio/02_full.mp3": {
+  "id": "1mR6fA_nlJMllnEi2RRaHib7TZmGk3W0h",
+  "sha256": "69e9e5c844cf47b85f24ded876550ebaa9dce2df212b664a4baf4e0575fac0a0",
+  "size": 230061
+ },
+ "krishnaya/audio/03_learn.mp3": {
+  "id": "1yHwOSIMzqFKUIqzznwzrtpepSdMrGRBq",
+  "sha256": "e2691a9939d9635e9538b8131dfa6709121dc5fb604c97c4501601580d60b72a",
+  "size": 53037
+ },
+ "krishnaya/audio/04_line1.mp3": {
+  "id": "1ZDEjIKBeJY1BpXLbrP9ccYEXW270YqSq",
+  "sha256": "22c356df8478395f9d37a14356f4e4a9ceec814af22927836cc79bf13ba60d90",
+  "size": 127533
+ },
+ "krishnaya/audio/05_line2.mp3": {
+  "id": "1nQZLfdDD8QBhyX3T1d-jdol7Okt_EP21",
+  "sha256": "7eddca46288f81cca841c9cc67f7420dbb7ba1a4df20e44f5b3030f41ba4bf06",
+  "size": 123309
+ },
+ "krishnaya/audio/06_line3.mp3": {
+  "id": "1Qpj4Q3eNSQQN7dkPGedyL7uVpTRapjJN",
+  "sha256": "c780202705f23fd4c018d2bcb0e8700b251b3167af9a35a3ce887c954d9baeae",
+  "size": 137133
+ },
+ "krishnaya/audio/07_line4.mp3": {
+  "id": "1bErB5yMGjT_gXwYLpXf0LYnRCplbtoQk",
+  "sha256": "7405e5488b472b8baa8bde733fd09e5d6b320a0e7e29fd60baee517fc7af50c5",
+  "size": 143277
+ },
+ "krishnaya/audio/08_together.mp3": {
+  "id": "1I1E8Yiy9lMzCZCNdigW76ZKStK2mG1YN",
+  "sha256": "ae4884c9c9abe7ec81ee90acc265e8d9011cc4dfc0094a0869c1fc9ba9a65316",
+  "size": 47277
+ },
+ "krishnaya/audio/09_jai.mp3": {
+  "id": "1XRYsXudVKy7Hm2MxRycc81cTuXEAnqLC",
+  "sha256": "6d5c7a56e8b6d4b9eaca26c7059eec76ff96b0b71b4866ac65b8351caa339f10",
+  "size": 175149
+ },
+ "krishnaya/audio/10_sung.mp3": {
+  "id": "18LOjKU8bVi4iqtmlQmo_kbmSXkmEb7iE",
+  "sha256": "5e64739314ac39aedc9c7a48cdce44b6df5386381b62941544f6b12be1631865",
+  "size": 859282
  }
 }
