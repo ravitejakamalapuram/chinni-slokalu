@@ -1,6 +1,6 @@
 # Meaning Reels ("do you know what it means?")
 
-A short Reel (35 to 45 s) that sings one verse everyone has heard and shows, line by line, what it means. Owner pick of 3 Dec 2026: this format belongs to Chinni Slokalu, next to the long teaching reels. It copies the *look* of a format that works on Instagram; it never copies anyone's art, characters, audio or script.
+A short Reel (30 to 45 s) that sings one verse everyone has heard and shows, line by line, what it means. Owner pick of 3 Dec 2026: this format belongs to Chinni Slokalu, next to the long teaching reels. It copies the *look* of a format that works on Instagram; it never copies anyone's art, characters, audio or script.
 
 ## What makes the format work
 
@@ -45,7 +45,7 @@ Gemini web, "+ > More tools > Create music", Vocals on, a one-line style prompt 
 
 > A sweet, melodious Carnatic devotional song, raga Hamsadhwani, warm female voice singing clearly with gentle bhava, 96 BPM, veena, flute, tanpura and soft mridangam, each line sung once, clear Sanskrit pronunciation.
 
-Transcribe the take and check every word against the verse before using it. Then write each line's start and end time into `spec.json` (`from`, `to`; `sing` when the line is sung faster than it is shown).
+Transcribe the take and check every word against the verse before using it. Then write each line's start and end time into `spec.json` (`from`, `to`) and each word's sung start and end (`words`).
 
 ## Build
 
@@ -54,8 +54,8 @@ node meaning/render.js meaning/<id> out/<id>-meaning.mp4       # full render, ab
 node meaning/render.js meaning/<id> --still 1 6 20 38            # check frames first
 ```
 
-`meaning/<id>/spec.json` is the whole Reel: `audio` (file in the folder), `duration`, `title`, `hook` (`until`, `big`, `small`), `scene` (a `scene.js`, plus `characters`: names in `template/characters/`) or `scenes` (`img`, `from`, for Gemini images), `lines` (`from`, `to`, `verse`, `mean`, `en`, optional `labels` with `text`, `x`, `y`), `end` (`from`, `letters`, `hi`, `line1`, `ask`). Wrap a word in `*stars*` to colour it saffron. Art and the song stay out of git (`.gitignore`); they go to Drive `Chinni Slokalu/Sources` like the voice clips, and the finished Reel to `Chinni Slokalu/Reels`.
+`meaning/<id>/spec.json` is the whole Reel: `audio` (path relative to the reel folder; leave it out for a silent video), `duration`, `title`, `hook` (`until`, `big`, `small`), `scene` (a `scene.js`, plus `characters`: names in `template/characters/`) or `scenes` (`img`, `from`, for Gemini images), `lines` (`from`, `to`, `verse`, `mean`, `en`, optional `words`: one `[start, end]` per space-separated word of `verse`, else the fill runs evenly from `from` to `to`; optional `labels` with `text`, `x`, `y`), `end` (`from`, `line1`, `ask`). Wrap a word in `*stars*` to colour it saffron. Art and the song stay out of git (`.gitignore`); they go to Drive `Chinni Slokalu/Sources` like the voice clips, and the finished Reel to `Chinni Slokalu/Reels`.
 
 ## Checks before the Inbox card
 
-Every word of the sung take matches the verse; every line's text appears while it is sung; the meaning comes from a cited source (`story.md` in the folder, with the folk claims marked); the art shows what the line says; frames at the hook, the middle and the end card were looked at; 35 to 45 s.
+Every word of the sung take matches the verse; every line's text appears while it is sung; the meaning comes from a cited source (`story.md` in the folder, with the folk claims marked); the art shows what the line says; frames at the hook, the middle and the end card were looked at; 30 to 45 s.

@@ -1,6 +1,6 @@
 // Karpura Gauram, meaning Reel. One picture that grows line by line:
 // L1 camphor flame lit, Shiva glows white as camphor; L2 the snake king rises, the world (samsara) appears;
-// L3 a lotus blooms in his heart and spring flowers pop up; L4 Bhavani (Parvati) joins him, petals fall.
+// L3 a lotus blooms in his heart and flowers pop up; L4 Bhavani (Parvati) joins him, petals fall.
 function pre(svg, p) {   // give one character's ids a prefix so two characters can share the page
   return svg.replace(/id="([^"]+)"/g, `id="${p}-$1"`).replace(/url\(#([^)]+)\)/g, `url(#${p}-$1)`);
 }
@@ -60,7 +60,7 @@ async function buildScene(art, tl, S) {
   put('#durgaG', pre(S.svg.durga, 'du'), 610, 250, 400);
   $('#sh-seat').setAttribute('opacity', '0');   // the hill is his seat here
   $('#du-seat').setAttribute('opacity', '0');
-  // lotus petals and spring flowers
+  // lotus petals and flowers
   for (let k = 0; k < 8; k++) $('#petals').insertAdjacentHTML('beforeend', `<ellipse cx="540" cy="545" rx="14" ry="32" fill="${k % 2 ? '#F7A1BB' : '#FBC2D3'}" transform="rotate(${k * 45} 540 575)"/>`);
   const fl = [[230, 880], [330, 905], [430, 915], [650, 915], [760, 905], [860, 880], [180, 840], [900, 845], [560, 925]];
   fl.forEach(([x, y], k) => $('#springFlowers').insertAdjacentHTML('beforeend', `<g class="fl" transform="translate(${x} ${y})"><g class="fli">${[0, 72, 144, 216, 288].map(r => `<circle cx="0" cy="-12" r="9" fill="${['#F7A1BB', '#F6C343', '#FFFFFF'][k % 3]}" transform="rotate(${r})" stroke-width="3"/>`).join('')}<circle r="6" fill="#E8742A" stroke-width="3"/></g></g>`));
@@ -122,7 +122,7 @@ async function buildScene(art, tl, S) {
   A('#orbit', { r: 0 }, { r: 360 * 4, duration: 16, ease: 'none' }, L[1] + 0.3, 250, 400);
   tl.to(X('#sh-snakeHead'), { y: -28, duration: 0.3, yoyo: true, repeat: 3, ease: 'power1.inOut' }, L[1] + 3.6);
   tl.to('#sunGlow', { opacity: 1, duration: 1 }, L[1]);
-  // L3 sada vasantam hridayaravinde: lotus blooms in his heart, spring flowers, butterflies
+  // L3 sada vasantam hridayaravinde: lotus blooms in his heart, flowers, butterflies
   tl.to(cam, { s: 1.12, x: 0, y: -20, duration: 1.2, ease: 'power2.inOut' }, L[2] - 0.3);
   const lotus = X('#lotus', 540, 575);
   tl.fromTo('#lotus', { opacity: 0 }, { opacity: 1, duration: 0.3 }, L[2] + 0.4);

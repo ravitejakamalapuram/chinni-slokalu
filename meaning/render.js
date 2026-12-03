@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Render a "meaning" Reel: node meaning/render.js <reel dir> [out.mp4] [--still T ...]
+// Render a "meaning" Reel: node meaning/render.js <reel dir> [out.mp4] [--still T ...]   (--still goes last)
 // <reel dir>/spec.json gives the art scenes, the hook, the lines (verse, meaning, English) with times and the end card.
 const { chromium } = require('playwright');
 const { spawn } = require('child_process');
@@ -21,13 +21,16 @@ const fs = require('fs'), path = require('path'), url = require('url');
     for (const t of stills) fs.writeFileSync(path.join(dir, `still-${t.toFixed(1)}.jpg`), await shot(t));
     return b.close();
   }
-  const D = spec.duration, ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-',
-    '-ss', String(spec.audioStart || 0), '-i', path.join(dir, spec.audio), '-t', String(D),
-    '-af', `apad,afade=t=out:st=${D - 1.2}:d=1.2`, '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '20',
-    '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+  // No "audio": a silent video, for the Instagram hand-post route with a library recording.
+  const D = spec.duration, audio = spec.audio ? ['-ss', String(spec.audioStart || 0), '-i', path.join(dir, spec.audio)] : [];
+  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-i', '-', ...audio,
+    '-t', String(D), '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '20',
+    ...(spec.audio ? ['-af', `apad,afade=t=out:st=${D - 1.2}:d=1.2`, '-c:a', 'aac', '-b:a', '192k'] : ['-an']),
+    '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
   for (let k = 0; k < Math.round(D * fps); k++) {
     if (!ff.stdin.write(await shot(k / fps))) await new Promise(r => ff.stdin.once('drain', r));
   }
-  ff.stdin.end(); await new Promise(r => ff.on('close', r)); await b.close();
+  ff.stdin.end(); const code = await new Promise(r => ff.on('close', r)); await b.close();
+  if (code) { console.error('ffmpeg failed with code', code); process.exit(1); }
   console.log('wrote', out);
-})();
+})().catch(e => { console.error(e); process.exit(1); });

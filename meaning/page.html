@@ -53,7 +53,7 @@ async function setup(spec) {
 }
 function wordsFill(L, t) {
   const ws = L.verse.split(' ');
-  if (!L.words) { const p = clamp((t - L.from) / (L.to - L.from), 0, 1); return ws.map((_, i) => clamp(p * ws.length - i, 0, 1)); }
+  if (!L.words || L.words.length !== ws.length) { const p = clamp((t - L.from) / (L.to - L.from), 0, 1); return ws.map((_, i) => clamp(p * ws.length - i, 0, 1)); }
   return ws.map((_, i) => clamp((t - L.words[i][0]) / (L.words[i][1] - L.words[i][0]), 0, 1));
 }
 function render(t) {
@@ -64,10 +64,10 @@ function render(t) {
   }
   const hk = clamp((S.hook.until - t) / 0.4, 0, 1);
   $('#hook').style.opacity = hk; $('#head').style.opacity = 1 - hk;
-  const L = S.lines.filter(l => t >= l.from).pop(), blk = $('#block');
+  const li = S.lines.filter(l => t >= l.from).length - 1, L = S.lines[li], blk = $('#block');
   if (L && t < S.end.from) {
-    if (blk.dataset.cur !== L.verse) {
-      blk.dataset.cur = L.verse;
+    if (blk.dataset.cur !== String(li)) {
+      blk.dataset.cur = String(li);
       $('#verse').innerHTML = L.verse.split(' ').map(w => `<span class="w">${w}</span>`).join(' ');
       $('#mean').innerHTML = marks(L.mean); $('#en').innerHTML = marks(L.en);
       $('#labels').innerHTML = (L.labels||[]).map(b => `<div class="label" style="left:${b.x}px;top:${b.y}px">${b.text}</div>`).join('');
