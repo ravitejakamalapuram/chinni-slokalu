@@ -1,0 +1,86 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../template/assets/fonts/fonts.css">
+<script src="../template/assets/gsap.min.js"></script>
+<style>
+:root { --bg: #F4ECDC; --ink: #2E2118; --saf: #E8742A; --saf-soft: #F2C29B; --muted: #9A8B7C; }
+html,body { margin:0; background:var(--bg); }
+#stage { position:relative; width:1080px; height:1920px; overflow:hidden; background:var(--bg);
+  font-family:'Baloo Tammudu 2', sans-serif; font-weight:800; color:var(--ink); }
+.abs { position:absolute; left:0; width:1080px; text-align:center; }
+#art { top:330px; height:1080px; }
+#art > svg, #art > img { position:absolute; left:0; top:0; width:1080px; height:1080px; }
+#hook { top:120px; }
+#hook .big { font-size:96px; color:var(--saf); line-height:1.15; }
+#hook .small { font-size:58px; color:var(--ink); line-height:1.25; }
+#head { top:190px; font-size:42px; color:var(--ink); }
+#head span { display:inline-block; padding:0 26px 8px; border-bottom:5px solid var(--saf); }
+#block { top:1415px; padding:0 50px; box-sizing:border-box; }
+#verse { font-size:80px; line-height:1.2; }
+#verse .w { background-clip:text; -webkit-background-clip:text; color:transparent; }
+#mean { font-size:56px; line-height:1.28; margin-top:16px; }
+#en { font-size:38px; line-height:1.3; margin-top:12px; color:var(--muted); }
+.hi { color:var(--saf); }
+.label { position:absolute; font-size:36px; color:var(--saf); background:#FFF8EC; padding:4px 22px 0; border-radius:26px; border:4px solid var(--saf); white-space:nowrap; transform:translate(-50%,-50%); }
+#end { top:1420px; }
+#end .l1 { font-size:54px; line-height:1.3; padding:0 60px; }
+#end .ask { display:inline-block; margin-top:34px; font-size:46px; line-height:1.3; color:#fff; background:var(--saf); border-radius:44px; padding:22px 44px 14px; }
+</style></head>
+<body><div id="stage">
+  <div id="art" class="abs"></div>
+  <div id="labels"></div>
+  <div id="hook" class="abs"><div class="big"></div><div class="small"></div></div>
+  <div id="head" class="abs"><span></span></div>
+  <div id="block" class="abs"><div id="verse"></div><div id="mean"></div><div id="en"></div></div>
+  <div id="end" class="abs"><div class="l1"></div><div class="ask"></div></div>
+</div>
+<script>
+let S, TL;
+const $ = s => document.querySelector(s);
+const clamp = (x,a,b) => Math.max(a, Math.min(b, x));
+const marks = s => s.replace(/\*(.+?)\*/g, '<span class="hi">$1</span>');
+const load = src => new Promise((ok, no) => { const e = document.createElement('script'); e.src = src; e.onload = ok; e.onerror = no; document.head.appendChild(e); });
+async function setup(spec) {
+  S = spec;
+  $('#hook .big').textContent = S.hook.big; $('#hook .small').textContent = S.hook.small;
+  $('#head span').textContent = S.title;
+  $('#end .l1').innerHTML = marks(S.end.line1); $('#end .ask').textContent = S.end.ask;
+  TL = gsap.timeline({ paused: true });
+  if (S.scene) { await load(S.scene); await buildScene($('#art'), TL, S); }   // code-drawn scene (SVG + GSAP)
+  else $('#art').innerHTML = S.scenes.map((s,i) => `<img id="sc${i}" src="${s.img}">`).join('');
+  await Promise.all([...document.images].map(i => i.decode()));
+  await document.fonts.ready; return true;
+}
+function wordsFill(L, t) {
+  const ws = L.verse.split(' ');
+  if (!L.words) { const p = clamp((t - L.from) / (L.to - L.from), 0, 1); return ws.map((_, i) => clamp(p * ws.length - i, 0, 1)); }
+  return ws.map((_, i) => clamp((t - L.words[i][0]) / (L.words[i][1] - L.words[i][0]), 0, 1));
+}
+function render(t) {
+  if (S.scene) { TL.seek(t, false); if (window.sceneAfter) sceneAfter(); }
+  else {
+    const z = 1 + 0.08 * (t / S.duration);
+    S.scenes.forEach((s,i) => { const el = $('#sc'+i); el.style.opacity = i ? clamp((t - s.from) / 0.5, 0, 1) : 1; el.style.transform = `scale(${z})`; });
+  }
+  const hk = clamp((S.hook.until - t) / 0.4, 0, 1);
+  $('#hook').style.opacity = hk; $('#head').style.opacity = 1 - hk;
+  const L = S.lines.filter(l => t >= l.from).pop(), blk = $('#block');
+  if (L && t < S.end.from) {
+    if (blk.dataset.cur !== L.verse) {
+      blk.dataset.cur = L.verse;
+      $('#verse').innerHTML = L.verse.split(' ').map(w => `<span class="w">${w}</span>`).join(' ');
+      $('#mean').innerHTML = marks(L.mean); $('#en').innerHTML = marks(L.en);
+      $('#labels').innerHTML = (L.labels||[]).map(b => `<div class="label" style="left:${b.x}px;top:${b.y}px">${b.text}</div>`).join('');
+    }
+    const f = wordsFill(L, t);
+    document.querySelectorAll('#verse .w').forEach((w, i) => { const p = f[i] * 100; w.style.backgroundImage = `linear-gradient(90deg, var(--saf) ${p}%, var(--saf-soft) ${p}%)`; });
+    const a = clamp((t - L.from) / 0.3, 0, 1), next = S.lines[S.lines.indexOf(L) + 1], out = clamp(((next ? next.from : S.end.from) - t) / 0.25, 0, 1);
+    blk.style.opacity = Math.min(a, out);
+    blk.style.transform = `translateY(${(1 - a) * 30}px)`;
+    const la = clamp((t - L.from - 0.6) / 0.3, 0, 1) * out;
+    document.querySelectorAll('.label').forEach(e => { e.style.opacity = la; e.style.transform = `translate(-50%,-50%) scale(${0.6 + 0.4 * Math.min(1, la * 1.2)})`; });
+  } else { blk.style.opacity = 0; $('#labels').innerHTML = ''; blk.dataset.cur = ''; }
+  const e = clamp((t - S.end.from) / 0.5, 0, 1);
+  $('#end').style.opacity = e; $('#end').style.transform = `translateY(${(1 - e) * 40}px)`;
+}
+</script></body></html>
