@@ -1,0 +1,302 @@
+{
+ "id": "hanumate",
+ "character": "hanuman",
+ "bg": "radial-gradient(circle at 50% 38%, #FFE7B8 0%, #FFB36B 30%, #C8553D 64%, #4A1C2C 100%)",
+ "petal_color": "#FFD23F",
+ "title_top": "LET'S LEARN",
+ "title_main": "HANUMAN MANTRA!",
+ "title_te": "హనుమాన్ రక్షా మంత్రం",
+ "hero_label": "HANUMAN",
+ "lines": [
+  {
+   "te": "ఓం నమో హనుమతే రుద్రావతారాయ",
+   "tr": "Om Namo Hanumate Rudravataraya",
+   "mean_te": "శివుని అవతారమైన హనుమంతునికి నమస్కారం",
+   "mean_en": "Salutations to Hanuman, a form of Lord Shiva"
+  },
+  {
+   "te": "సర్వ శత్రు సంహారణాయ",
+   "tr": "Sarva Shatru Samharanaya",
+   "mean_te": "చెడునంతా తరిమికొట్టే వాడికి",
+   "mean_en": "Who drives away every enemy"
+  },
+  {
+   "te": "సర్వ రోగ హరాయ",
+   "tr": "Sarva Roga Haraya",
+   "mean_te": "అన్ని జబ్బులూ పోగొట్టే వాడికి",
+   "mean_en": "Who takes away every illness"
+  },
+  {
+   "te": "సర్వ వశీకరణాయ",
+   "tr": "Sarva Vashikaranaya",
+   "mean_te": "అందరి మనసులూ గెలిచే వాడికి",
+   "mean_en": "Who wins every heart"
+  },
+  {
+   "te": "రామదూతాయ స్వాహా",
+   "tr": "Ramadutaya Swaha",
+   "mean_te": "రాముని దూతకు మా నమస్కారం",
+   "mean_en": "To Rama's messenger, our prayer"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3",
+   "fix": {
+    "words": [
+     [
+      0.03,
+      0.51
+     ],
+     [
+      1.0,
+      1.55
+     ],
+     [
+      1.6,
+      2.74
+     ],
+     [
+      3.21,
+      4.74
+     ]
+    ],
+    "meaning_at": 5.61
+   }
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3",
+   "fix": {
+    "words": [
+     [
+      0.03,
+      0.72
+     ],
+     [
+      1.41,
+      2.14
+     ],
+     [
+      2.74,
+      4.18
+     ]
+    ],
+    "meaning_at": 4.96
+   }
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3",
+   "fix": {
+    "words": [
+     [
+      0.03,
+      0.72
+     ],
+     [
+      1.25,
+      1.97
+     ],
+     [
+      2.51,
+      3.31
+     ]
+    ],
+    "meaning_at": 4.53
+   }
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3",
+   "fix": {
+    "words": [
+     [
+      0.03,
+      0.6
+     ],
+     [
+      0.65,
+      2.0
+     ]
+    ],
+    "meaning_at": 3.18
+   }
+  },
+  {
+   "type": "line",
+   "line": 4,
+   "audio": "07b_line5.mp3",
+   "fix": {
+    "words": [
+     [
+      0.03,
+      1.44
+     ],
+     [
+      1.92,
+      2.75
+     ]
+    ],
+    "meaning_at": 4.14
+   }
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "జై హనుమాన్!",
+   "caption_en": "JAI HANUMAN!"
+  }
+ ],
+ "word_timings": {
+  "02_full.mp3": [
+   [
+    0.03,
+    0.4
+   ],
+   [
+    0.4,
+    0.8
+   ],
+   [
+    0.8,
+    1.5
+   ],
+   [
+    1.5,
+    2.53
+   ],
+   [
+    2.97,
+    3.4
+   ],
+   [
+    3.4,
+    3.85
+   ],
+   [
+    3.85,
+    4.95
+   ],
+   [
+    5.34,
+    5.77
+   ],
+   [
+    5.77,
+    6.2
+   ],
+   [
+    6.2,
+    6.85
+   ],
+   [
+    7.2,
+    7.56
+   ],
+   [
+    7.56,
+    8.65
+   ],
+   [
+    8.94,
+    10.08
+   ],
+   [
+    10.08,
+    10.54
+   ]
+  ],
+  "10_sung.mp3": [
+   [
+    0.03,
+    0.4
+   ],
+   [
+    0.4,
+    0.8
+   ],
+   [
+    0.8,
+    1.5
+   ],
+   [
+    1.5,
+    2.53
+   ],
+   [
+    2.97,
+    3.4
+   ],
+   [
+    3.4,
+    3.85
+   ],
+   [
+    3.85,
+    4.95
+   ],
+   [
+    5.34,
+    5.77
+   ],
+   [
+    5.77,
+    6.2
+   ],
+   [
+    6.2,
+    6.85
+   ],
+   [
+    7.2,
+    7.56
+   ],
+   [
+    7.56,
+    8.65
+   ],
+   [
+    8.94,
+    10.08
+   ],
+   [
+    10.08,
+    10.54
+   ]
+  ]
+ }
+}
