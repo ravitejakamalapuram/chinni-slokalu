@@ -1,0 +1,262 @@
+{
+ "id": "brahmanya",
+ "character": "krishna",
+ "bg": "radial-gradient(circle at 50% 38%, #FFF8E1 0%, #FFD98A 28%, #7FA8E8 62%, #24306E 100%)",
+ "petal_color": "#FFE08A",
+ "title_top": "LET'S LEARN",
+ "title_main": "NAMO BRAHMANYA!",
+ "title_te": "నమో బ్రహ్మణ్య దేవాయ",
+ "hero_label": "GOVINDA",
+ "lines": [
+  {
+   "te": "నమో బ్రహ్మణ్య దేవాయ",
+   "tr": "Namo Brahmanya Devaya",
+   "mean_te": "జ్ఞానానికి దేవుడైన స్వామికి నమస్కారం",
+   "mean_en": "Salutations to the Lord of all wisdom"
+  },
+  {
+   "te": "గో బ్రాహ్మణ హితాయ చ",
+   "tr": "Go Brahmana Hitaya Cha",
+   "mean_te": "ఆవులను, జ్ఞానులను కాపాడేవాడికి",
+   "mean_en": "Who takes care of cows and the wise"
+  },
+  {
+   "te": "జగద్ధితాయ కృష్ణాయ",
+   "tr": "Jagaddhitaya Krishnaya",
+   "mean_te": "లోకమంతటికీ మేలు చేసే కృష్ణునికి",
+   "mean_en": "To Krishna, who does good to the whole world"
+  },
+  {
+   "te": "గోవిందాయ నమో నమః",
+   "tr": "Govindaya Namo Namah",
+   "mean_te": "గోవిందునికి మళ్ళీ మళ్ళీ నమస్కారం",
+   "mean_en": "Salutations again and again to Govinda"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3",
+   "fix": {
+    "words": [
+     [
+      0.28,
+      0.75
+     ],
+     [
+      0.8,
+      1.72
+     ],
+     [
+      1.76,
+      2.25
+     ]
+    ],
+    "meaning_at": 3.02
+   }
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3",
+   "fix": {
+    "words": [
+     [
+      0.03,
+      0.55
+     ],
+     [
+      1.25,
+      1.99
+     ],
+     [
+      2.48,
+      3.15
+     ],
+     [
+      3.74,
+      3.96
+     ]
+    ],
+    "meaning_at": 4.86
+   }
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3",
+   "fix": {
+    "words": [
+     [
+      0.03,
+      1.21
+     ],
+     [
+      1.81,
+      2.6
+     ]
+    ],
+    "meaning_at": 3.67
+   }
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3",
+   "fix": {
+    "words": [
+     [
+      0.03,
+      1.12
+     ],
+     [
+      1.66,
+      2.25
+     ],
+     [
+      2.67,
+      3.29
+     ]
+    ],
+    "meaning_at": 4.12
+   }
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "జై శ్రీ కృష్ణ!",
+   "caption_en": "JAI SHRI KRISHNA!"
+  }
+ ],
+ "word_timings": {
+  "02_full.mp3": [
+   [
+    0.05,
+    0.5
+   ],
+   [
+    0.53,
+    1.21
+   ],
+   [
+    1.24,
+    1.93
+   ],
+   [
+    2.35,
+    2.55
+   ],
+   [
+    2.58,
+    3.24
+   ],
+   [
+    3.27,
+    3.93
+   ],
+   [
+    3.96,
+    4.16
+   ],
+   [
+    4.97,
+    6.13
+   ],
+   [
+    6.16,
+    6.85
+   ],
+   [
+    7.5,
+    8.4
+   ],
+   [
+    8.43,
+    8.87
+   ],
+   [
+    8.9,
+    9.34
+   ]
+  ],
+  "10_sung.mp3": [
+   [
+    1.0,
+    2.03
+   ],
+   [
+    2.08,
+    3.64
+   ],
+   [
+    3.69,
+    5.25
+   ],
+   [
+    9.85,
+    10.39
+   ],
+   [
+    10.44,
+    12.15
+   ],
+   [
+    12.2,
+    13.91
+   ],
+   [
+    13.96,
+    14.5
+   ],
+   [
+    19.56,
+    22.25
+   ],
+   [
+    22.3,
+    23.9
+   ],
+   [
+    29.26,
+    31.31
+   ],
+   [
+    31.36,
+    32.36
+   ],
+   [
+    32.41,
+    33.41
+   ]
+  ]
+ }
+}

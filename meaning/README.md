@@ -45,7 +45,7 @@ Gemini web, "+ > More tools > Create music", Vocals on, a one-line style prompt 
 
 > A sweet, melodious Carnatic devotional song, raga Hamsadhwani, warm female voice singing clearly with gentle bhava, 96 BPM, veena, flute, tanpura and soft mridangam, each line sung once, clear Sanskrit pronunciation.
 
-Transcribe the take and check every word against the verse before using it. Then write each line's start and end time into `spec.json` (`from`, `to`) and each word's sung start and end (`words`).
+Transcribe the take and check every word against the verse before using it. Transcribe the final cut too (Gemini API, `gemini-2.5-flash` with the audio inline, temperature 0): it should return the verse once, in order. Karpura Gauram redo, 5 Dec 2026: the owner rejected the first take (wrong grammar, one word spoken as two, wrong voice). Gemini Create music failed twice with a Devanagari lyrics block ("Audio Generation Failure") and worked at once with a short style line and Latin-letter lyrics (`Karpoora gauram karunaavataaram / ...`), sung in a new chat with the Music chip on; Latin lyrics gave the right Sanskrit words. The track came as a 100 s video file: cut the first sung pass (about 23 s to 64 s) into `<id>/song.mp3` with a fade in and a 2.6 s fade out, then time the lines from word timestamps. I cannot hear a take, so the Inbox summary asks the owner to listen for gaps inside long words. Then write each line's start and end time into `spec.json` (`from`, `to`) and each word's sung start and end (`words`).
 
 ## Build
 
