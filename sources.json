@@ -1408,5 +1408,10 @@
   "id": "1yVl0K0b_55lMvqBHUucGc5EaGtnryDoE",
   "sha256": "d7cbca9310c5a6eb186cbe2514442984580c29deebaa1e972b86f6a8cbc1df64",
   "size": 175917
+ },
+ "hanumate/audio/10_sung.mp3": {
+  "id": "1tz780Q5qNvoSSNlppkLo2t73KR-vsRMb",
+  "sha256": "a0eb5dd156eb1193906d3a6e442abaadd027d74a901e3aa01c3710d113d14c39",
+  "size": 1252040
  }
 }
