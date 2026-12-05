@@ -1413,5 +1413,60 @@
   "id": "1ku9smnKoxKkJew0apN4BLd8wqz05-ygJ",
   "sha256": "27ce576099f64f735dadacbc0781f6e13f5b4b6ed1358122f4ed56c18a9bf7be",
   "size": 997503
+ },
+ "hanumate/audio/01_intro.mp3": {
+  "id": "1h1k2vmNNTI3OoD46QAlpu0Mo4u1W6eu3",
+  "sha256": "a9e6a2183df2bd3f3c9292a0aad087ef15a56e5c512585e07d6c5fdfb684ffc2",
+  "size": 241581
+ },
+ "hanumate/audio/02_full.mp3": {
+  "id": "1CWdQNYVTnODJpk60bK7kf5A91txIh7mZ",
+  "sha256": "3503129442546986509962f7ada5a6fc48ecc8e472f77727ef046423aeb6c52b",
+  "size": 178221
+ },
+ "hanumate/audio/03_learn.mp3": {
+  "id": "1n1-0D6VL43PH02HwUEwm9pKVPynk2w3M",
+  "sha256": "6ed4cf14c4dd78d7d43c9fab273b8981915cea1bafcc004a030ea52e7b8091b1",
+  "size": 43053
+ },
+ "hanumate/audio/04_line1.mp3": {
+  "id": "1VCBscrXcdBcn7bZfN1m2aEKNLlJrqTCt",
+  "sha256": "584751263e699bbb94251961fc136ccb30d740a791e86c22fcf08f9fb3bfee77",
+  "size": 178605
+ },
+ "hanumate/audio/05_line2.mp3": {
+  "id": "1TYxeR6xqHMi4lTQGJMeJceRulGhSoeVN",
+  "sha256": "99b6b541f339e81582641119ee48f9aad517fb2648a18b2f71cee480e1c3415e",
+  "size": 142893
+ },
+ "hanumate/audio/06_line3.mp3": {
+  "id": "13dh2Gc5vo-GgxSQwzlWq40gXJkUI_M5o",
+  "sha256": "71f51e77b87aa9f8c87ea3fb49e8e92e66003a29cb3ae3d04674d0e697bfdcad",
+  "size": 132909
+ },
+ "hanumate/audio/07_line4.mp3": {
+  "id": "1OzCul_WKu706svTC9bB39wtJ5OyvIsrK",
+  "sha256": "38e3763312016912d3c9b5eb34cbbbfd691df13bdfdad9d96a7a9322de13f141",
+  "size": 118317
+ },
+ "hanumate/audio/07b_line5.mp3": {
+  "id": "1t-nSnV6FH0Iax_H-QhFbgU6lWXTZvf3U",
+  "sha256": "27c7b1a66c3758517401781dc71794ead87206428788e511c18f9b9cbf14dc5f",
+  "size": 153261
+ },
+ "hanumate/audio/08_together.mp3": {
+  "id": "1Tisl_ueFlLlCv2lut2izzp_m_gtt0k3o",
+  "sha256": "c68739002a934a413d7d8a8b1e222baf799b859c103c48bfe07c0a04672e2429",
+  "size": 36141
+ },
+ "hanumate/audio/09_jai.mp3": {
+  "id": "1yVl0K0b_55lMvqBHUucGc5EaGtnryDoE",
+  "sha256": "d7cbca9310c5a6eb186cbe2514442984580c29deebaa1e972b86f6a8cbc1df64",
+  "size": 175917
+ },
+ "hanumate/audio/10_sung.mp3": {
+  "id": "1tz780Q5qNvoSSNlppkLo2t73KR-vsRMb",
+  "sha256": "a0eb5dd156eb1193906d3a6e442abaadd027d74a901e3aa01c3710d113d14c39",
+  "size": 1252040
  }
 }
