@@ -97,14 +97,14 @@ const SC = (() => {
     tl.set('#sc2', { opacity: 1 }, a); tl.set(['#t2roar', '#t2mc', '#t2tx', '#t2h'], { opacity: 0 }, a);
     tl.set('#t2kg', { x: 0, y: 0, scale: 1, rotation: 0 }, a); tl.set('#t2kw', { x: 0, y: 0 }, a); tl.set('#t2n', { y: 0 }, a);
     face(tl, 't2g', 'op', a); face(tl, 't2k', 'sd', a); face(tl, 't2nn', 'sm', a); armsDown(tl, 't2k', a);
-    tl.set('#t2g-aR', { rotation: -120, transformOrigin: '10% 5%' }, a); tl.set('#t2g-aR', { opacity: 1 }, a);
+    tl.set('#t2g-aR', { rotation: -120, transformOrigin: '10% 5%' }, a); tl.set('#t2g-aR .held', { opacity: 1 }, a);
     // the king shakes his raised mace at the boy
     tl.fromTo('#t2g-aR', { rotation: -120 }, { rotation: -100, transformOrigin: '10% 5%', duration: 0.3, yoyo: true, repeat: rep(r - a, 0.3), immediateRender: false }, a);
     // Narasimha roars: the king drops his mace and shrinks back
     face(tl, 't2nn', 'op', r);
     tl.fromTo('#t2roar', { opacity: 0, x: 40 }, { opacity: 1, x: -40, duration: 0.25, yoyo: true, repeat: 3, immediateRender: false }, r);
     tl.to('#t2n', { y: -14, duration: 0.15, yoyo: true, repeat: 3 }, r);
-    tl.set('#t2g-aR', { rotation: 0 }, r + 0.3); tl.set('#t2g-aR', { opacity: 0 }, r + 0.3);
+    tl.set('#t2g-aR', { rotation: 0 }, r + 0.3); tl.set('#t2g-aR .held', { opacity: 0 }, r + 0.3);
     tl.fromTo('#t2mc', { opacity: 0 }, { opacity: 1, duration: 0.1, immediateRender: false }, r + 0.3);
     face(tl, 't2g', 'sd', r + 0.3);
     tl.to('#t2kg', { x: -90, scale: 0.75, rotation: -8, transformOrigin: '50% 100%', duration: 0.7, ease: 'power2.out' }, r + 0.35);
