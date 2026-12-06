@@ -1468,5 +1468,55 @@
   "id": "1tz780Q5qNvoSSNlppkLo2t73KR-vsRMb",
   "sha256": "a0eb5dd156eb1193906d3a6e442abaadd027d74a901e3aa01c3710d113d14c39",
   "size": 1252040
+ },
+ "ugram/audio/01_intro.mp3": {
+  "id": "1g7RDIGKp4bY34DppLWPul5G6ixN57dob",
+  "sha256": "4e836f23a337a1f486a0bfb4cb8b21ee019f3240de0311cbcda7cd6d6376bc1b",
+  "size": 217005
+ },
+ "ugram/audio/02_full.mp3": {
+  "id": "1UQ3wFdX4YTL3eCMkExJDocwYoPXeOPGN",
+  "sha256": "9ee9afb72b4a7bc7c89b63bcefa2b4c9b35ffb6b0e26d82acd990280a705e93a",
+  "size": 217773
+ },
+ "ugram/audio/04_line1.mp3": {
+  "id": "1T0adyHW1Vt0HIZXbw2qIMs-OW1BcdJJo",
+  "sha256": "076c9a388508d0c38b804941316156a0cc947bdd5cd4bc28b6e0e7836b80a362",
+  "size": 146349
+ },
+ "ugram/audio/05_line2.mp3": {
+  "id": "1QqdCjJxZaTgbOJ7RczlMVkZFeTa_q2M6",
+  "sha256": "d7468005e2d411337f9a2aa6fa26654c464af59aaaff411ee1eeb9886a9558c7",
+  "size": 144045
+ },
+ "ugram/audio/06_line3.mp3": {
+  "id": "1W0T4ikkd2Mem5FNqdONG2zW7Z6CCgL2D",
+  "sha256": "d784e25c8af7d800fc2778470a8116c7a7901e14ecec195b1ca56d04d08061ca",
+  "size": 162477
+ },
+ "ugram/audio/07_line4.mp3": {
+  "id": "1C0s4j3Ob9d-SvfOC5IGAdyovvuX76OU5",
+  "sha256": "5adc407769983225a96f58e5f770cb77274a2b9c3124c9416d8c2faa90cb2c98",
+  "size": 142125
+ },
+ "ugram/audio/09_jai.mp3": {
+  "id": "1rMsaGBuConk7KF8P4HH4Tg8NeN64lYnv",
+  "sha256": "49229fe9d1b5dfeb0192d2f7c4a709716b0dbe35456f3e453febac87df92a1fb",
+  "size": 190893
+ },
+ "ugram/audio/10_sung.mp3": {
+  "id": "1ei4_JhKEnFq79_jLmmMU8JzFmUxyyQvd",
+  "sha256": "e52a4fdbbb7bbdc46916d0130606ffab89c6a4f9ff2bd2b7ecec920cb584b3f4",
+  "size": 882322
+ },
+ "ugram/audio/03_learn.mp3": {
+  "id": "1rQehz78eXfkM-Hok1gjElgkZrna01KZk",
+  "sha256": "e2691a9939d9635e9538b8131dfa6709121dc5fb604c97c4501601580d60b72a",
+  "size": 53037
+ },
+ "ugram/audio/08_together.mp3": {
+  "id": "17E0xaGaf_Y1BD7S6nU4g8Zx39xbp_rbx",
+  "sha256": "ae4884c9c9abe7ec81ee90acc265e8d9011cc4dfc0094a0869c1fc9ba9a65316",
+  "size": 47277
  }
 }
