@@ -25,6 +25,8 @@ Owner ask of 3 Dec 2026: make it with free tools only. The scene is drawn and an
 - Match the verse, not habit: the verse says camphor-white, so Shiva is drawn white here, not blue.
 - Fade out anything that would cross a face before the next character arrives.
 
+FYI (optional): the skill `reel-animation-effects` has tested recipes for camera push-ins, the karaoke caption pill, squash-and-stretch with anticipation, onion-skin arcs, light pools and whip-pan cuts. Load it when a scene needs more life than a bob and a push-in; keep the cute look and the three text tiers below.
+
 ## Look: Gemini images (optional)
 
 Art comes from Gemini web, made from words alone: no reference images from other creators. Put the **subject first** and the style after it (with the style first, Gemini dropped the deity, 3 Dec 2026). Ask for "flat 2D vector sticker", or it drifts to a painted picture with a full sky.
