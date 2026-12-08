@@ -99,8 +99,8 @@ const SC = (() => {
     for (let i = 0; i < 8; i++) tl.fromTo(`#t1d${i}`, { opacity: 0, x: 0, y: 0 }, { opacity: 0.9, x: 60 + i * 25, y: -40 - (i % 3) * 30, duration: 1.2, ease: 'power1.out', immediateRender: false }, r + 0.7 + i * 0.05);
     for (let i = 0; i < 8; i++) tl.to(`#t1d${i}`, { opacity: 0, duration: 0.5 }, r + 1.9);
     // the girl smiles and walks on towards the tree
-    face(tl, 't1k', 'sm', r + 1.2);
-    tl.to('#t1kw', { x: 300, duration: 1.6, ease: 'sine.inOut' }, r + 1.3);
+    face(tl, 't1k', 'sm', r + 0.8);
+    tl.to('#t1kw', { x: 300, duration: 1.2, ease: 'sine.inOut' }, r + 0.9);
     pop(tl, 't1s', 3, r + 1);
     tl.fromTo('#t1tx', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, ease: 'back.out(2)', immediateRender: false }, r + 1.2);
   };
@@ -161,7 +161,7 @@ const SC = (() => {
     const r = when(a, m, b);
     tl.set('#sc3', { opacity: 1 }, a); reset(tl, ['#t3tx', '#t3h', '#t3tg', '#t3tgl'], a);
     tl.set('#t3rw', { x: -80, rotation: 0 }, a); tl.set(['#t3c0', '#t3c1'], { x: 0 }, a);
-    for (let i = 0; i < 8; i++) tl.set(`#t3f${i}`, { opacity: 0, x: 0, y: 0 }, a);
+    for (let i = 0; i < 8; i++) tl.set(`#t3f${i}`, { opacity: 0, x: 0, y: 0, rotation: 0 }, a);
     face(tl, 't3r', 'sm', a); armsDown(tl, 't3r', a);
     for (let i = 0; i < 2; i++) { face(tl, 't3k' + i, 'sm', a); armsDown(tl, 't3k' + i, a); }
     // Rama walks up to the tree, folds his hands and bows
@@ -170,13 +170,13 @@ const SC = (() => {
     tl.to('#t3rw', { rotation: 8, transformOrigin: '50% 100%', duration: 0.4 }, r - 0.4);
     // the tree glows and showers golden leaves on the children
     glow(tl, 't3t', r);
-    for (let i = 0; i < 8; i++) tl.fromTo(`#t3f${i}`, { opacity: 0, x: 0, y: 0 }, { opacity: 1, x: 260 + (i % 4) * 30, y: 180, rotation: 200, transformOrigin: '50% 50%', duration: 1.4, ease: 'sine.in', immediateRender: false }, r + 0.3 + i * 0.08);
+    for (let i = 0; i < 8; i++) tl.fromTo(`#t3f${i}`, { opacity: 0, x: 0, y: 0, rotation: 0 }, { opacity: 1, x: 260 + (i % 4) * 30, y: 180, rotation: 200, transformOrigin: '50% 50%', duration: 1.0, ease: 'sine.in', immediateRender: false }, r + 0.2 + i * 0.05);
     for (let i = 0; i < 2; i++) { tl.to(`#t3k${i}-aR`, { rotation: -120, transformOrigin: '20% 5%', duration: 0.3 }, r + 0.6); tl.to(`#t3k${i}-aL`, { rotation: 120, transformOrigin: '80% 5%', duration: 0.3 }, r + 0.6); face(tl, 't3k' + i, 'op', r + 0.8); }
     // the children share the gold leaves and hug
-    for (let i = 0; i < 8; i++) tl.to(`#t3f${i}`, { opacity: 0, duration: 0.3 }, r + 1.8);
-    for (let i = 0; i < 2; i++) { armsDown(tl, 't3k' + i, r + 1.9); face(tl, 't3k' + i, 'sm', r + 1.9); }
-    tl.to('#t3c0', { x: 55, duration: 0.4 }, r + 1.9); tl.to('#t3c1', { x: -55, duration: 0.4 }, r + 1.9);
-    tl.fromTo('#t3h', { opacity: 0, scale: 0 }, { opacity: 1, scale: 1.3, transformOrigin: '50% 50%', duration: 0.4, ease: 'back.out(3)', immediateRender: false }, r + 2.2);
+    for (let i = 0; i < 8; i++) tl.to(`#t3f${i}`, { opacity: 0, duration: 0.2 }, r + 1.6);
+    for (let i = 0; i < 2; i++) { armsDown(tl, 't3k' + i, r + 1.6); face(tl, 't3k' + i, 'sm', r + 1.6); }
+    tl.to('#t3c0', { x: 55, duration: 0.3 }, r + 1.6); tl.to('#t3c1', { x: -55, duration: 0.3 }, r + 1.6);
+    tl.fromTo('#t3h', { opacity: 0, scale: 0 }, { opacity: 1, scale: 1.3, transformOrigin: '50% 50%', duration: 0.4, ease: 'back.out(3)', immediateRender: false }, r + 1.75);
     tl.to('#t3rw', { rotation: 0, duration: 0.3 }, r + 1.2);
     tl.fromTo('#t3tx', { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4, ease: 'back.out(2)', immediateRender: false }, r + 1.2);
   };
