@@ -1,0 +1,17 @@
+const SC=[];
+SC[0]=function(){sky(['#1a2a5a','#6a7ab0','#f0b0a0','#ffe4c0']);orb(200,620,60,'#fff3c4','#ffcf8a');snowpeaks(930,'#8a9ac0','#ffffff',5);snowpeaks(1010,'#5a6a90','#e8f0ff',9);
+ ridge(6,1000,80,'#2a3a50',1,1);for(let i=0;i<7;i++)pine(i*170-10,1090+(i%3)*30,1.5+(i%2)*.4,'#0e2a22');ground(1120,'#4a5a50','#1a2420');
+ hillTemple(640,1130,1.15,{wall:'#e8a040'});water(1190,'#6a9ab0','#1a3a50','#e0f4ff',5);mist(980,'#ffffff',.3,3);
+ yatri(300,1200,.9);yatri(400,1215,.8);yatri(860,1205,.85);birds(5,320,31);diyas(8,41)};
+SC[1]=function(){sky(['#2a1a4a','#c04a6a','#ff8a4a','#ffd49a']);orb(540,860,80,'#fff0b0','#ff8a3a');water(900,'#e8907a','#2a2a5a','#ffd9a0',8);glint(540,940,420,'#ffe0a0');
+ ground(1130,'#e8d0a0','#a08a5a');rekha(300,1140,1.4,{wall:'#e8d0a8',trim:'#fff3c4'});
+ const fl=E('path',{d:'M0 0L90 22L0 44Z',fill:'#ff6a1f'});A().push(l=>fl.setAttribute('transform',`translate(318 ${1140-1.4*420}) skewY(${Math.sin(l*5)*8})`));
+ boat(780,1010,.9,'#3a2a1e',true);palm(950,1150,1.1);palm(90,1170,.9);yatri(620,1230,.9);birds(6,320,33);diyas(10,42)};
+SC[2]=function(){sky(['#1a1a50','#a04a8a','#ff8a6a','#ffd49a']);orb(780,820,80,'#fff3c4','#ff9a4a');water(860,'#e8907a','#2a3a6a','#ffd9a0',8);glint(780,900,380,'#ffe0a0');
+ ground(1110,'#ecd9a8','#b09a68');rekha(330,1130,1.6,{wall:'#d9a064',trim:'#ffe9b0'});
+ const ch=G();E('rect',{x:640,y:1060,width:200,height:60,fill:'#b8452a',stroke:'#ffd27a','stroke-width':3},ch);E('path',{d:'M630 1060L740 960L850 1060Z',fill:'#e8b838'},ch);E('circle',{cx:690,cy:1130,r:34,fill:'#5a2a12',stroke:'#ffd27a','stroke-width':5},ch);E('circle',{cx:800,cy:1130,r:34,fill:'#5a2a12',stroke:'#ffd27a','stroke-width':5},ch);A().push(l=>ch.setAttribute('transform',`translate(${Math.sin(l*1.5)*8} 0)`));
+ palm(80,1150,1.1);palm(960,1170,.9);yatri(520,1230,.9);yatri(600,1240,.8);birds(6,320,35);diyas(10,43)};
+SC[3]=function(){sky(['#06304a','#1a7a8a','#6ac8b8','#f0e0a0']);orb(840,640,60,'#fff3c4','#ffe08a');water(820,'#4ac0c8','#0a3a5a','#e0ffff',8);glint(840,860,300,'#fff0c0');
+ for(let i=0;i<14;i++)E('rect',{x:60+i*52,y:870,width:36,height:10,fill:'#c8c0b0'});E('rect',{x:60,y:858,width:730,height:6,fill:'#8a8070'});
+ ground(1100,'#e8d9a8','#a89a6a');gopuram(300,1110,1.25,7,{wall:'#d9553a',trim:'#ffe0a0'});palm(880,1130,1.1);palm(980,1140,.8);
+ lingam(660,1210,.6,{glow:'#ffcf8a'});yatri(500,1230,.9);birds(6,320,37);diyas(10,44)};
