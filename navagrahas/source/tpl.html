@@ -1,0 +1,159 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:TE;font-weight:700;src:url(fonts/noto-sans-telugu-telugu-700-normal.woff2)}
+@font-face{font-family:TE;font-weight:400;src:url(fonts/noto-sans-telugu-telugu-400-normal.woff2)}
+html,body{margin:0;background:#000}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:TE,'DejaVu Sans',sans-serif;color:#fff}
+.abs{position:absolute;left:0;width:1080px;text-align:center;box-sizing:border-box;padding:0 60px}
+.en{font-family:'DejaVu Sans',sans-serif}
+#panel{position:absolute;left:0;top:1210px;width:1080px;height:710px;background:linear-gradient(180deg,rgba(5,4,12,0) 0%,rgba(5,4,12,.9) 20%,#05040c 100%)}
+#num{top:1262px;font-size:30px;color:#ffd98a;letter-spacing:5px}
+#nm{top:1296px;font-size:104px;font-weight:700;text-shadow:0 4px 24px #000;line-height:1.15}
+#en{top:1432px;font-size:34px;letter-spacing:6px;color:#ffd98a}
+#tp{top:1486px;font-size:50px;font-weight:700;color:#ffe3a8}
+#tpe{top:1552px;font-size:30px;color:#f3e3d0}
+#mt{top:1600px;font-size:40px;color:#fff}
+#rm{top:1664px;font-size:36px;color:#ffd98a;line-height:1.25}
+#rme{top:1752px;font-size:26px;color:#d8c7b0}
+#hk1{top:1290px;font-size:132px;font-weight:700;text-shadow:0 4px 24px #000;line-height:1.1}
+#hk2{top:1450px;font-size:92px;font-weight:700;color:#ffd98a;text-shadow:0 4px 24px #000;line-height:1.1}
+#hk3{top:1585px;font-size:46px;color:#ffe3a8}
+#hk4{top:1660px;font-size:30px;letter-spacing:6px;color:#f3e3d0}
+#ttl{top:70px;font-size:26px;letter-spacing:9px;color:#ffd98a;text-align:left;padding-left:60px}
+</style></head><body><div id="st">
+<svg id="sv" width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0"></svg>
+<div id="panel"></div><div id="ttl" class="abs en">9 NAVAGRAHAS</div>
+<div id="hk1" class="abs"></div><div id="hk2" class="abs"></div><div id="hk3" class="abs"></div><div id="hk4" class="abs en"></div>
+<div id="num" class="abs en"></div><div id="nm" class="abs"></div><div id="en" class="abs en"></div><div id="tp" class="abs"></div><div id="tpe" class="abs en"></div><div id="mt" class="abs"></div><div id="rm" class="abs"></div><div id="rme" class="abs en"></div>
+</div>
+<script>
+/*INP*/
+const NS='http://www.w3.org/2000/svg',sv=document.getElementById('sv'),$=id=>document.getElementById(id);
+let CUR=sv,UID=0;
+const E=(n,a={},p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);(p||CUR).appendChild(e);return e};
+const G=(p,a={})=>E('g',a,p);
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t,eo=t=>1-Math.pow(1-t,3),eb=t=>{const c=1.7;return 1+(c+1)*Math.pow(t-1,3)+c*Math.pow(t-1,2)};
+function rng(s){return()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const defs=E('defs',{},sv);const gc={};
+function glow(c){if(gc[c])return gc[c];const id='gl'+(UID++);const r=E('radialGradient',{id},defs);E('stop',{offset:0,'stop-color':c,'stop-opacity':.95},r);E('stop',{offset:1,'stop-color':c,'stop-opacity':0},r);return gc[c]=`url(#${id})`}
+function vg(cols){const id='vg'+(UID++);const g=E('linearGradient',{id,x1:0,y1:0,x2:0,y2:1},defs);cols.forEach((c,i)=>E('stop',{offset:i/(cols.length-1),'stop-color':c},g));return `url(#${id})`}
+function rg(c0,c1){const id='rg'+(UID++);const g=E('radialGradient',{id,cx:.38,cy:.35,r:.75},defs);E('stop',{offset:0,'stop-color':c0},g);E('stop',{offset:1,'stop-color':c1},g);return `url(#${id})`}
+// ------------ data (facts: Navagraha sthalams of the Kaveri delta; remedies are traditional)
+const D=[
+{n:'SURYA · THE SUN',te:'సూర్యుడు',tp:'సూర్యనార్ కోయిల్',tpe:'Suryanar Koil · Sivasuryanarayana temple',mt:'ఆదివారం · ఎరుపు · గోధుమలు',mte:'Sunday · Red · Wheat',rm:'ఉదయించే సూర్యునికి నీళ్లు అర్పించండి',rme:'Offer water to the rising Sun',la:10.99,lo:79.48,kind:'sun',sky:['#240a04','#7a2408','#e8791c','#ffcf70'],orb:'#ffb02e',gl:'#ff8a1f',tc:'#1a0a05',style:0},
+{n:'CHANDRA · THE MOON',te:'చంద్రుడు',tp:'తింగళూరు',tpe:'Thingalur · Kailasanathar temple',mt:'సోమవారం · తెలుపు · బియ్యం',mte:'Monday · White · Rice',rm:'సోమవారం శివునికి పాలతో అభిషేకం',rme:'Milk abhishekam to Shiva on Monday',la:10.93,lo:79.19,kind:'moon',sky:['#04061a','#0d1a45','#27407a','#6f8ec0'],orb:'#eef2ff',gl:'#a9c0ff',tc:'#050a1a',style:1},
+{n:'MANGALA · MARS · ANGARAKA',te:'కుజుడు',tp:'వైదీశ్వరన్ కోయిల్',tpe:'Vaitheeswaran Koil · Vaidyanathaswamy temple',mt:'మంగళవారం · ఎరుపు · కందిపప్పు',mte:'Tuesday · Red · Toor dal',rm:'మంగళవారం హనుమాన్ లేదా సుబ్రహ్మణ్యుని దర్శనం',rme:'Visit Hanuman or Subramanya on Tuesday',la:11.19,lo:79.70,kind:'mars',sky:['#1a0405','#5a0f10','#a8301c','#e0703c'],orb:'#d83a22',gl:'#ff5030',tc:'#1a0505',style:0},
+{n:'BUDHA · MERCURY',te:'బుధుడు',tp:'తిరువెంకాడు',tpe:'Thiruvenkadu · Swetharanyeswarar temple',mt:'బుధవారం · ఆకుపచ్చ · పెసలు',mte:'Wednesday · Green · Green gram',rm:'బుధవారం విష్ణు నామ స్మరణ, పెసలు దానం',rme:'Chant Vishnu names, donate green gram on Wednesday',la:11.17,lo:79.81,kind:'mercury',sky:['#031a12','#0a4a30','#1f8a5a','#8fe0a8'],orb:'#3fc27a',gl:'#7dffb0',tc:'#04120c',style:1},
+{n:'GURU · JUPITER · BRIHASPATI',te:'గురుడు',tp:'ఆలంగుడి',tpe:'Alangudi · Apatsahayesvarar temple',mt:'గురువారం · పసుపు · శనగలు',mte:'Thursday · Yellow · Chickpeas',rm:'గురువారం శనగలు దానం, గురువుకు నమస్కారం',rme:'Donate chickpeas and honour your teacher on Thursday',la:10.78,lo:79.40,kind:'jupiter',sky:['#1f1503','#6a4a08','#d89a18','#ffe08a'],orb:'#f2b632',gl:'#ffd24a',tc:'#1a1203',style:0},
+{n:'SHUKRA · VENUS',te:'శుక్రుడు',tp:'కంజనూరు',tpe:'Kanjanur · Agnipureeswarar temple',mt:'శుక్రవారం · తెలుపు · అలసందలు',mte:'Friday · White · White cowpea',rm:'శుక్రవారం లక్ష్మీ పూజ చేయండి',rme:'Do Lakshmi puja on Friday',la:11.00,lo:79.58,kind:'venus',sky:['#1a0f22','#4a2a5a','#a8708a','#f5cfd8'],orb:'#fff4f2',gl:'#ffd6e8',tc:'#140a1a',style:1},
+{n:'SHANI · SATURN',te:'శని',tp:'తిరునల్లారు',tpe:'Thirunallar · Darbaranyeswarar temple',mt:'శనివారం · నలుపు/నీలం · నువ్వులు',mte:'Saturday · Black/Blue · Sesame',rm:'శనివారం నువ్వుల నూనెతో దీపం వెలిగించండి',rme:'Light a sesame-oil lamp on Saturday',la:10.92,lo:79.77,kind:'saturn',sky:['#04050f','#0f1530','#222c5a','#4a5a96'],orb:'#3a4a8a',gl:'#6f86e0',tc:'#03040a',style:0},
+{n:'RAHU · NORTH LUNAR NODE',te:'రాహువు',tp:'తిరునాగేశ్వరం',tpe:'Thirunageswaram · Naganathaswamy temple',mt:'రాహుకాలం · నలుపు · మినుములు',mte:'Rahu Kalam · Black · Black gram',rm:'రాహుకాలంలో దుర్గాదేవికి దీపం',rme:'Light a lamp to Goddess Durga in Rahu Kalam',la:10.96,lo:79.43,kind:'rahu',sky:['#0a0214','#2a0a46','#52207a','#8a4ab0'],orb:'#0b0614',gl:'#b060ff',tc:'#050208',style:1},
+{n:'KETU · SOUTH LUNAR NODE',te:'కేతువు',tp:'కీళ్పెరుంపల్లం',tpe:'Keezhperumpallam · Naganathaswamy temple',mt:'ధూమ్ర వర్ణం · ఉలవలు',mte:'Smoky grey · Horse gram',rm:'వినాయకునికి పూజ, ఉలవలు దానం',rme:'Worship Ganesha, donate horse gram',la:11.10,lo:79.80,kind:'ketu',sky:['#0e0a08','#3a2a22','#7a5a48','#c8a888'],orb:'#6a5a52',gl:'#ffb070',tc:'#0a0705',style:0}
+];
+const CL={"hook": 4.56, "outro": 3.2, "n1": 7.36, "n2": 5.2, "n3": 4.72, "n4": 4.72, "n5": 4.4, "n6": 4.08, "n7": 4.8, "n8": 5.28, "n9": 5.2};const TIM={hook:Math.max(5.5,CL.hook+.9),outro:CL.outro+2.6};TIM.dur=D.map((_,i)=>Math.max(4.2,CL['n'+(i+1)]+1.0));TIM.start=[];let _a=TIM.hook;TIM.dur.forEach(x=>{TIM.start.push(_a);_a+=x});TIM.total=_a+TIM.outro;window.TIMING=TIM;window.DUR=TIM.total;
+// ------------ primitives
+function stars(g,n,seed,ymax){const R=rng(seed),a=[];for(let i=0;i<n;i++)a.push(E('circle',{cx:R()*1080,cy:R()*ymax,r:1+R()*2.2,fill:'#fff'},g));return l=>a.forEach((s,i)=>s.setAttribute('opacity',.35+.65*Math.abs(Math.sin(l*1.6+i))))}
+function palm(g,x,y,s,col){const gg=G(g,{transform:`translate(${x} ${y}) scale(${s})`});E('path',{d:'M-5 0 Q-2 -90 6 -170 L12 -170 Q4 -90 8 0Z',fill:col},gg);const fr=G(gg,{transform:'translate(9 -170)'});for(let i=-3;i<=3;i++)E('path',{d:`M0 0 Q${i*26} ${-30-Math.abs(i)*-6} ${i*52} ${18+Math.abs(i)*14}`,stroke:col,'stroke-width':7,fill:'none','stroke-linecap':'round'},fr);return fr}
+function temple(g,cx,by,s,tc,rim,lit,style){const gg=G(g,{transform:`translate(${cx} ${by}) scale(${s})`});
+ E('rect',{x:-520,y:-40,width:1040,height:60,fill:tc},gg);for(let i=-9;i<=9;i++)E('path',{d:`M${i*52-12} -40 q12 -22 24 0z`,fill:tc},gg);
+ const T=style?5:7;let y=-40,w=300;
+ E('rect',{x:-w/2,y:-110,width:w,height:70,fill:tc,stroke:rim,'stroke-width':2},gg);const door=E('rect',{x:-34,y:-104,width:68,height:64,rx:30,fill:lit},gg);y=-110;
+ for(let i=0;i<T;i++){const h=style?62:46,w0=w-i*(style?34:30),w1=w0-(style?30:26);E('path',{d:`M${-w0/2} ${y} L${-w1/2} ${y-h} L${w1/2} ${y-h} L${w0/2} ${y}Z`,fill:tc,stroke:rim,'stroke-width':2},gg);
+  for(let k=-2;k<=2;k++)if(Math.abs(k*30)<w1/2-14)E('rect',{x:k*30-5,y:y-h+14,width:10,height:h-26,rx:4,fill:lit,opacity:.8},gg);y-=h}
+ if(style){E('path',{d:`M-62 ${y} Q0 ${y-110} 62 ${y}Z`,fill:tc,stroke:rim,'stroke-width':2},gg);y-=100}else{E('path',{d:`M-58 ${y} Q0 ${y-44} 58 ${y}Z`,fill:tc,stroke:rim,'stroke-width':2},gg);y-=36}
+ E('rect',{x:-3,y:y-40,width:6,height:40,fill:rim},gg);E('path',{d:`M-3 ${y-40} L-3 ${y-76} L28 ${y-62} L-3 ${y-48}Z`,fill:lit},gg);
+ for(const sx of[-1,1]){const sh=G(gg,{transform:`translate(${sx*360} 0)`});E('rect',{x:-50,y:-100,width:100,height:70,fill:tc,stroke:rim,'stroke-width':2},sh);E('path',{d:'M-56 -100 L-30 -170 L30 -170 L56 -100Z',fill:tc,stroke:rim,'stroke-width':2},sh);E('circle',{cy:-176,r:14,fill:rim},sh)}
+ return door}
+// ------------ planet art, returns animator
+function planet(g,d,x,y,r){const k=d.kind,A=[];
+ E('circle',{cx:x,cy:y,r:r*2.6,fill:glow(d.gl),style:'mix-blend-mode:screen',opacity:.8},g);
+ const rot=G(g,{transform:`translate(${x} ${y})`});
+ if(k==='sun'){const rays=G(rot);for(let i=0;i<20;i++){const a=i/20*Math.PI*2;E('path',{d:`M${Math.cos(a-.07)*r*1.1} ${Math.sin(a-.07)*r*1.1} L${Math.cos(a)*r*(i%2?1.5:1.8)} ${Math.sin(a)*r*(i%2?1.5:1.8)} L${Math.cos(a+.07)*r*1.1} ${Math.sin(a+.07)*r*1.1}Z`,fill:'#ffd36a',opacity:.85},rays)}A.push(l=>rays.setAttribute('transform',`rotate(${l*12})`))}
+ if(k==='saturn'||k==='jupiter'||k==='mars'||k==='moon'||k==='sun'||k==='venus'||k==='mercury'||k==='rahu'||k==='ketu'){}
+ let back=null;if(k==='saturn'){back=E('ellipse',{rx:r*2,ry:r*.55,fill:'none',stroke:'#c9b87a','stroke-width':16,opacity:.7,transform:'rotate(-18)'},rot)}
+ if(k==='ketu'){const tail=G(rot);for(let i=0;i<14;i++)E('circle',{cx:r*.8+i*r*.22,cy:-r*.5-i*r*.12,r:r*(.55-i*.035),fill:glow('#ffb070'),style:'mix-blend-mode:screen',opacity:.75},tail);A.push(l=>tail.setAttribute('transform',`translate(0 ${Math.sin(l*2)*8})`))}
+ const cid='cp'+(UID++);const cp=E('clipPath',{id:cid},defs);E('circle',{r},cp);
+ const body=G(rot);E('circle',{r,fill:rg(k==='moon'||k==='venus'?'#ffffff':d.orb,k==='rahu'?'#000':d.orb),style:''},body);
+ const clipg=G(body,{'clip-path':`url(#${cid})`});
+ if(k==='jupiter'){[[-.62,.16,'#c47a1a'],[-.32,.14,'#fff0b8'],[-.05,.18,'#b86a14'],[.25,.14,'#ffe08a'],[.52,.16,'#c47a1a']].forEach(b=>E('rect',{x:-r,y:b[0]*r,width:r*2,height:b[1]*r,fill:b[2],opacity:.8},clipg));E('ellipse',{cx:r*.35,cy:r*.28,rx:r*.2,ry:r*.1,fill:'#c8402a'},clipg)}
+ if(k==='moon'){[[-.3,-.2,.18],[.3,.25,.22],[-.1,.5,.12],[.45,-.35,.1]].forEach(c=>E('circle',{cx:c[0]*r,cy:c[1]*r,r:c[2]*r,fill:'#b8c4e6',opacity:.6},clipg));E('circle',{cx:r*.45,cy:-r*.05,r:r*1.05,fill:'#0b1236',opacity:.55},clipg)}
+ if(k==='mars'){[[-.3,-.2,.2],[.3,.3,.16],[.05,.55,.12],[.4,-.4,.1]].forEach(c=>E('circle',{cx:c[0]*r,cy:c[1]*r,r:c[2]*r,fill:'#8a1c10',opacity:.6},clipg));E('ellipse',{cx:0,cy:-r*.92,rx:r*.4,ry:r*.14,fill:'#fff',opacity:.8},clipg)}
+ if(k==='mercury'){[[-.3,-.1,.15],[.3,.2,.2],[.1,.5,.1],[-.1,-.5,.12],[.5,-.3,.08]].forEach(c=>E('circle',{cx:c[0]*r,cy:c[1]*r,r:c[2]*r,fill:'#1d7a4a',opacity:.6},clipg))}
+ if(k==='venus'){for(let i=0;i<5;i++)E('path',{d:`M${-r} ${(-.6+i*.3)*r} q${r*.5} ${-r*.2} ${r} 0 t${r} 0`,stroke:'#f0c6d0','stroke-width':14,fill:'none',opacity:.7},clipg)}
+ if(k==='rahu'){E('circle',{r:r*1.02,fill:'none',stroke:'#c070ff','stroke-width':10,opacity:.9},body);const sn=G(rot,{transform:`translate(${r*1.1} ${r*.7}) scale(.6)`});E('path',{d:'M0 0 q40 -120 -30 -190 q-30 -40 10 -80 q50 -20 40 30 q-20 40 20 60 q60 60 -40 180z',fill:'#16091f',stroke:'#c070ff','stroke-width':4},sn);E('path',{d:'M-10 -260 q-40 -40 -10 -90 q50 -10 60 40 q-10 40 -50 50z',fill:'#16091f',stroke:'#c070ff','stroke-width':4},sn);E('circle',{cx:-4,cy:-310,r:7,fill:'#ff4050'},sn);A.push(l=>sn.setAttribute('transform',`translate(${r*1.1} ${r*.7+Math.sin(l*2)*6}) scale(.6) rotate(${Math.sin(l*1.5)*6})`))}
+ if(k==='ketu'){E('path',{d:`M${-r} 0 q${r} ${-r*.6} ${r*2} 0`,stroke:'#2a2018','stroke-width':10,fill:'none',opacity:.5},clipg);E('circle',{cx:-r*.3,cy:r*.2,r:r*.2,fill:'#3a2c26',opacity:.6},clipg);E('circle',{cx:r*.3,cy:-r*.2,r:r*.14,fill:'#3a2c26',opacity:.6},clipg)}
+ if(k==='saturn'){const front=E('path',{d:`M${-r*2} 0 A${r*2} ${r*.55} 0 0 0 ${r*2} 0`,fill:'none',stroke:'#e0cf8e','stroke-width':16,transform:'rotate(-18)'},rot);E('path',{d:`M${-r*1.6} 0 A${r*1.6} ${r*.42} 0 0 0 ${r*1.6} 0`,fill:'none',stroke:'#a8955a','stroke-width':8,transform:'rotate(-18)'},rot)}
+ if(k==='jupiter'||k==='saturn'){for(let i=0;i<3;i++){const m=E('circle',{r:9,fill:'#fff'},g);A.push(l=>m.setAttribute('transform',`translate(${x+Math.cos(l*(1+i*.5)+i*2)*(r*2.2+i*30)} ${y+Math.sin(l*(1+i*.5)+i*2)*(r*.5+i*8)})`))}}
+ if(k==='venus'||k==='moon'){const st=E('path',{d:'M0 -40 L9 -9 L40 0 L9 9 L0 40 L-9 9 L-40 0 L-9 -9Z',fill:'#fff',opacity:.9},g);A.push(l=>st.setAttribute('transform',`translate(${x+r*.8} ${y-r*.85}) scale(${.6+.4*Math.abs(Math.sin(l*3))}) rotate(${l*20})`))}
+ if(k==='mercury'){const o=E('ellipse',{cx:x,cy:y,rx:r*1.7,ry:r*.5,fill:'none',stroke:'#7dffb0','stroke-width':3,opacity:.6},g);const m=E('circle',{r:12,fill:'#d8ffe6'},g);A.push(l=>m.setAttribute('transform',`translate(${x+Math.cos(l*2.4)*r*1.7} ${y+Math.sin(l*2.4)*r*.5})`))}
+ A.push(l=>{const s=1+.03*Math.sin(l*2.2);body.setAttribute('transform',`scale(${s})`);if(k!=='sun'&&k!=='ketu')rot.setAttribute('transform',`translate(${x} ${y+Math.sin(l*1.4)*8})`)});
+ return l=>A.forEach(f=>f(l))}
+// ------------ scenes
+const SCN=[];
+D.forEach((d,i)=>{const g=G(sv);const anim=[];
+ E('rect',{y:-200,width:1080,height:1700,fill:vg(d.sky)},g);
+ anim.push(stars(g,d.kind==='sun'||d.kind==='mars'?14:55,i+3,520));
+ // far hills
+ const R=rng(i+40);let p='M-60 1180';for(let x=-60;x<=1140;x+=40)p+=`L${x} ${1060-60*(.5+.5*Math.sin(x*.007+i))-30*R()}`;E('path',{d:p+'L1140 1250L-60 1250Z',fill:d.tc,opacity:.55},g);
+ const px=500,py=560;anim.push(planet(g,d,px,py,d.kind==='saturn'?120:d.kind==='mercury'?105:170));
+ // particles
+ const P=[];for(let k=0;k<26;k++)P.push({e:E('circle',{r:2+R()*3,fill:d.gl,opacity:.6},g),x:R()*1080,y:300+R()*800,s:20+R()*40});anim.push(l=>P.forEach(q=>{q.e.setAttribute('cx',q.x+Math.sin(l*.8+q.s)*20);q.e.setAttribute('cy',(q.y-l*q.s+2000)%900+250);q.e.setAttribute('opacity',.25+.4*Math.abs(Math.sin(l*2+q.s)))}));
+ // temple + river + palms
+ const dr=temple(g,540,1195,.68,d.tc,d.gl,d.gl,d.style);anim.push(l=>dr.setAttribute('opacity',.7+.3*Math.sin(l*5)));
+ E('rect',{x:0,y:1195,width:1080,height:200,fill:d.tc},g);
+ const wv=E('path',{d:'',fill:d.gl,opacity:.22},g);anim.push(l=>{let s='M0 1230';for(let x=0;x<=1080;x+=30)s+=`L${x} ${1230+Math.sin(x*.02+l*2)*7}`;wv.setAttribute('d',s+'L1080 1320L0 1320Z')});
+ const pl=palm(g,90,1215,1.2,d.tc),pr=palm(g,990,1215,1.1,d.tc);anim.push(l=>{pl.setAttribute('transform',`translate(9 -170) rotate(${Math.sin(l*1.2)*3})`);pr.setAttribute('transform',`translate(9 -170) rotate(${Math.sin(l*1.1+1)*3})`)});
+ SCN.push({g,anim,d})});
+// inset map (kaveri delta): lat 10.65..11.35, lon 79.05..79.95
+const IN={x:700,y:100,w:330,h:300};const ing=G(sv);
+E('rect',{x:IN.x,y:IN.y,width:IN.w,height:IN.h,rx:18,fill:'rgba(5,4,12,.72)',stroke:'#ffd98a','stroke-width':2},ing);
+E('rect',{x:IN.x+IN.w*.9,y:IN.y+2,width:IN.w*.1-2,height:IN.h-4,fill:'#2a5a9a',opacity:.45},ing);
+const ip=(la,lo)=>[IN.x+22+(lo-79.05)/.9*(IN.w-44),IN.y+40+(11.35-la)/.7*(IN.h-70)];
+const it=E('text',{x:IN.x+IN.w/2,y:IN.y+IN.h-10,'text-anchor':'middle','font-size':18,fill:'#d8c7b0','font-family':'DejaVu Sans'},ing);it.textContent='Kaveri delta (approx.)';
+const idots=D.map((d,i)=>{const [x,y]=ip(d.la,d.lo);const gg=G(ing,{transform:`translate(${x} ${y})`});E('circle',{r:24,fill:glow(d.gl),style:'mix-blend-mode:screen'},gg);const c=E('circle',{r:7,fill:'#fff3c4'},gg);const t=E('text',{y:-12,'text-anchor':'middle','font-size':20,'font-weight':700,fill:'#ffe3a8','font-family':'DejaVu Sans'},gg);t.textContent=i+1;return {gg,x,y}});
+// hook & outro
+const hk=G(sv),ot=G(sv);
+E('rect',{y:-200,width:1080,height:2200,fill:vg(['#0a0418','#2a1048','#6a2a5a','#d8805a'])},hk);
+const hst=stars(hk,70,9,900);
+const IX=40,IY=210,IS=1.45,MP=(la,lo)=>mp(la,lo,IX,IY,IS);
+function india(g,op){const tf=`translate(${IX} ${IY}) scale(${IS})`;const gg=G(g,{opacity:op});const fg=G(gg,{transform:tf,fill:'rgba(255,208,120,.1)',stroke:'#ffd98a','stroke-width':2.2});INP.forEach(d=>E('path',{d,'vector-effect':'non-scaling-stroke','stroke-linejoin':'round'},fg));return gg}
+india(hk,.95);const [tx,ty]=MP(10.95,79.4);
+const pulse=[0,1,2].map(()=>E('circle',{cx:tx,cy:ty,r:10,fill:'none',stroke:'#ffd27a','stroke-width':4},hk));
+const tdot=E('circle',{cx:tx,cy:ty,r:12,fill:'#fff3c4'},hk);E('circle',{cx:tx,cy:ty,r:60,fill:glow('#ffb347'),style:'mix-blend-mode:screen'},hk);
+const tl=E('text',{x:tx+85,y:ty+8,'font-size':44,'font-weight':700,fill:'#ffe3a8','text-anchor':'start','font-family':'TE'},hk);tl.textContent='కుంభకోణం ప్రాంతం';
+E('line',{x1:tx+30,y1:ty,x2:tx+75,y2:ty,stroke:'#ffd27a','stroke-width':3},hk);
+const orbs=D.map((d,i)=>{const gg=G(hk);E('circle',{r:50,fill:glow(d.gl),style:'mix-blend-mode:screen'},gg);E('circle',{r:22,fill:d.orb,stroke:d.gl,'stroke-width':3},gg);return gg});
+E('rect',{y:-200,width:1080,height:2200,fill:vg(['#05040c','#140a30','#2a1048']),opacity:0},ot);
+const ost=stars(ot,80,22,1100);
+const oring=D.map((d,i)=>{const gg=G(ot);E('circle',{r:70,fill:glow(d.gl),style:'mix-blend-mode:screen'},gg);E('circle',{r:30,fill:d.orb,stroke:d.gl,'stroke-width':3},gg);return gg});
+function show(el,on){el.setAttribute('opacity',on)}
+const txt=(id,v)=>{const e=$(id);if(e.dataset.v!==v){e.dataset.v=v;e.innerHTML=v}};
+function setT(o){for(const k in o)txt(k,o[k])}
+function render(t,cover){
+ const s=TIM.start,tH=TIM.hook;let si=-1;for(let i=0;i<9;i++)if(t>=s[i])si=i;if(t>=TIM.start[8]+TIM.dur[8])si=9;
+ const inHook=t<tH,inOut=si===9;
+ hk.setAttribute('display',inHook?'':'none');ot.setAttribute('display',inOut?'':'none');
+ SCN.forEach((sc,i)=>{const on=i===si;sc.g.setAttribute('display',on?'':'none');if(on){const l=t-s[i];sc.anim.forEach(f=>f(l));const u=l/TIM.dur[i];sc.g.setAttribute('transform',`translate(540 800) scale(${1+.04*u}) translate(-540 -800)`);sc.g.setAttribute('opacity',cl(l/.35)*(l>TIM.dur[i]-.3?cl((TIM.dur[i]-l)/.3):1))}});
+ const showIn=si>=0&&si<9;ing.setAttribute('display',showIn?'':'none');
+ $('panel').style.display=$('ttl').style.display=(inHook||inOut||showIn)?'':'none';
+ $('ttl').style.display=inHook?'none':'';
+ if(showIn){const l=t-s[si],d=D[si];
+  idots.forEach((o,i)=>{const on=i===si,done=i<si;o.gg.setAttribute('opacity',on?1:done?.9:.35);o.gg.setAttribute('transform',`translate(${o.x} ${o.y}) scale(${on?1.5+.25*Math.sin(l*8):1})`)});
+  setT({num:`${si+1} / 9`,nm:d.te,en:d.n,tp:d.tp,tpe:d.tpe,mt:d.mt,rm:d.rm,rme:d.rme+' (traditional)',hk1:'',hk2:'',hk3:'',hk4:''});
+  const f=cl(l/.4),fo=l>TIM.dur[si]-.3?cl((TIM.dur[si]-l)/.3):1;
+  [['num',0],['nm',.05],['en',.15],['tp',.3],['tpe',.35],['mt',.6],['rm',1.0],['rme',1.1]].forEach(([id,dl])=>{const u=cl((l-dl)/.4),e=$(id);e.style.opacity=u*fo;e.style.transform=`translateY(${(1-eo(u))*26}px)`});
+ } else {['num','nm','en','tp','tpe','mt','rm','rme'].forEach(id=>{$(id).style.opacity=0})}
+ if(inHook){const l=t;hst(l);pulse.forEach((p,i)=>{const u=((l*.8+i/3)%1);p.setAttribute('r',10+u*120);p.setAttribute('opacity',(1-u)*.9)});
+  tdot.setAttribute('r',12+3*Math.sin(l*6));
+  const k=cl((l-1.2)/2.2);orbs.forEach((o,i)=>{const a=i/9*Math.PI*2-Math.PI/2+l*.5,u=eo(cl((l-.8-i*.12)/.5));const cx=lerp(tx,540+Math.cos(a)*300,k),cy=lerp(ty,760+Math.sin(a)*300,k);o.setAttribute('transform',`translate(${cx} ${cy}) scale(${u*(1+.1*Math.sin(l*5+i))})`);o.setAttribute('opacity',u)});
+  tl.setAttribute('opacity',1-k);
+  setT({hk1:'9 గ్రహాలు',hk2:'9 గుళ్లు',hk3:'ఒకే ప్రాంతంలో — కావేరి డెల్టా',hk4:'NAVAGRAHA TEMPLES · TAMIL NADU',num:'',nm:'',en:'',tp:'',tpe:'',mt:'',rm:'',rme:''});
+  [['hk1',-1],['hk2',.5],['hk3',1.2],['hk4',1.5]].forEach(([id,dl])=>{const u=cl((l-dl)/.4),e=$(id);e.style.opacity=u;e.style.transform=`translateY(${(1-eo(u))*30}px)`});
+ } else {['hk1','hk2','hk3','hk4'].forEach(id=>{$(id).style.opacity=0})}
+ if(inOut){const l=t-(s[8]+TIM.dur[8]);ost(l);oring.forEach((o,i)=>{const a=i/9*Math.PI*2-Math.PI/2+l*.5,u=eo(cl((l-.1-i*.08)/.4));o.setAttribute('transform',`translate(${540+Math.cos(a)*300} ${760+Math.sin(a)*300}) scale(${u*(1+.1*Math.sin(l*5+i))})`);o.setAttribute('opacity',u)});
+  setT({hk1:'9 గ్రహాలు',hk2:'ఎన్ని గుళ్లు చూశారు?',hk3:'సేవ్ చేయండి · మీ తదుపరి యాత్రకు',hk4:'HOW MANY HAVE YOU VISITED? /9'});
+  [['hk1',0],['hk2',.5],['hk3',1.0],['hk4',1.2]].forEach(([id,dl])=>{const u=cl((l-dl)/.4),e=$(id);e.style.opacity=u;e.style.transform=`translateY(${(1-eo(u))*30}px)`})}
+ $('hk2').style.fontSize=inOut?'72px':'92px';
+ if(cover){}
+}
+window.render=render;window.ready=true;
+</script></body></html>
