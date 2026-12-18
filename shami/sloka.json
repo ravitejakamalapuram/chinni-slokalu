@@ -1,0 +1,170 @@
+{
+ "id": "shami",
+ "character": "shami",
+ "bg": "radial-gradient(circle at 50% 38%, #FFF6D0 0%, #FFD36B 30%, #6FB04A 62%, #1E3A2A 100%)",
+ "petal_color": "#FFD23F",
+ "title_top": "LET'S LEARN",
+ "title_main": "SHAMI SLOKA!",
+ "title_te": "శమీ శ్లోకం",
+ "hero_label": "SHAMI TREE",
+ "lines": [
+  {
+   "te": "శమీ శమయతే పాపం",
+   "tr": "Shami Shamayate Papam",
+   "mean_te": "శమీ చెట్టు మన తప్పులను, బాధలను పోగొడుతుంది",
+   "mean_en": "The Shami tree takes away our wrongs"
+  },
+  {
+   "te": "శమీ శత్రువినాశినీ",
+   "tr": "Shami Shatru Vinashini",
+   "mean_te": "శమీ చెట్టు శత్రువులను నాశనం చేస్తుంది",
+   "mean_en": "The Shami tree destroys the enemies"
+  },
+  {
+   "te": "అర్జునస్య ధనుర్ధారీ",
+   "tr": "Arjunasya Dhanurdhari",
+   "mean_te": "అర్జునుడి విల్లును దాచి కాపాడింది",
+   "mean_en": "It kept Arjuna's bow safe"
+  },
+  {
+   "te": "రామస్య ప్రియదర్శినీ",
+   "tr": "Ramasya Priyadarshini",
+   "mean_te": "శ్రీరాముడికి ఎంతో ఇష్టమైన చెట్టు",
+   "mean_en": "It is dear to Lord Rama"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3"
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3"
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3"
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3"
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "జై శ్రీరామ!",
+   "caption_en": "JAI SHRI RAM!"
+  }
+ ],
+ "word_timings": {
+  "02_full.mp3": [
+   [
+    0.05,
+    0.54
+   ],
+   [
+    0.54,
+    1.52
+   ],
+   [
+    1.52,
+    2.01
+   ],
+   [
+    2.85,
+    3.34
+   ],
+   [
+    3.34,
+    4.8
+   ],
+   [
+    5.66,
+    6.54
+   ],
+   [
+    6.54,
+    7.41
+   ],
+   [
+    8.23,
+    8.82
+   ],
+   [
+    8.82,
+    9.81
+   ]
+  ],
+  "10_sung.mp3": [
+   [
+    4.6,
+    5.5
+   ],
+   [
+    5.5,
+    7.0
+   ],
+   [
+    7.0,
+    8.7
+   ],
+   [
+    13.4,
+    14.4
+   ],
+   [
+    14.4,
+    16.0
+   ],
+   [
+    19.1,
+    20.4
+   ],
+   [
+    20.4,
+    21.8
+   ],
+   [
+    24.6,
+    26.0
+   ],
+   [
+    26.0,
+    28.6
+   ]
+  ]
+ }
+}
