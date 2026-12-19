@@ -148,7 +148,7 @@ const SC = (() => {
     const r = when(a, m, b);
     tl.set('#sc3', { opacity: 1 }, a); reset(tl, ['#t3tx', '#t3sv', '#t3lig'], a);
     for (let i = 0; i < 7; i++) tl.set(`#t3w${i}`, { opacity: 0, y: 0 }, a);
-    tl.set('#t3kw', { x: -180 }, a); tl.set('#t3lw', { x: -180, y: 0, rotation: 0 }, a); tl.set('#t3b', { rotation: 0 }, a);
+    tl.set('#t3kw', { x: -180, rotation: 0 }, a); tl.set('#t3lw', { x: -180, y: 0, rotation: 0 }, a); tl.set('#t3b', { rotation: 0 }, a);
     face(tl, 't3k', 'sm', a); armsDown(tl, 't3k', a);
     // she walks to the lingam with folded hands, holding one leaf
     folded(tl, 't3k', a + 0.1);
