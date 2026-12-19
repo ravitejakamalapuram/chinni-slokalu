@@ -35,10 +35,10 @@ async function buildScene(art, tl, S) {
       <g id="papa" transform="translate(-200 835)">
         <g id="papaI">
           <ellipse cx="0" cy="55" rx="55" ry="12" fill="#CFC2A8" stroke="none"/>
-          <path d="M-62 40 Q-70-30 0-45 Q70-30 62 40 Q40 62 0 60 Q-40 62 -62 40z" fill="#7C7490"/>
-          <path d="M-30-40 l-12-30 l24 14z M30-40 l12-30 l-24 14z" fill="#7C7490"/>
+          <path d="M-62 40 Q-70-30 0-45 Q70-30 62 40 Q40 62 0 60 Q-40 62 -62 40z" fill="#4B4060"/>
+          <path d="M-30-40 l-12-30 l24 14z M30-40 l12-30 l-24 14z" fill="#4B4060"/>
           <circle cx="-22" cy="-5" r="13" fill="#FFFFFF"/><circle cx="22" cy="-5" r="13" fill="#FFFFFF"/>
-          <circle id="pL" cx="-22" cy="0" r="6" fill="#3A2416"/><circle id="pR" cx="22" cy="0" r="6" fill="#3A2416"/>
+          <circle id="pL" cx="-22" cy="0" r="6" fill="#D93A2B"/><circle id="pR" cx="22" cy="0" r="6" fill="#D93A2B"/>
           <path id="sad" d="M-16 38 q16-14 32 0" fill="none"/><path id="grin" d="M-18 28 q18 18 36 0" fill="none" opacity="0"/>
           <path id="tear" d="M-30 14 q-10 22 0 28 q10-6 0-28z" fill="#8EC9F0" stroke-width="3"/>
         </g>
@@ -65,7 +65,7 @@ async function buildScene(art, tl, S) {
   const tag = (id, text, x, y) => $('#tags').insertAdjacentHTML('beforeend', `<g id="${id}" opacity="0" transform="translate(${x} ${y})"><g class="tagi"><rect x="${-text.length * 13 - 22}" y="-30" width="${text.length * 26 + 44}" height="58" rx="29" fill="#FFF8EC" stroke="#E8742A" stroke-width="4"/><text y="12" text-anchor="middle" font-family="Baloo Tammudu 2" font-weight="800" font-size="34" fill="#E8742A" stroke="none">${text}</text></g></g>`);
   tag('tagRice', 'అన్నం', 760, 640); tag('tagVishnu', 'శ్రీ మహావిష్ణువు', 540, 40); tag('tagPapa', 'పాపపురుషుడు', 330, 700);
   const show = (id, a, b) => { tl.fromTo('#' + id, { opacity: 0 }, { opacity: 1, duration: 0.3 }, a).to('#' + id, { opacity: 0, duration: 0.25 }, b); A(`#${id} .tagi`, { s: 0.5 }, { s: 1, duration: 0.4, ease: 'back.out(3)' }, a); };
-  show('tagRice', 1.2, L[1] - 0.3); show('tagVishnu', L[1] + 0.8, L[2] - 0.3); show('tagPapa', L[2] + 3.2, L[3] - 0.2);
+  show('tagRice', 1.2, L[1] - 0.3); show('tagVishnu', L[2] + 2.5, L[3] - 0.2); show('tagPapa', L[1] + 3.2, L[3] - 0.2);
 
   const rep = d => Math.ceil(D / d), loop = d => ({ duration: d, yoyo: true, repeat: rep(d), ease: 'sine.inOut' });
   A('#cl1', { x: 0 }, { x: 120, duration: D, ease: 'none' }, 0); A('#cl2', { x: 0 }, { x: -110, duration: D, ease: 'none' }, 0);
@@ -78,27 +78,27 @@ async function buildScene(art, tl, S) {
   // L1: red cross flashes on the rice, then fades (the question)
   tl.fromTo('#cross', { opacity: 0 }, { opacity: 1, duration: 0.25 }, 3.4).to('#cross', { opacity: 0, duration: 0.3 }, L[1] - 0.3);
   // L2: lamps light up, Vishnu glows
-  A('.lp', { s: 0.3 }, { s: 1, each: 0.25, duration: 0.5, ease: 'back.out(3)' }, L[1] + 0.2, 0, 22);
-  tl.fromTo('.lp', { opacity: 0 }, { opacity: 1, each: 0.25, duration: 0.3 }, L[1] + 0.2);
+  A('.lp', { s: 0.3 }, { s: 1, each: 0.25, duration: 0.5, ease: 'back.out(3)' }, L[2] + 0.2, 0, 22);
+  tl.fromTo('.lp', { opacity: 0 }, { opacity: 1, each: 0.25, duration: 0.3 }, L[2] + 0.2);
   tl.to('#sunGlow', { opacity: 0.6, duration: 0.8, yoyo: true, repeat: 1 }, L[1] + 1);
   // L3: Papa walks in, sobbing
-  A('#papa', { x: 0 }, { x: 560, duration: 3, ease: 'power1.out' }, L[2] + 0.2);
-  A('#papaI', { y: 0 }, { y: -10, ...loop(0.35) }, L[2] + 0.2, 0, 40);
-  A('#tear', { sy: 0.4, y: -6 }, { sy: 1.2, y: 10, ...loop(0.5) }, L[2] + 0.2, -30, 14);
+  A('#papa', { x: 0 }, { x: 560, duration: 3, ease: 'power1.out' }, L[1] + 2.5);
+  A('#papaI', { y: 0 }, { y: -10, ...loop(0.35) }, L[1] + 2.5, 0, 40);
+  A('#tear', { sy: 0.4, y: -6 }, { sy: 1.2, y: 10, ...loop(0.5) }, L[1] + 2.5, -30, 14);
   // L4: Vishnu smiles; Papa hops into the rice and sparkles; the sad face turns to a grin
   A('#vi-smile', { sy: 1 }, { sy: 1.5, duration: 0.3, yoyo: true, repeat: 1 }, L[3] + 0.4, 300, 360);
-  tl.to('#sad', { opacity: 0, duration: 0.2 }, L[3] + 3.2).to('#grin', { opacity: 1, duration: 0.2 }, L[3] + 3.2).to('#tear', { opacity: 0, duration: 0.2 }, L[3] + 3.2);
-  tl.fromTo(X('#papa'), { x: 560, y: 0 }, { x: 1010, duration: 1.1, ease: 'power1.inOut', immediateRender: false }, L[3] + 3.4);
-  tl.to(X('#papa'), { y: -150, duration: 0.55, ease: 'power2.out', yoyo: true, repeat: 1 }, L[3] + 3.4);
-  tl.fromTo(X('#papa', 0, 40), { s: 1 }, { s: 0.1, duration: 0.5, ease: 'power2.in', immediateRender: false }, L[3] + 4.3);
-  tl.fromTo('#papa', { opacity: 1 }, { opacity: 0, duration: 0.25 }, L[3] + 4.55);
-  tl.fromTo('#sparks', { opacity: 0 }, { opacity: 1, duration: 0.2, yoyo: true, repeat: 1 }, L[3] + 4.6);
-  A('#sparks', { s: 0.6 }, { s: 1.2, duration: 0.6 }, L[3] + 4.6, 760, 720);
-  A('#mound', { sy: 1 }, { sy: 1.12, duration: 0.2, yoyo: true, repeat: 1 }, L[3] + 4.55, 760, 835);
+  tl.to('#sad', { opacity: 0, duration: 0.2 }, L[3] + 1.8).to('#grin', { opacity: 1, duration: 0.2 }, L[3] + 1.8).to('#tear', { opacity: 0, duration: 0.2 }, L[3] + 1.8);
+  tl.fromTo(X('#papa'), { x: 560, y: 0 }, { x: 1010, duration: 1.1, ease: 'power1.inOut', immediateRender: false }, L[3] + 2.0);
+  tl.to(X('#papa'), { y: -150, duration: 0.55, ease: 'power2.out', yoyo: true, repeat: 1 }, L[3] + 2.0);
+  tl.fromTo(X('#papa', 0, 40), { s: 1 }, { s: 0.1, duration: 0.5, ease: 'power2.in', immediateRender: false }, L[3] + 2.9);
+  tl.fromTo('#papa', { opacity: 1 }, { opacity: 0, duration: 0.25 }, L[3] + 3.15);
+  tl.fromTo('#sparks', { opacity: 0 }, { opacity: 1, duration: 0.2, yoyo: true, repeat: 1 }, L[3] + 3.2);
+  A('#sparks', { s: 0.6 }, { s: 1.2, duration: 0.6 }, L[3] + 3.2, 760, 720);
+  A('#mound', { sy: 1 }, { sy: 1.12, duration: 0.2, yoyo: true, repeat: 1 }, L[3] + 3.15, 760, 835);
   // L5: big cross on the rice
   A('#cross', { s: 0.4 }, { s: 1, duration: 0.4, ease: 'back.out(3)' }, L[4] + 0.2, 760, 790);
   tl.fromTo('#cross', { opacity: 0 }, { opacity: 1, duration: 0.2 }, L[4] + 0.2);
   // L6: rice out, fruit and milk in
-  tl.to('#bowl', { opacity: 0, duration: 0.3 }, L[5] + 0.2).to('#fruit', { opacity: 1, duration: 0.3 }, L[5] + 0.4);
-  A('#fruit', { y: 40 }, { y: 0, duration: 0.5, ease: 'back.out(2)' }, L[5] + 0.4);
+  tl.to('#bowl', { opacity: 0, duration: 0.3 }, L[4] + 4.2).to('#fruit', { opacity: 1, duration: 0.3 }, L[4] + 4.4);
+  A('#fruit', { y: 40 }, { y: 0, duration: 0.5, ease: 'back.out(2)' }, L[4] + 4.4);
 }

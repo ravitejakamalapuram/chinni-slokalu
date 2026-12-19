@@ -3,7 +3,7 @@
 Chinni Slokalu explainer, 45 s. Telugu narration by Gemini TTS (Achernar, free keys); art drawn in code (`scene.js`), no image generation, no paid credits.
 
 ## What the reel says (Puranic story, kids' wording)
-Papa Purusha (the "bad deeds" personified) found no place to live on Ekadashi, because everyone fasts and remembers Vishnu. Vishnu told him to hide in grains (rice). So on Ekadashi we skip rice and eat fruit and milk and say Narayana's name.
+v2 (19 Dec, after rejection of the "bujji" version): Papa Purusha is the personification of sin (Padma Purana; one retelling says Brahma created him, another the Supreme Lord, so the reel names no creator). Ekadashi's power removes the sins of those who fast, so he feared it and sought Vishnu's shelter; Vishnu told him to take shelter in grains (Stephen Knapp translation: https://www.stephen-knapp.com/ekadasi.htm). So on Ekadashi we skip rice and eat fruit and milk. The reel ends with a spoken and on-screen Vaikuntha Ekadashi greeting. Wikipedia notes the Ekadashi birth story is in the Padma and Brahmanda Puranas and varies between retellings.
 
 ## Sources (checked by web search on 19 Dec 2026; all are devotional/popular pages, NOT critical editions)
 - Padma Purana: the Papa Purusha story and "sins live in grains on Hari's day". Sites cite Uttara Khanda ch. 38 and "Kriya-yoga-sara" 22.46, 50; chapter numbers differ between sites, so the reel cites only "Padma Purana".
