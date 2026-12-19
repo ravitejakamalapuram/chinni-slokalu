@@ -1,0 +1,238 @@
+{
+ "id": "tridalam",
+ "character": "shiva",
+ "bg": "radial-gradient(circle at 50% 38%, #EAF6FF 0%, #A9D8F5 30%, #4F8FC0 62%, #1B2B4A 100%)",
+ "petal_color": "#7BC86C",
+ "title_top": "LET'S LEARN",
+ "title_main": "BILVA SLOKA!",
+ "title_te": "బిల్వ శ్లోకం",
+ "hero_label": "LORD SHIVA",
+ "lines": [
+  {
+   "te": "త్రిదళం త్రిగుణాకారం",
+   "tr": "Tridalam Trigunakaram",
+   "mean_te": "మూడు ఆకుల బిల్వ దళం, మూడు గుణాల రూపం",
+   "mean_en": "The three-leafed Bilva, shaped like the three gunas"
+  },
+  {
+   "te": "త్రినేత్రం చ త్రియాయుధమ్",
+   "tr": "Trinetram Cha Triyayudham",
+   "mean_te": "శివుడి మూడు కళ్ళు, మూడు మొనల త్రిశూలం లాంటిది",
+   "mean_en": "Like Shiva's three eyes and his trident"
+  },
+  {
+   "te": "త్రిజన్మ పాప సంహారం",
+   "tr": "Trijanma Papa Samharam",
+   "mean_te": "మూడు జన్మల పాపాలను పోగొడుతుంది",
+   "mean_en": "It wipes away the sins of three lives"
+  },
+  {
+   "te": "ఏకబిల్వం శివార్పణమ్",
+   "tr": "Ekabilvam Shivarpanam",
+   "mean_te": "ఒక్క బిల్వ దళం శివయ్యకు అర్పిస్తున్నాను",
+   "mean_en": "I offer one Bilva leaf to Shiva"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      0.71
+     ],
+     [
+      1.52,
+      2.54
+     ]
+    ],
+    "meaning_at": 3.4
+   }
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      0.77
+     ],
+     [
+      1.46,
+      1.77
+     ],
+     [
+      2.55,
+      3.76
+     ]
+    ],
+    "meaning_at": 4.43
+   }
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      0.61
+     ],
+     [
+      1.33,
+      1.75
+     ],
+     [
+      1.75,
+      2.32
+     ]
+    ],
+    "meaning_at": 3.64
+   }
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      0.9
+     ],
+     [
+      1.19,
+      2.14
+     ]
+    ],
+    "meaning_at": 3.2
+   }
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "ఓం నమః శివాయ!",
+   "caption_en": "OM NAMAH SHIVAYA!"
+  }
+ ],
+ "word_timings": {
+  "02_full.mp3": [
+   [
+    0.05,
+    0.78
+   ],
+   [
+    0.78,
+    1.99
+   ],
+   [
+    2.56,
+    3.26
+   ],
+   [
+    3.26,
+    3.49
+   ],
+   [
+    3.49,
+    4.42
+   ],
+   [
+    5.2,
+    5.85
+   ],
+   [
+    5.85,
+    6.29
+   ],
+   [
+    6.29,
+    6.94
+   ],
+   [
+    7.12,
+    8.3
+   ],
+   [
+    8.3,
+    9.48
+   ]
+  ],
+  "10_sung.mp3": [
+   [
+    4.5,
+    5.81
+   ],
+   [
+    5.81,
+    8.0
+   ],
+   [
+    14.05,
+    15.46
+   ],
+   [
+    15.46,
+    15.93
+   ],
+   [
+    15.93,
+    17.8
+   ],
+   [
+    23.6,
+    25.21
+   ],
+   [
+    25.21,
+    26.29
+   ],
+   [
+    26.29,
+    27.9
+   ],
+   [
+    33.25,
+    35.27
+   ],
+   [
+    35.27,
+    37.3
+   ]
+  ]
+ }
+}
