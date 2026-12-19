@@ -1,0 +1,18 @@
+{
+ "audio": "voice.mp3",
+ "audioStart": 0,
+ "duration": 45,
+ "scene": "scene.js",
+ "characters": ["vishnu"],
+ "title": "వైకుంఠ ఏకాదశి",
+ "hook": {"until": 3.6, "big": "అన్నం ఎందుకు తినకూడదు?", "small": "ఈ రోజు వైకుంఠ ఏకాదశి!"},
+ "lines": [
+  {"from": 0, "to": 6.6, "verse": "అన్నం ఎందుకు తినకూడదు?", "mean": "వైకుంఠ ఏకాదశి నాడు *అన్నం* మానేస్తాం", "en": "Why we skip *rice* on Vaikuntha Ekadashi"},
+  {"from": 6.6, "to": 14.6, "verse": "హరిని తలచుకునే రోజు", "mean": "ఏకాదశి అంటే *విష్ణువు*కు ఇష్టమైన రోజు", "en": "Ekadashi is *Vishnu's* special day"},
+  {"from": 14.6, "to": 22.8, "verse": "చోటు లేని బుజ్జి పాపపురుషుడు", "mean": "*చెడు*కు రూపం ఇచ్చిన బుజ్జి పాత్ర, ఏడుస్తున్నాడు", "en": "Little *Papa Purusha*, 'bad deeds' in person, has nowhere to stay"},
+  {"from": 22.8, "to": 30.5, "verse": "ధాన్యాల్లో దాక్కో!", "mean": "విష్ణువు: ఏకాదశి నాడు *అన్నంలో* దాక్కో", "en": "Vishnu: on Ekadashi, hide in the *grains* (Padma Purana)"},
+  {"from": 30.5, "to": 34.9, "verse": "అందుకే అన్నం తినం", "mean": "ఏకాదశి నాడు *అన్నం* వద్దు", "en": "So we *skip rice* on Ekadashi"},
+  {"from": 34.9, "to": 40.4, "verse": "పండ్లు, పాలు, నారాయణ", "mean": "*పండ్లు, పాలు* తీసుకుని *నారాయణ* నామం", "en": "*Fruits, milk* and Lord Narayana's name"}
+ ],
+ "end": {"from": 40.4, "line1": "వైకుంఠ ఏకాదశి శుభాకాంక్షలు! *నారాయణ నారాయణ* 🙏", "ask": "ఇలాంటి కథల కోసం Follow అవ్వండి"}
+}
