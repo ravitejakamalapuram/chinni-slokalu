@@ -1,0 +1,214 @@
+{
+ "id": "samudra",
+ "character": "bhoomi",
+ "bg": "radial-gradient(circle at 50% 38%, #F1FFF0 0%, #BDEBC4 30%, #3FA373 62%, #12404A 100%)",
+ "petal_color": "#FFB3C7",
+ "title_top": "LET'S LEARN",
+ "title_main": "BHOOMI SLOKA!",
+ "title_te": "భూమాత శ్లోకం",
+ "hero_label": "BHOOMI DEVI",
+ "lines": [
+  {
+   "te": "సముద్రవసనే దేవి",
+   "tr": "Samudra Vasane Devi",
+   "mean_te": "సముద్రాన్నే చీరగా కట్టుకున్న ఓ భూదేవీ",
+   "mean_en": "O Goddess who wears the ocean as her sari"
+  },
+  {
+   "te": "పర్వతస్తనమండలే",
+   "tr": "Parvata Stana Mandale",
+   "mean_te": "కొండలనే ఆభరణాలుగా ధరించిన తల్లీ",
+   "mean_en": "Mother adorned with the mountains"
+  },
+  {
+   "te": "విష్ణుపత్ని నమస్తుభ్యం",
+   "tr": "Vishnu Patni Namastubhyam",
+   "mean_te": "విష్ణుమూర్తి దేవేరీ, నీకు నమస్కారం",
+   "mean_en": "Wife of Vishnu, I bow to you"
+  },
+  {
+   "te": "పాదస్పర్శం క్షమస్వ మే",
+   "tr": "Pada Sparsham Kshamasva Me",
+   "mean_te": "నా కాళ్ళతో నిన్ను తాకుతున్నాను, నన్ను క్షమించు",
+   "mean_en": "Forgive me for touching you with my feet"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      1.27
+     ],
+     [
+      1.76,
+      2.31
+     ]
+    ],
+    "meaning_at": 3.09
+   }
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      1.4
+     ]
+    ],
+    "meaning_at": 2.17
+   }
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      1.0
+     ],
+     [
+      1.73,
+      2.73
+     ]
+    ],
+    "meaning_at": 3.74
+   }
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3",
+   "fix": {
+    "words": [
+     [
+      0.05,
+      1.2
+     ],
+     [
+      1.97,
+      2.83
+     ],
+     [
+      3.36,
+      3.68
+     ]
+    ],
+    "meaning_at": 4.33
+   }
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "జై భూమాతా!",
+   "caption_en": "JAI BHOOMI MATA!"
+  }
+ ],
+ "word_timings": {
+  "02_full.mp3": [
+   [
+    0.05,
+    1.2
+   ],
+   [
+    1.2,
+    1.83
+   ],
+   [
+    2.6,
+    4.15
+   ],
+   [
+    5.1,
+    6.0
+   ],
+   [
+    6.0,
+    7.0
+   ],
+   [
+    7.86,
+    8.9
+   ],
+   [
+    8.9,
+    9.8
+   ],
+   [
+    9.8,
+    10.3
+   ]
+  ],
+  "10_sung.mp3": [
+   [
+    2.5,
+    5.6
+   ],
+   [
+    5.6,
+    7.1
+   ],
+   [
+    11.8,
+    16.2
+   ],
+   [
+    20.4,
+    22.6
+   ],
+   [
+    22.6,
+    25.0
+   ],
+   [
+    29.9,
+    31.9
+   ],
+   [
+    31.9,
+    33.6
+   ],
+   [
+    33.6,
+    34.7
+   ]
+  ]
+ }
+}
