@@ -8,21 +8,24 @@ html,body { margin:0; background:var(--bg); }
 #stage { position:relative; width:1080px; height:1920px; overflow:hidden; background:var(--bg);
   font-family:'Baloo Tammudu 2', sans-serif; font-weight:800; color:var(--ink); }
 .abs { position:absolute; left:0; width:1080px; text-align:center; }
+/* Instagram covers the bottom ~440 px and the top ~250 px: text stays in y 250-1480, the picture is scaled to leave room (owner Reel ref, 21 Dec 2026) */
+#art, #labels { transform:scale(.62); transform-origin:540px 330px; }
+#labels { position:absolute; left:0; top:0; width:1080px; height:1920px; }
 #art { top:330px; height:1080px; }
 #art > svg, #art > img { position:absolute; left:0; top:0; width:1080px; height:1080px; }
-#hook { top:120px; }
+#hook { top:310px; }
 #hook .big { font-size:96px; color:var(--saf); line-height:1.15; }
 #hook .small { font-size:58px; color:var(--ink); line-height:1.25; }
-#head { top:190px; font-size:42px; color:var(--ink); }
+#head { top:260px; font-size:42px; color:var(--ink); }
 #head span { display:inline-block; padding:0 26px 8px; border-bottom:5px solid var(--saf); }
-#block { top:1415px; padding:0 50px; box-sizing:border-box; }
-#verse { font-size:80px; line-height:1.2; }
+#block { top:1070px; padding:0 50px; box-sizing:border-box; }
+#verse { font-size:64px; line-height:1.2; }
 #verse .w { background-clip:text; -webkit-background-clip:text; color:transparent; }
-#mean { font-size:56px; line-height:1.28; margin-top:16px; }
-#en { font-size:38px; line-height:1.3; margin-top:12px; color:var(--muted); }
+#mean { font-size:46px; line-height:1.28; margin-top:16px; }
+#en { font-size:32px; line-height:1.3; margin-top:12px; color:var(--muted); }
 .hi { color:var(--saf); }
 .label { position:absolute; font-size:36px; color:var(--saf); background:#FFF8EC; padding:4px 22px 0; border-radius:26px; border:4px solid var(--saf); white-space:nowrap; transform:translate(-50%,-50%); }
-#end { top:1420px; }
+#end { top:1100px; }
 #end .l1 { font-size:54px; line-height:1.3; padding:0 60px; }
 #end .ask { display:inline-block; margin-top:34px; font-size:46px; line-height:1.3; color:#fff; background:var(--saf); border-radius:44px; padding:22px 44px 14px; }
 </style></head>
