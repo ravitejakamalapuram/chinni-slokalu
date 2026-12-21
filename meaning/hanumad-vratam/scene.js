@@ -52,7 +52,7 @@ async function buildScene(art, tl, S) {
       <path d="M60 900 Q100 790 540 775 Q980 790 1020 900 Q1020 965 540 970 Q60 965 60 900z" fill="#A6CF72"/>
       <rect id="storm" x="-400" y="-60" width="1900" height="1160" fill="url(#stg)" stroke="none" opacity="0"/>
       <!-- G1: Hanuman + hanging thread + calendar + lamps -->
-      <g id="g1">
+      <g id="g1" opacity="0">
         <g id="hanG"></g>
         <g id="lamps"></g>
         <g id="cal" opacity="0"><rect x="-120" y="-130" width="240" height="270" rx="26" fill="#FFFFFF"/><path d="M-120-104 v-0 a26 26 0 0 1 26-26 h188 a26 26 0 0 1 26 26 v52 h-240z" fill="#D93A2B"/><text y="-78" text-anchor="middle" font-family="Baloo Tammudu 2" font-weight="800" font-size="40" fill="#fff" stroke="none">DEC</text><text y="56" text-anchor="middle" font-family="Baloo Tammudu 2" font-weight="800" font-size="150" fill="#2E2118" stroke="none">22</text><text y="112" text-anchor="middle" font-family="Baloo Tammudu 2" font-weight="800" font-size="32" fill="#E8742A" stroke="none">మంగళవారం</text></g>
@@ -60,12 +60,13 @@ async function buildScene(art, tl, S) {
         <g id="badge" opacity="0"><circle r="86" fill="#E8742A"/><text y="34" text-anchor="middle" font-family="Baloo Tammudu 2" font-weight="800" font-size="104" fill="#fff" stroke="none">13</text></g>
       </g>
       <!-- G3: story stage -->
-      <g id="g3" opacity="0">
+      <g id="g3">
         <g id="picFrame">${frame('pf', 0, 0, 260, 300)}<g id="picHan"></g></g>
         <g id="krishnaG"></g>
         ${person('dr', { skin: '#E9B58A', hair: '#2A1A14', cloth: '#E8742A', trim: '#D93A2B', kind: 'draupadi' }).replace('<g id="dr">', '<g id="drG"><g id="dr">')}</g>
         <g id="ring" opacity="0"><ellipse rx="30" ry="14" fill="none" stroke="#F2B705" stroke-width="12"/><circle cx="-30" cy="0" r="9" fill="#E8742A" stroke-width="3"/><circle cx="30" cy="0" r="9" fill="#E8742A" stroke-width="3"/><circle cy="14" r="9" fill="#E8742A" stroke-width="3"/></g>
         <g id="arjG">${person('ar', { skin: '#D9A173', hair: '#241810', cloth: '#3E7CC4', trim: '#F6C343', kind: 'arjuna' })}</g>
+        <g id="b13" opacity="0"><rect x="-300" y="-70" width="600" height="140" rx="70" fill="#D93A2B"/><text y="30" text-anchor="middle" font-family="Baloo Tammudu 2" font-weight="800" font-size="72" fill="#fff" stroke="none">13 ఏళ్ల కష్టాలు!</text></g>
         <g id="bub" opacity="0"><path d="M-150-60 h300 a40 40 0 0 1 40 40 v20 a40 40 0 0 1-40 40 h-130 l-30 52 l-10-52 h-130 a40 40 0 0 1-40-40 v-20 a40 40 0 0 1 40-40z" fill="#FFFFFF"/><text y="12" text-anchor="middle" font-family="Baloo Tammudu 2" font-weight="800" font-size="52" fill="#D93A2B" stroke="none">కోతి పూజ!</text></g>
       </g>
       <!-- G5: 13 tiles and Vyasa -->
@@ -106,6 +107,7 @@ async function buildScene(art, tl, S) {
   $('#ring').setAttribute('transform', 'translate(655 800)');
   $('#vyG').setAttribute('transform', 'translate(160 1010) scale(.82)');
   $('#bub').setAttribute('transform', 'translate(860 360)');
+  $('#b13').setAttribute('transform', 'translate(300 290)');
   $('#tot').setAttribute('transform', 'translate(540 720)');
   $('#badge').setAttribute('transform', 'translate(900 560)');
   $('#cal').setAttribute('transform', 'translate(170 420)');
@@ -143,87 +145,105 @@ async function buildScene(art, tl, S) {
   tl.to(cam, { s: 1.0, duration: 6, ease: 'sine.inOut' }, L[2]);
   tl.fromTo(cam, { s: 1.0 }, { s: 1.05, duration: END - L[5], ease: 'sine.inOut', immediateRender: false }, L[5]);
 
-  // ---- L1: thread appears over Hanuman, 13 knots pop, badge
-  fade('#t1', 0.3, 0.7);
-  tl.fromTo('#th1', { strokeDasharray: 1200, strokeDashoffset: 1200 }, { strokeDashoffset: 0, duration: 1.2, ease: 'power1.out', immediateRender: false }, 0.3);
-  A('.th1k', { s: 0 }, { s: 1, each: 0.33, duration: 0.4, ease: 'back.out(3)' }, 1.4, 0, 0);
-  tl.fromTo('.th1k', { opacity: 0 }, { opacity: 1, each: 0.33, duration: 0.2, immediateRender: false }, 1.4);
-  show('tgHan', 0.6, 3.0);
-  fade('#badge', 5.6, 5.9); A('#badge', { s: 0.2 }, { s: 1, duration: 0.5, ease: 'back.out(3)' }, 5.6, 0, 0);
-  A('#badge', { r: 0 }, { r: 8, ...loop(0.6) }, 6.2, 0, 0);
-  // thread shakes at the end of L1 (the question): swings away
-  tl.to('#t1', { opacity: 0, duration: 0.4 }, L[1] - 0.6);
-  tl.to('#badge', { opacity: 0, duration: 0.3 }, L[1] - 0.4);
-  // ---- L2: calendar, lamps, tags
-  fade('#cal', L[1] + 0.3, L[1] + 0.6); A('#cal', { s: 0.3, r: -14 }, { s: 1, r: 0, duration: 0.6, ease: 'back.out(2.5)' }, L[1] + 0.3, 0, 0);
-  show('tgTri', L[1] + 3.4, L[2] - 0.3);
-  tl.fromTo('.lp', { opacity: 0 }, { opacity: 1, each: 0.25, duration: 0.3, immediateRender: false }, L[1] + 1.2);
-  A('.lp', { s: 0.3 }, { s: 1, each: 0.25, duration: 0.5, ease: 'back.out(3)' }, L[1] + 1.2, 0, 22);
-  tl.to('#cal', { opacity: 0, duration: 0.3 }, L[2] - 0.35);
-  tl.to('.lp', { opacity: 0, duration: 0.3 }, L[2] - 0.3);
-  // ---- hand over to the story stage
-  tl.to('#g1', { opacity: 0, duration: 0.4 }, L[2] - 0.1); tl.to('#g3', { opacity: 1, duration: 0.4 }, L[2] - 0.1);
-  // ---- L3: Krishna and Draupadi, thread ring appears on her wrist, picture glows
+  // ---- HOOK (cold open on the story stage): Arjuna snatches the thread, storm, "13 years"
+  tl.set('#krishnaG', { opacity: 0 }, 0); tl.set('#picFrame', { opacity: 0 }, 0);
+  tl.set(X('#arjG'), { x: -470 }, 0);
+  tl.set(X('#dr-aR', 80, -182), { r: -35 }, 0);
+  tl.set('#ring', { opacity: 1 }, 0);
+  tl.set('#ar-br', { opacity: 1 }, 0); tl.set('#ar-m1', { opacity: 0 }, 0); tl.set('#ar-m2', { opacity: 1 }, 0);
+  tl.fromTo('#bub', { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, 0.3); A('#bub', { s: 0.3 }, { s: 1, duration: 0.4, ease: 'back.out(3)' }, 0.3, 0, 60);
+  A('#ar-aL', { r: 0 }, { r: 40, duration: 0.3, ease: 'power2.out' }, 0.9, -80, -182);
+  tl.to('#storm', { opacity: 0.32, duration: 0.9 }, 0.9);
+  tl.to(X('#ring'), { x: -60, y: -240, r: 520, duration: 0.4, ease: 'power2.out', immediateRender: false }, 1.1);
+  tl.to(X('#ring'), { x: 520, y: -560, r: 1080, s: 0.6, duration: 0.8, ease: 'power1.in', immediateRender: false }, 1.5);
+  tl.to('#ring', { opacity: 0, duration: 0.3 }, 2.1);
+  tl.to('#dr-m1', { opacity: 0, duration: 0.1 }, 1.2); tl.to('#dr-m2', { opacity: 1, duration: 0.1 }, 1.2);
+  tl.fromTo('#b13', { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, 2.6); A('#b13', { s: 0.2 }, { s: 1, duration: 0.5, ease: 'back.out(3)' }, 2.6, 0, 0);
+  A('#b13', { r: 0 }, { r: 3, ...loop(0.5) }, 3.2, 0, 0);
+  show('tgAr', 0.6, 2.6);
+  // hand over to the Hanuman stage
+  tl.to('#g3', { opacity: 0, duration: 0.3 }, L[1] - 0.3); tl.to('#g1', { opacity: 1, duration: 0.3 }, L[1] - 0.3);
+  // reset the story stage while it is hidden
+  const R = L[1] + 1;
+  tl.set('#ar-br', { opacity: 0 }, R); tl.set('#ar-m1', { opacity: 1 }, R); tl.set('#ar-m2', { opacity: 0 }, R);
+  tl.set('#dr-m1', { opacity: 1 }, R); tl.set('#dr-m2', { opacity: 0 }, R);
+  tl.set('#bub', { opacity: 0 }, R); tl.set('#b13', { opacity: 0 }, R); tl.set('#storm', { opacity: 0 }, R);
+  tl.set('#ring', { opacity: 0 }, R); tl.set(X('#ring'), { x: 0, y: 0, r: 0, s: 1 }, R);
+  tl.set(X('#arjG'), { x: 0 }, R); tl.set(X('#dr-aR', 80, -182), { r: 0 }, R); tl.set(X('#ar-aL', -80, -182), { r: 0 }, R);
+  // ---- L2: Hanuman, calendar, lamps, then the 13-knot thread draws over him
+  show('tgHan', L[1] + 0.2, L[1] + 2.6);
+  tl.fromTo('#cal', { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, L[1] + 0.3); A('#cal', { s: 0.3, r: -14 }, { s: 1, r: 0, duration: 0.6, ease: 'back.out(2.5)' }, L[1] + 0.3, 0, 0);
+  show('tgTri', L[1] + 2.9, L[1] + 5.0);
+  tl.fromTo('.lp', { opacity: 0 }, { opacity: 1, each: 0.2, duration: 0.3, immediateRender: false }, L[1] + 0.8);
+  A('.lp', { s: 0.3 }, { s: 1, each: 0.2, duration: 0.5, ease: 'back.out(3)' }, L[1] + 0.8, 0, 22);
+  tl.to('#cal', { opacity: 0, duration: 0.3 }, L[1] + 5.0);
+  tl.set('#t1', { opacity: 1 }, L[1] + 5.0);
+  tl.fromTo('#th1', { strokeDasharray: 1200, strokeDashoffset: 1200 }, { strokeDashoffset: 0, duration: 0.9, ease: 'power1.out', immediateRender: false }, L[1] + 5.0);
+  A('.th1k', { s: 0 }, { s: 1, each: 0.12, duration: 0.3, ease: 'back.out(3)' }, L[1] + 5.4, 0, 0);
+  tl.fromTo('.th1k', { opacity: 0 }, { opacity: 1, each: 0.12, duration: 0.15, immediateRender: false }, L[1] + 5.4);
+  tl.fromTo('#badge', { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, L[1] + 7.0); A('#badge', { s: 0.2 }, { s: 1, duration: 0.5, ease: 'back.out(3)' }, L[1] + 7.0, 0, 0);
+  tl.to('.lp', { opacity: 0, duration: 0.3 }, L[2] - 0.4);
+  tl.to('#t1', { opacity: 0, duration: 0.3 }, L[2] - 0.4); tl.to('#badge', { opacity: 0, duration: 0.3 }, L[2] - 0.4);
+  // ---- L3: story stage again: Krishna and Draupadi, the thread ring appears on her wrist
+  tl.to('#g1', { opacity: 0, duration: 0.3 }, L[2] - 0.2); tl.to('#g3', { opacity: 1, duration: 0.3 }, L[2] - 0.2);
+  tl.to('#krishnaG', { opacity: 1, duration: 0.3 }, L[2]); tl.to('#picFrame', { opacity: 1, duration: 0.3 }, L[2] + 0.2);
   A('#krishnaG', { x: -80 }, { x: 0, duration: 0.7, ease: 'power2.out' }, L[2], 0, 0);
   A('#picFrame', { s: 0.3 }, { s: 1, duration: 0.6, ease: 'back.out(2.5)' }, L[2] + 0.3, 130, 150);
-  show('tgKr', L[2] + 0.8, L[2] + 3.6); show('tgDr', L[2] + 2.2, L[3] - 0.3);
+  show('tgKr', L[2] + 0.6, L[2] + 3.0); show('tgDr', L[2] + 2.8, L[3] - 0.3);
   A('#dr-aR', { r: 0 }, { r: -35, duration: 0.5, ease: 'power2.out' }, L[2] + 4.2, 80, -182);
-  tl.fromTo('#ring', { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, L[2] + 5.0);
-  tl.fromTo(X('#ring'), { x: 0, y: 0, s: 0.2 }, { x: 0, y: 0, s: 1, duration: 0.5, ease: 'back.out(3)', immediateRender: false }, L[2] + 5.0);
-  // the ring sits at Draupadi's raised wrist: set absolute placement via base transform below
+  tl.fromTo('#ring', { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, L[2] + 5.2);
+  tl.fromTo(X('#ring'), { x: 0, y: 0, s: 0.2 }, { x: 0, y: 0, s: 1, duration: 0.5, ease: 'back.out(3)', immediateRender: false }, L[2] + 5.2);
   A('#drG', { y: 0 }, { y: -8, ...loop(1.1) }, L[2], 0, 0);
   A('#krishnaG', { y: 0 }, { y: -6, ...loop(1.3) }, L[2] + 1, 0, 0);
   // ---- L4: Arjuna storms in, grabs the ring, throws it, sky darkens
-  A('#arjG', { x: 0 }, { x: -470, duration: 1.1, ease: 'power2.out' }, L[3] + 0.1, 0, 0);
-  show('tgAr', L[3] + 1.0, L[3] + 3.4);
-  tl.to('#ar-br', { opacity: 1, duration: 0.1 }, L[3] + 1.2); tl.to('#ar-m1', { opacity: 0, duration: 0.1 }, L[3] + 1.2); tl.to('#ar-m2', { opacity: 1, duration: 0.1 }, L[3] + 1.2);
-  tl.to('#bub', { opacity: 1, duration: 0.25 }, L[3] + 1.4); A('#bub', { s: 0.3 }, { s: 1, duration: 0.45, ease: 'back.out(3)' }, L[3] + 1.4, 0, 60);
-  A('#ar-aL', { r: 0 }, { r: 40, duration: 0.4, ease: 'power2.out' }, L[3] + 2.6, -80, -182);
-  tl.to('#storm', { opacity: 0.32, duration: 1.2 }, L[3] + 2.6);
-  // ring flies off in an arc
-  tl.to(X('#ring'), { x: -60, y: -240, r: 520, duration: 0.45, ease: 'power2.out', immediateRender: false }, L[3] + 3.0);
-  tl.to(X('#ring'), { x: 520, y: -560, r: 1080, s: 0.6, duration: 0.9, ease: 'power1.in', immediateRender: false }, L[3] + 3.45);
-  tl.to('#ring', { opacity: 0, duration: 0.3 }, L[3] + 4.0);
-  tl.to('#dr-m1', { opacity: 0, duration: 0.1 }, L[3] + 3.2); tl.to('#dr-m2', { opacity: 1, duration: 0.1 }, L[3] + 3.2);
-  tl.to('#bub', { opacity: 0, duration: 0.3 }, L[3] + 4.0);
-  A('#drG', { s: 1 }, { s: 0.96, duration: 0.4 }, L[3] + 3.2, 0, 0);
+  A('#arjG', { x: 0 }, { x: -470, duration: 1.0, ease: 'power2.out' }, L[3] + 0.1, 0, 0);
+  show('tgAr', L[3] + 0.9, L[3] + 3.2);
+  tl.to('#ar-br', { opacity: 1, duration: 0.1 }, L[3] + 1.1); tl.to('#ar-m1', { opacity: 0, duration: 0.1 }, L[3] + 1.1); tl.to('#ar-m2', { opacity: 1, duration: 0.1 }, L[3] + 1.1);
+  tl.fromTo('#bub', { opacity: 0 }, { opacity: 1, duration: 0.25, immediateRender: false }, L[3] + 1.4); A('#bub', { s: 0.3 }, { s: 1, duration: 0.45, ease: 'back.out(3)' }, L[3] + 1.4, 0, 60);
+  A('#ar-aL', { r: 0 }, { r: 40, duration: 0.4, ease: 'power2.out' }, L[3] + 3.4, -80, -182);
+  tl.to('#storm', { opacity: 0.32, duration: 1.2 }, L[3] + 3.4);
+  tl.to(X('#ring'), { x: -60, y: -240, r: 520, duration: 0.45, ease: 'power2.out', immediateRender: false }, L[3] + 3.8);
+  tl.to(X('#ring'), { x: 520, y: -560, r: 1080, s: 0.6, duration: 0.9, ease: 'power1.in', immediateRender: false }, L[3] + 4.25);
+  tl.to('#ring', { opacity: 0, duration: 0.3 }, L[3] + 4.8);
+  tl.to('#dr-m1', { opacity: 0, duration: 0.1 }, L[3] + 4.0); tl.to('#dr-m2', { opacity: 1, duration: 0.1 }, L[3] + 4.0);
+  tl.to('#bub', { opacity: 0, duration: 0.3 }, L[3] + 4.9);
   // ---- L5: Vyasa, 12 green tiles, 1 purple tile, 13 ఏళ్లు
   tl.to('#storm', { opacity: 0, duration: 0.5 }, L[4] - 0.1);
   tl.to('#g3', { opacity: 0, duration: 0.4 }, L[4] - 0.1); tl.to('#g5', { opacity: 1, duration: 0.4 }, L[4] - 0.1);
-  A('#vyG', { x: -80 }, { x: 0, duration: 0.7, ease: 'power2.out' }, L[4], 0, 0);
-  show('tgVy', L[4] + 0.2, L[4] + 2.8);
+  A('#vyG', { x: -80 }, { x: 0, duration: 0.7, ease: 'power2.out' }, L[4] + 6.0, 0, 0);
+  show('tgVy', L[4] + 6.2, L[5] - 0.3); tl.set('#vyG', { opacity: 0 }, 0); tl.to('#vyG', { opacity: 1, duration: 0.3 }, L[4] + 6.0);
   document.querySelectorAll('#g5 .tile').forEach((el, i) => {
-    const at = i < 12 ? L[4] + 4.3 + i * 0.17 : L[4] + 7.2;
+    const at = i < 12 ? L[4] + 0.9 + i * 0.17 : L[4] + 4.0;
     tl.fromTo(el, { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, at);
     tl.fromTo(el.querySelector('.tin'), { scale: 0.3 }, { scale: 1, duration: 0.4, ease: 'back.out(3)', transformOrigin: '0 0', immediateRender: false }, at);
   });
-  tl.fromTo('#tot', { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, L[4] + 8.8); A('#tot', { s: 0.4 }, { s: 1, duration: 0.5, ease: 'back.out(3)' }, L[4] + 8.8, 0, 0);
+  tl.fromTo('#tot', { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, L[4] + 6.0); A('#tot', { s: 0.4 }, { s: 1, duration: 0.5, ease: 'back.out(3)' }, L[4] + 6.0, 0, 0);
   // tiles start hidden
   tl.set('#g5 .tile', { opacity: 0 }, 0);
   // ---- L6: river, kalasam, picture, 5 betel leaves
   tl.to('#storm', { opacity: 0, duration: 0.6 }, L[5]);
   tl.to('#g5', { opacity: 0, duration: 0.4 }, L[5] - 0.1); tl.to('#g6', { opacity: 1, duration: 0.4 }, L[5] - 0.1);
   A('#kalG', { y: 40 }, { y: 0, duration: 0.7, ease: 'back.out(2)' }, L[5], 0, 0);
-  show('tgKa', L[5] + 0.8, L[5] + 4.0);
-  A('.dr', { y: -40, x: 0 }, { y: 120, each: 0.3, duration: 0.8, ease: 'power1.in', repeat: 3 }, L[5] + 1.6, 0, 0);
+  show('tgKa', L[5] + 2.2, L[5] + 4.6);
+  A('.dr', { y: -40, x: 0 }, { y: 120, each: 0.3, duration: 0.8, ease: 'power1.in', repeat: 3 }, L[5] + 2.4, 0, 0);
   tl.set('#drops', { x: 300, y: 310 }, 0);
-  A('#picFrame2', { s: 0.3 }, { s: 1, duration: 0.6, ease: 'back.out(2.5)' }, L[5] + 3.2, 770, 480);
+  A('#picFrame2', { s: 0.3 }, { s: 1, duration: 0.6, ease: 'back.out(2.5)' }, L[5] + 4.2, 770, 480);
   tl.fromTo('.lf', { opacity: 0 }, { opacity: 1, each: 0.45, duration: 0.25, immediateRender: false }, L[5] + 6.0);
-  A('.lf', { s: 0.2 }, { s: 1, each: 0.45, duration: 0.4, ease: 'back.out(3)' }, L[5] + 6.0, 0, 0);
-  show('tgBe', L[5] + 6.0, L[6] - 0.3);
+  A('.lf', { s: 0.2 }, { s: 1, each: 0.4, duration: 0.4, ease: 'back.out(3)' }, L[5] + 5.6, 0, 0);
+  show('tgBe', L[5] + 5.6, L[6] - 0.3);
   A('#kalG', { y: 0 }, { y: -8, ...loop(1.4) }, L[5] + 1, 0, 0);
   // ---- L7: thread, knots, wrist ring, 13 chips
   tl.to('#g6', { opacity: 0, duration: 0.4 }, L[6] - 0.1); tl.to('#g7', { opacity: 1, duration: 0.4 }, L[6] - 0.1);
   tl.fromTo('#th7', { strokeDasharray: 1300, strokeDashoffset: 1300 }, { strokeDashoffset: 0, duration: 1.0, ease: 'power1.out', immediateRender: false }, L[6] + 0.1);
-  A('.th7k', { s: 0 }, { s: 1, each: 0.25, duration: 0.35, ease: 'back.out(3)' }, L[6] + 1.0, 0, 0);
-  tl.fromTo('.th7k', { opacity: 0 }, { opacity: 1, each: 0.25, duration: 0.15, immediateRender: false }, L[6] + 1.0);
-  show('tgTu', L[6] + 0.3, L[6] + 4.0);
-  tl.to('#t7', { opacity: 0, duration: 0.4 }, L[6] + 4.6);
-  tl.set('#wrist', { opacity: 0 }, 0); tl.to('#wrist', { opacity: 1, duration: 0.4 }, L[6] + 4.7);
-  A('#wrist', { s: 0.6 }, { s: 1.15, duration: 0.6, ease: 'back.out(2)' }, L[6] + 4.7, 0, 0);
+  A('.th7k', { s: 0 }, { s: 1, each: 0.22, duration: 0.35, ease: 'back.out(3)' }, L[6] + 0.8, 0, 0);
+  tl.fromTo('.th7k', { opacity: 0 }, { opacity: 1, each: 0.22, duration: 0.15, immediateRender: false }, L[6] + 0.8);
+  show('tgTu', L[6] + 0.2, L[6] + 3.6);
+  tl.to('#t7', { opacity: 0, duration: 0.4 }, L[6] + 4.3);
+  tl.set('#wrist', { opacity: 0 }, 0); tl.to('#wrist', { opacity: 1, duration: 0.4 }, L[6] + 4.5);
+  A('#wrist', { s: 0.6 }, { s: 1.15, duration: 0.6, ease: 'back.out(2)' }, L[6] + 4.5, 0, 0);
   tl.set('#chips .chip', { opacity: 0 }, 0);
-  tl.fromTo('#chips .chip', { opacity: 0 }, { opacity: 1, each: 0.2, duration: 0.2, immediateRender: false }, L[6] + 7.2);
-  A('#chips .chip', { s: 0.2 }, { s: 1, each: 0.2, duration: 0.35, ease: 'back.out(3)' }, L[6] + 7.2, 0, 0);
+  tl.fromTo('#chips .chip', { opacity: 0 }, { opacity: 1, each: 0.13, duration: 0.2, immediateRender: false }, L[6] + 6.2);
+  A('#chips .chip', { s: 0.2 }, { s: 1, each: 0.13, duration: 0.35, ease: 'back.out(3)' }, L[6] + 6.2, 0, 0);
   // ---- L8: Hanuman glows, lamps, flowers
   tl.to('#g7', { opacity: 0, duration: 0.4 }, L[7] - 0.1); tl.to('#g1', { opacity: 1, duration: 0.4 }, L[7] - 0.1);
   tl.fromTo('.lp', { opacity: 0 }, { opacity: 1, each: 0.12, duration: 0.2, immediateRender: false }, L[7]);

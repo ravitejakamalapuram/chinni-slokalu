@@ -16,3 +16,6 @@ Owner ask 20 Dec 2026 (reference: IG Reel DhJwYGwthKP by @the.creatorsarc, 71 s,
 - "Om Namo Vayunandanaya" mantra, sindoor as part of the vrata, "bathe, Ganapati puja first" (generic, fine, but not in our sources).
 ## Voice
 Gemini TTS Achernar (free), 8 lines, silence-trimmed, music bed = synthetic tanpura + pad (no recorded music). Transcription of every clip matched the script (Arjuna's name read ar-ju-nu-du after one redo with a spelling hint). Telugu not native-checked.
+
+## v2 (21 Dec): cold-open hook
+Same story and sources. Owner asked for better hooks. Changes: opens on Arjuna throwing the thread away with the stakes ("13 years of hardship, don't make this mistake today"), date and thread reveal merged into line 2, story told as a rewind ("as the story goes"), 65 s instead of 78 s. Voice lines carry a phonetic hint for "Arjuna" in gen.py (not read aloud).
