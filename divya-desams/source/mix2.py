@@ -8,8 +8,9 @@ def put(k,at):
     sr,d=w.read(f'/tmp/work/clips_el/{k}.wav');d=d.astype(float)/32768
     if sr!=SR:d=resample_poly(d,SR,sr)
     i=int(at*SR);nar[i:i+len(d)]+=d[:N-i]
-put('hook',.2)
+put('hook',.2);put('intro',T['intro']+.25)
 for i,s in enumerate(T['starts']):put(f'p{i+1:02d}',s+.25)
+put('p09b',T['nine']+.25)
 put('outro',T['outro']+.3)
 w.write('/tmp/work/narration_only.wav',SR,(nar*.9*32767).astype(np.int16))
 Sa=146.83;mus=np.zeros(N)
