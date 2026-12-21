@@ -3,14 +3,18 @@ const scenes=[];
 function mk(fn,st,en){const root=G(sv),cam=G(root);CUR={g:cam,A:[],root,cam,st,en};scenes.push(CUR);fn();return CUR}
 const BLUE='#6ec8ff',GOLD='#ffd23f';
 const hookDots=[];
-function hookScene(){sky(['#07061a','#1a1240','#3a1a5a']);stars(80,21);chakra(540,860,420,'#ffd98a',.16);const hp=indiaOutline(null,90,200,1.4,3,.9);A().push(l=>hp.setAttribute('opacity',.9*eo(cl((l-.1)/1.0))));
+function hookScene(){sky(['#07061a','#1a1240','#3a1a5a']);stars(80,21);chakra(540,860,420,'#ffd98a',.16);const hp=indiaOutline(null,90,200,1.4,3,.9);A().push(l=>hp.setAttribute('opacity',.9*eo(cl((l+.4)/.8))));
  PL.forEach((p,i)=>{const[x,y]=mp(p[5],p[6],90,200,1.4);const g=G(null);E('circle',{r:30,fill:glow('#8fd8ff'),style:'mix-blend-mode:screen'},g);E('circle',{r:6,fill:'#fff'},g);hookDots.push({g,x,y,i})});
- A().push(l=>hookDots.forEach(d=>{const t0=.6+d.i*.18,u=eb(cl((l-t0)/.35));d.g.setAttribute('opacity',cl((l-t0)/.2));d.g.setAttribute('transform',`translate(${d.x} ${d.y}) scale(${lerp(.2,1,u)*(1+.1*Math.sin(l*6+d.i))})`)}));
- const ring=E('circle',{cx:mp(15.8,80.2,90,200,1.4)[0],cy:mp(15.8,80.2,90,200,1.4)[1],r:150,fill:'none',stroke:'#ffd98a','stroke-width':3,'stroke-dasharray':'8 8'});A().push(l=>ring.setAttribute('opacity',cl((l-2)/.5)*.8))}
+ A().push(l=>hookDots.forEach(d=>{const t0=-.2+d.i*.1,u=eb(cl((l-t0)/.35));d.g.setAttribute('opacity',cl((l-t0)/.2));d.g.setAttribute('transform',`translate(${d.x} ${d.y}) scale(${lerp(.2,1,u)*(1+.1*Math.sin(l*6+d.i))})`)}));
+ const ring=E('circle',{cx:mp(15.8,80.2,90,200,1.4)[0],cy:mp(15.8,80.2,90,200,1.4)[1],r:150,fill:'none',stroke:'#ffd98a','stroke-width':3,'stroke-dasharray':'8 8'});A().push(l=>ring.setAttribute('opacity',cl((l-1.2)/.5)*.8))}
 function outroScene(){sky(['#07061a','#1a1240','#3a1a5a']);stars(80,22);chakra(540,760,380,'#ffd98a',.3);E('circle',{cx:540,cy:760,r:400,fill:glow('#ffb347'),opacity:.35,style:'mix-blend-mode:screen'});
  const hp=indiaOutline(null,250,420,.8,2.4,.6);for(const i of[8,9]){const[x,y]=mp(PL[i][5],PL[i][6],250,420,.8);const g=G(null,{transform:`translate(${x} ${y})`});E('circle',{r:46,fill:glow('#ffd23f'),style:'mix-blend-mode:screen'},g);E('circle',{r:7,fill:'#fff3c4'},g)}
  namam(540,1010,1.2,.95);diyas(14,23)}
-mk(hookScene,0,T.hook);
+function introScene(){sky(['#07061a','#1a1240','#3a1a5a']);stars(70,31);chakra(540,780,430,'#ffd98a',.14);E('circle',{cx:540,cy:780,r:380,fill:glow('#ffb347'),opacity:.25,style:'mix-blend-mode:screen'});
+ const beads=[];for(let i=0;i<108;i++){const a=i/108*Math.PI*2-Math.PI/2,x=540+Math.cos(a)*330,y=780+Math.sin(a)*330,gold=i>=106;const g=G(null,{transform:`translate(${x} ${y})`});E('circle',{r:gold?19:11,fill:glow(gold?'#ffd23f':'#8fd8ff'),style:'mix-blend-mode:screen'},g);E('circle',{r:gold?9:5.5,fill:gold?'#ffe9a8':'#cfeaff'},g);beads.push({g,i,gold,a})}
+ A().push(l=>beads.forEach(b=>{const u=cl((l-.1-b.i*.018)/.3);b.g.setAttribute('opacity',u);const k=b.gold?1+.25*Math.sin(l*5):1;b.g.setAttribute('transform',`translate(${540+Math.cos(b.a)*330} ${780+Math.sin(b.a)*330}) scale(${u*k})`)}));
+ namam(540,780,1.5,.9);diyas(12,33)}
+mk(hookScene,0,T.hook);mk(introScene,T.hook,S[0]);
 for(let i=0;i<N;i++){const st=S[i],en=i<N-1?S[i+1]:T.outro;mk(SC[i],st,en)}
 mk(outroScene,T.outro,T.total);
 // ---------- map inset (AP and Telangana zoom) + India mini-map
@@ -29,27 +33,29 @@ const mdots=PL.map(p=>{const[x,y]=mp(p[5],p[6],UIM[0],UIM[1]+14,UIM[2]/612);retu
 const idxAt=t=>{let k=-1;for(let i=0;i<N;i++)if(t>=S[i])k=i;return k};
 const $c=id=>document.getElementById(id);
 function render(t,cover){
- const inHook=cover||t<T.hook,inOutro=!cover&&t>=T.outro,k=cover?-1:idxAt(t);
+ const inHook=cover||t<T.hook,inIntro=!cover&&t>=T.hook&&t<S[0],inOutro=!cover&&t>=T.outro,k=cover?-1:idxAt(t);
  scenes.forEach((sc,ix)=>{let vis=false,l=0,op=1;
   if(cover){vis=ix===0;l=T.hook-.1}else{const st=sc.st-(ix?.4:0);if(t>=st&&t<sc.en+.02){vis=true;l=t-st;op=ix?cl((t-st)/.4):1}}
   sc.root.style.display=vis?'':'none';if(!vis)return;sc.root.setAttribute('opacity',op);
   const dur=sc.en-sc.st+.4;const z=1+.08*cl(l/dur);sc.cam.setAttribute('transform',`translate(0 100) translate(540 640) scale(${z}) translate(-540 -640)`);sc.A.forEach(f=>f(l))});
- const showMap=!inHook&&!inOutro;ui.setAttribute('opacity',showMap?1:0);
+ const showMap=!inHook&&!inIntro&&!inOutro;ui.setAttribute('opacity',showMap?1:0);
  const ddFound=k<0?0:PL.slice(0,k+1).filter(p=>p[7]).length;
  idots.forEach((d,i)=>{const lit=k>=i,col=d.dd?GOLD:BLUE;d.c.setAttribute('fill',lit?col:'#fff');d.c.setAttribute('opacity',lit?1:.3);d.c.setAttribute('r',k===i?10:6);d.gl2.setAttribute('opacity',lit?.95:0)});
  mdots.forEach((d,i)=>{const lit=k>=i;d.setAttribute('fill',lit?(PL[i][7]?GOLD:BLUE):'#fff');d.setAttribute('opacity',lit?1:.4);d.setAttribute('r',k===i?5:3)});
  if(k>=0&&showMap){const d=idots[k],u=((t-S[k])*1.1)%1;iping.setAttribute('cx',d.x);iping.setAttribute('cy',d.y);iping.setAttribute('r',12+u*34);iping.setAttribute('opacity',(1-u)*.9);iping.setAttribute('stroke',d.dd?GOLD:BLUE);
   iname.textContent=PL[k][1];const nx=cl(d.x,INS[0]+80,INS[0]+INS[2]-80);iname.setAttribute('x',nx);iname.setAttribute('y',d.y>INS[1]+60?d.y-24:d.y+42);iname.setAttribute('opacity',cl((t-S[k])/.3))}else{iping.setAttribute('opacity',0);iname.setAttribute('opacity',0)}
- const hk=$('hk'),hk2=$('hk2'),chip=$c('chip'),nm=$('nm'),te=$('te'),dei=$c('dei'),loc=$c('loc'),fam=$('fam'),cnt=$c('cnt');
- [hk,hk2,chip,nm,te,dei,loc,fam,cnt].forEach(e=>{e.style.opacity=0;e.innerHTML=''});$('title').style.opacity=inHook&&!cover?0:.95;
- if(inHook){const l=cover?9:t;hk.style.top='1290px';hk.innerHTML='108 దివ్య దేశాలు';hk.style.opacity=eo(cl((l-.2)/.5));hk.style.transform=`scale(${lerp(.85,1,eb(cl((l-.2)/.5)))})`;
-  hk2.style.top='1470px';hk2.innerHTML='ఆంధ్ర–తెలంగాణలో ఉన్నవి కేవలం <span style="color:#ffd23f;font-weight:700;font-size:62px">2</span>!<br>ఏవో చెప్పగలరా? 👇';hk2.style.opacity=eo(cl((l-1.8)/.5))}
+ const hk=$('hk'),hk2=$('hk2'),chip=$c('chip'),nm=$('nm'),te=$('te'),dei=$c('dei'),loc=$c('loc'),fam=$('fam'),cnt=$c('cnt'),tag=$c('tag');
+ [hk,hk2,chip,nm,te,dei,loc,fam,cnt,tag].forEach(e=>{e.style.opacity=0;e.innerHTML=''});hk.style.fontSize='';tag.style.top='';fam.style.top='';fam.style.fontSize='';fam.style.lineHeight='';hk2.style.top='';$('title').style.opacity=inHook&&!cover?0:.95;
+ if(inHook){const l=cover?9:t;hk.style.top='1290px';hk.innerHTML='108 దివ్య దేశాలు';hk.style.opacity=1;hk.style.transform=`scale(${lerp(.92,1,eb(cl(l/.4)))})`;
+  hk2.style.top='1470px';hk2.innerHTML='ఆంధ్ర–తెలంగాణలో ఉన్నవి కేవలం <span style="color:#ffd23f;font-weight:700;font-size:62px">2</span>!<br>ఏవో చెప్పగలరా? 👇';hk2.style.opacity=1;tag.innerHTML='ప్రామాణిక 108 జాబితా ప్రకారం · per the common list';tag.style.top='112px';tag.style.opacity=.85}
+ else if(inIntro){const l=t-T.hook;hk.style.top='1290px';hk.innerHTML='దివ్య దేశం అంటే?';hk.style.fontSize='86px';hk.style.opacity=eo(cl(l/.4));hk2.style.top='1470px';hk2.innerHTML='ఆళ్వారులు కీర్తించిన<br><span style="color:#ffd23f;font-weight:700;font-size:58px">108</span> విష్ణు క్షేత్రాలు<br><span style="font-size:36px;color:#fff">12 ఆళ్వారులు · 4,000 పాశురాలు</span>';hk2.style.opacity=eo(cl((l-.6)/.5))}
  else if(inOutro){const l=t-T.outro;hk.style.top='1290px';hk.innerHTML='<span style="color:#ffd23f">అహోబిలం + తిరుమల</span>';hk.style.fontSize='74px';hk.style.opacity=eo(cl((l-.3)/.4));hk.style.transform=`scale(${lerp(.85,1,eb(cl((l-.3)/.5)))})`;
-  hk2.style.top='1430px';hk2.innerHTML='మిగతావి గొప్ప క్షేత్రాలే — కానీ<br>108 దివ్య దేశాల జాబితాలో లేవు<br><span style="color:#fff">Save & share 🙏</span>';hk2.style.opacity=eo(cl((l-1.4)/.5))}
+  hk2.style.top='1430px';hk2.innerHTML='తెలంగాణలో ఒక్కటీ లేదు. మిగతావి గొప్ప క్షేత్రాలే —<br>కానీ 108 జాబితాలో లేవు<br><span style="color:#fff">Save & share 🙏</span>';tag.innerHTML='ప్రామాణిక 108 జాబితా ప్రకారం';tag.style.top='112px';tag.style.opacity=.85;hk2.style.opacity=eo(cl((l-1.4)/.5))}
  else if(k>=0){const p=PL[k],l=t-S[k],dd=p[7];
-  cnt.innerHTML=`దివ్య దేశాలు &nbsp;<span style="color:#ffd23f">${'★'.repeat(ddFound)}${'☆'.repeat(2-ddFound)}</span> &nbsp;${ddFound} / 2`;cnt.style.opacity=1;
-  chip.innerHTML=dd?'<span style="color:#ffd23f;border-color:#ffd23f;background:rgba(255,210,63,.14)">✦ దివ్య దేశం · 108 లో ఒకటి ✦</span>':'<span style="color:#9fd8ff;border-color:#6ec8ff;background:rgba(110,200,255,.12)">ప్రముఖ విష్ణు క్షేత్రం · దివ్య దేశం కాదు</span>';chip.style.opacity=cl(l/.25);
-  nm.textContent=p[0];nm.style.fontSize=p[0].length>14?'80px':p[0].length>11?'92px':'104px';nm.style.color=dd?'#ffe9a8':'#fff';nm.style.opacity=cl(l/.2);nm.style.transform=`translateY(${(1-eb(cl(l/.5)))*40}px) scale(${lerp(.88,1,eb(cl(l/.5)))})`;
-  te.textContent=p[1];te.style.opacity=eo(cl((l-.3)/.3));dei.textContent=p[2];dei.style.opacity=eo(cl((l-.5)/.3));loc.textContent=p[3];loc.style.opacity=eo(cl((l-.7)/.3));fam.textContent=p[4];fam.style.opacity=eo(cl((l-.95)/.4))}}
+  cnt.innerHTML=`దివ్య దేశాలు &nbsp;<span style="color:#ffd23f">${'★'.repeat(ddFound)}${'☆'.repeat(2-ddFound)}</span> &nbsp;${ddFound} / 2`;cnt.style.opacity=1;tag.innerHTML='ప్రామాణిక 108 జాబితా ప్రకారం';tag.style.opacity=.8;
+  chip.innerHTML=dd?'<span style="color:#ffd23f;border-color:#ffd23f;background:rgba(255,210,63,.14)">✦ దివ్య దేశం · 108 లో ఒకటి ✦</span>':'<span style="color:#9fd8ff;border-color:#6ec8ff;background:rgba(110,200,255,.12)">'+(p[8]||'ప్రముఖ విష్ణు క్షేత్రం · దివ్య దేశం కాదు')+'</span>';chip.style.opacity=cl(l/.25);
+  nm.textContent=p[0];nm.style.fontSize=p[0].length>14?'72px':p[0].length>11?'84px':'94px';nm.style.color=dd?'#ffe9a8':'#fff';nm.style.opacity=cl(l/.2);nm.style.transform=`translateY(${(1-eb(cl(l/.5)))*40}px) scale(${lerp(.88,1,eb(cl(l/.5)))})`;
+  te.textContent=p[1];te.style.opacity=eo(cl((l-.3)/.3));dei.textContent=p[2];dei.style.opacity=eo(cl((l-.5)/.3));loc.textContent=p[3];loc.style.opacity=eo(cl((l-.7)/.3));fam.innerHTML=p[4];fam.style.opacity=eo(cl((l-.95)/.4));
+  if(k===8&&t>=T.nine){const ln=t-T.nine;te.style.opacity=0;dei.style.opacity=0;loc.style.opacity=0;const hi=Math.floor((ln-.3)/T.nStep);fam.style.top='1440px';fam.style.fontSize='44px';fam.style.lineHeight='1.5';fam.style.opacity=1;fam.innerHTML='<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px 10px;text-align:center">'+NINE.map((n,i)=>`<span style="color:${i<=hi?'#ffd23f':'#6a5a4a'};font-weight:${i===hi?700:400};transition:none">${i+1}. ${n}</span>`).join('')+'</div>';nm.style.opacity=1;chip.innerHTML='<span style="color:#ffd23f;border-color:#ffd23f;background:rgba(255,210,63,.14)">✦ నవ నరసింహ క్షేత్రాలు ✦</span>'}}}
 window.render=render;window.DUR=T.total;window.ready=true;render(0);
 </script></body></html>

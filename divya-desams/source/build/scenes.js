@@ -1,15 +1,16 @@
 // ---------- data
 const PL=[
-["Srikurmam","శ్రీకూర్మం","కూర్మనాథ స్వామి","Srikakulam · Andhra Pradesh","కూర్మావతారానికి అంకితమైన ఆలయం",18.271,84.005,0],
-["Simhachalam","సింహాచలం","వరాహ లక్ష్మీ నరసింహ స్వామి","Visakhapatnam · Andhra Pradesh","కొండపై వెలసిన నరసింహ క్షేత్రం",17.766,83.251,0],
-["Annavaram","అన్నవరం","వీర వేంకట సత్యనారాయణ స్వామి","Kakinada · Andhra Pradesh","రత్నగిరి కొండపై సత్యనారాయణ వ్రతం",17.28,82.39,0],
-["Dwaraka Tirumala","ద్వారకా తిరుమల","వేంకటేశ్వర స్వామి","Eluru · Andhra Pradesh","'చిన్న తిరుపతి' గా ప్రసిద్ధి",16.99,81.28,0],
-["Mangalagiri","మంగళగిరి","పానకాల లక్ష్మీ నరసింహ స్వామి","Guntur · Andhra Pradesh","పానకం నైవేద్యానికి ప్రసిద్ధి",16.43,80.56,0],
-["Bhadrachalam","భద్రాచలం","సీతారామచంద్ర స్వామి","Bhadradri Kothagudem · Telangana","గోదావరి తీరంలో శ్రీరాముని క్షేత్రం",17.668,80.893,0],
-["Yadagirigutta","యాదగిరిగుట్ట","లక్ష్మీ నరసింహ స్వామి","Yadadri Bhuvanagiri · Telangana","'తెలంగాణ తిరుపతి' గా పేరు",17.589,78.945,0],
-["Vontimitta","ఒంటిమిట్ట","కోదండరామ స్వామి","Kadapa · Andhra Pradesh","ఏకశిలానగరం — శ్రీరాముని ఆలయం",14.383,79.033,0],
-["Ahobilam","అహోబిలం","ప్రహ్లాద వరద నరసింహ స్వామి","Nallamala hills · Andhra Pradesh","నవ నరసింహ క్షేత్రాలున్న కొండలు",15.341,79.153,1],
-["Tirumala","తిరుమల","శ్రీ వేంకటేశ్వర స్వామి","Tirupati · Andhra Pradesh","సప్తగిరులపై వెలసిన వేంకటేశ్వరుడు",13.683,79.347,1]];
+["Srikurmam","శ్రీకూర్మం","కూర్మనాథ స్వామి","Srikakulam · Andhra Pradesh","కూర్మావతారానికి అంకితమైన ఆలయం<br>శాసనాలు 11వ శతాబ్దం నాటివి",18.271,84.005,0],
+["Simhachalam","సింహాచలం","వరాహ లక్ష్మీ నరసింహ స్వామి","Visakhapatnam · Andhra Pradesh","ఏడాదంతా చందనంతో కప్పబడిన స్వామి<br>అక్షయ తృతీయ నాడే అసలు రూపం",17.766,83.251,0],
+["Annavaram","అన్నవరం","వీర వేంకట సత్యనారాయణ స్వామి","Kakinada · Andhra Pradesh","రత్నగిరి కొండపై సత్యనారాయణ వ్రతం<br>రథం ఆకారంలో ఆలయం",17.28,82.39,0],
+["Dwaraka Tirumala","ద్వారకా తిరుమల","వేంకటేశ్వర స్వామి","Eluru · Andhra Pradesh","స్థానికులు 'చిన్న తిరుపతి' అంటారు<br>ఏలూరు జిల్లాలో ఉంది",16.57,81.15,0],
+["Mangalagiri","మంగళగిరి","పానకాల లక్ష్మీ నరసింహ స్వామి","Guntur · Andhra Pradesh","పానకంలో సగమే తీసుకుంటారని నమ్మకం<br>కొండపై 3 నరసింహ ఆలయాలు",16.43,80.55,0,"కొన్ని జాబితాల్లో ఉంది · ప్రామాణిక జాబితాలో లేదు"],
+["Bhadrachalam","భద్రాచలం","సీతారామచంద్ర స్వామి","Bhadradri Kothagudem · Telangana","17వ శతాబ్దంలో కంచర్ల గోపన్న కట్టించారు<br>గోదావరి తీరంలో ఉంది",17.668,80.893,0],
+["Yadagirigutta","యాదగిరిగుట్ట","లక్ష్మీ నరసింహ స్వామి","Yadadri Bhuvanagiri · Telangana","తెలంగాణలోని ప్రసిద్ధ నరసింహ క్షేత్రం<br>'తెలంగాణ తిరుపతి' అని పేరు",17.589,78.945,0],
+["Vontimitta","ఒంటిమిట్ట","కోదండరామ స్వామి","Kadapa · Andhra Pradesh","రాముడు, సీత, లక్ష్మణుడు ఒకే శిలలో<br>అందుకే 'ఏకశిలానగరం'",14.383,79.033,0],
+["Ahobilam","అహోబిలం","ప్రహ్లాద వరద నరసింహ స్వామి","Nandyal district · Andhra Pradesh","తిరుమంగై ఆళ్వారు కీర్తించిన క్షేత్రం<br>తొమ్మిది నరసింహ రూపాలు",15.133,78.717,1],
+["Tirumala","తిరుమల","శ్రీ వేంకటేశ్వర స్వామి","Tirupati · Andhra Pradesh","ఏడు శిఖరాలలో ఏడవది వేంకటాద్రి<br>ఏటా సుమారు 2.4 కోట్ల భక్తులు",13.683,79.347,1]];
+const NINE=["జ్వాల","అహోబిల","మాలోల","వరాహ","కరంజ","భార్గవ","యోగానంద","ఛత్రవట","పావన"];
 const N=PL.length;
 // ---------- extra art
 function tortoise(x,y,s){const g=G(null,{transform:`translate(${x} ${y}) scale(${s})`});E('circle',{r:190,fill:glow('#9fe8c0'),opacity:.55,style:'mix-blend-mode:screen'},g);const b=G(g);
@@ -50,7 +51,7 @@ SC[8]=()=>{sky(['#2a0f1a','#8a2a2a','#e87a4a']);hill(200,720,430,'#5a1f1a');hill
  E('path',{d:'M370 1270L370 930Q370 780 540 780Q710 780 710 930L710 1270Z',fill:'#1a0808',stroke:'#ffd27a','stroke-width':3});
  E('rect',{x:508,y:830,width:64,height:440,fill:'#8a6a50',stroke:'#ffd27a','stroke-width':3});const cr=E('path',{d:'M540 830L524 930L556 1030L530 1130L548 1270',stroke:'#ffe9a8','stroke-width':9,fill:'none'});A().push(l=>cr.setAttribute('opacity',.6+.4*Math.sin(l*5)));
  const lamps=[];for(let i=0;i<9;i++){const a=Math.PI+i/8*Math.PI,x=540+Math.cos(a)*300,y=830+Math.sin(a)*190;const g=G(null);E('circle',{cx:x,cy:y,r:34,fill:glow('#ffb347'),style:'mix-blend-mode:screen'},g);flameShape(g,x,y+14,.8);lamps.push(g)}
- A().push(l=>lamps.forEach((g,i)=>g.setAttribute('opacity',cl((l-.2-i*.12)/.3))));banyan(70,1230,.8,'#2a3a1a');banyan(1010,1240,.8,'#2a3a1a');diyas(8,15)};
+ A().push(l=>lamps.forEach((g,i)=>g.setAttribute('opacity',cl((l-.2)/.3)*(.22+.78*cl((l-(T.nine+.3+i*T.nStep-S[8]+.4))/.25)))));banyan(70,1230,.8,'#2a3a1a');banyan(1010,1240,.8,'#2a3a1a');diyas(8,15)};
 SC[9]=()=>{sky(['#101a4a','#4a5a9a','#ffd890']);stars(40,16);chakra(540,640,230,'#ffd98a',.22);orb(850,640,46,'#fff1c8','#ffe3a8');
  const cols=['#6a7aaa','#58689a','#465888','#364a78','#2a3c68','#1f3a50','#15402e'];for(let i=0;i<7;i++)ridge(30+i,880+i*52,70,cols[i],.95);
  E('circle',{cx:540,cy:850,r:260,fill:glow('#ffd27a'),opacity:.55,style:'mix-blend-mode:screen'});rise(vimana(540,900,.8,{wall:'#ffd24a',trim:'#fff3c4'}),.1);namam(190,700,.8,.6);mist(1020,'#fff',.35,4);birds(6,520,9,'#222');diyas(10,17)};
