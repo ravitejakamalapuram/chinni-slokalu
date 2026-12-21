@@ -16,7 +16,7 @@ for i in range(1,11):
     k=f'p{i:02d}'
     starts.append(round(t,2));
     if i==9:
-        t+=slot(k,4.5);T['nine']=round(t,2);nd=dur('p09b');T['nStep']=round((slot('p09b',6)-1.0)/9,3);t+=slot('p09b',6)
+        t+=slot(k,4.5);T['nine']=round(t,2);nd=dur('p09b');T['nStep']=.88;T['nFirst']=2.9;t+=slot('p09b',6)
     else:t+=slot(k,3.1)
 T['starts']=starts;T['outro']=round(t,2);t+=slot('outro',6);T['total']=round(t,2)
 open(out,'w').write('window.TIMING='+json.dumps(T)+';')
