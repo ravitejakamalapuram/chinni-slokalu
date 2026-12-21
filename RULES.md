@@ -24,7 +24,7 @@ These are the owner's decisions. Follow them on every reel; ask before breaking 
 
 ## When it posts
 
-- Every reel says which days matter for it: `occasion` in its `reels.json` entry and `data.occasion` on its Inbox item, `{"keys": [...], "weekdays": [...]}`. Keys are festival keys of the publisher's calendar (`howtohero-studio/publisher/festivals.json`, e.g. `hanuman-jayanti`, `maha-shivaratri`, `ekadashi`, `pradosham`, `vijayadashami`); weekdays are the deity's days (`mon` Shiva, `tue`/`sat` Hanuman, `thu` Guru/Dattatreya, `fri` Lakshmi/Devi, `sun` Surya). Use the sloka's real purpose: Shami sloka is said on Vijayadashami, Bilva for Shiva on Mondays, Pradosham and Shivaratri.
+- Every reel says which days matter for it: `occasion` in its `reels.json` entry and `data.occasion` on its Inbox item, `{"keys": [...], "weekdays": [...]}`. Keys are festival keys of the publisher's calendar (`social-media-publisher/scheduler/publisher/festivals.json`, e.g. `hanuman-jayanti`, `maha-shivaratri`, `ekadashi`, `pradosham`, `vijayadashami`); weekdays are the deity's days (`mon` Shiva, `tue`/`sat` Hanuman, `thu` Guru/Dattatreya, `fri` Lakshmi/Devi, `sun` Surya). Use the sloka's real purpose: Shami sloka is said on Vijayadashami, Bilva for Shiva on Mondays, Pradosham and Shivaratri.
 - The publisher then posts it on its festival when that is within the "Festival window" (Inbox Settings, Chinni Slokalu; 7 days), else on its weekday this week, else in the normal queue. It never holds a reel longer than the window, so a Dasara sloka made in December just goes in the queue.
 
 ## Storage
