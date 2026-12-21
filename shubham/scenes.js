@@ -92,7 +92,7 @@ const SC = (() => {
   const a1 = (tl, a, m, b) => {
     const r = when(a, m, b);
     tl.set('#sc1', { opacity: 1 }, a); tl.set(['#t1bm', '#t1bp', '#t1price', '#t1pc0', '#t1pc1', '#t1pc2', '#t1tx'], { opacity: 0 }, a);
-    tl.set('#t1pempty', { opacity: 1 }, a); tl.set('#t1gw', { y: 30, rotation: 12, x: 0 }, a);
+    tl.set('#t1pempty', { opacity: 1 }, a); tl.set('#t1gw', { y: 30, rotation: 12, x: 0, transformOrigin: '50% 100%' }, a);
     lit(tl, 't1d', a); flicker(tl, 't1d', a, Math.max(0.6, b - a)); face(tl, 't1g', 'sd', a); armsDown(tl, 't1g', a);
     // before: grandpa is bent over, coughing; the rice pot is empty
     tl.fromTo('#t1gw', { x: -3 }, { x: 3, duration: 0.12, yoyo: true, repeat: rep(r - a, 0.12), ease: 'none', immediateRender: false }, a);
@@ -126,7 +126,7 @@ const SC = (() => {
     tl.set(['#t2ca', '#t2cb'], { opacity: 1, scale: 1, y: 0 }, a); tl.set(['#t2aw', '#t2bw', '#t2bl'], { x: 0 }, a);
     lit(tl, 't2d', a); flicker(tl, 't2d', a, Math.max(0.6, b - a));
     ['t2a', 't2b'].forEach(k => { face(tl, k, 'sd', a); armsDown(tl, k, a); });
-    tl.set('#t2a-aR', { rotation: -70 }, a); tl.set('#t2b-aR', { rotation: -70 }, a);
+    tl.set(['#t2a-aR', '#t2b-aR'], { rotation: -70, transformOrigin: '20% 5%' }, a);
     // before: both pull the same ball, angry clouds rumble over their heads
     tl.fromTo('#t2bl', { x: -30 }, { x: 30, duration: 0.35, yoyo: true, repeat: rep(r - a, 0.35), ease: 'sine.inOut', immediateRender: false }, a);
     tl.fromTo('#t2aw', { x: -12 }, { x: 8, duration: 0.35, yoyo: true, repeat: rep(r - a, 0.35), ease: 'sine.inOut', immediateRender: false }, a);
