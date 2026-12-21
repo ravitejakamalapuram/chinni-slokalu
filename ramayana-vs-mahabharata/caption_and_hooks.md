@@ -1,12 +1,15 @@
-# Caption
-📜 రామాయణం vs మహాభారతం: ఈ 5 నిజాలు మీకు తెలుసా?
-మహాభారతంలోనే రామాయణ కథ ఉంది, హనుమంతుడు భీముడిని కలిశాడు! మీకు ఏది ఇష్టం?
-కామెంట్ చేయండి 👇
-#Ramayana #Mahabharata #Telugu #Itihasa #Hanuman
+# Anaadi caption (YouTube Short and Instagram)
+Title: మహాభారతం లోపల రామాయణం దాగి ఉంది! 5 నిజాలు #shorts
 
-Note: some points are traditional (Ganesha as scribe); counts are approximate. Credits: Wikipedia, Ganguly translation of the Mahabharata (Project Gutenberg). Fonts: Noto Sans Telugu (OFL). Voice: ElevenLabs Punnamaraju (see qa_report).
+Description:
+ఒక యుద్ధ కావ్యం లోపల మరో కావ్యం దాగి ఉంది. వన పర్వంలో మార్కండేయుడు చెప్పిన రామోపాఖ్యానం. రామాయణం vs మహాభారతం: ఈ 5 నిజాలు మీకు తెలుసా? మీకు ఏది ఇష్టం? కామెంట్ చేయండి 👇
+
+మూలాలు: వికీపీడియా (మహాభారతం, రామాయణం, రామోపాఖ్యానం), BORI క్రిటికల్ ఎడిషన్, గంగూలీ అనువాదం. శ్లోకాల లెక్కలు సుమారు; వినాయకుడు రాశాడన్నది సంప్రదాయం.
+#అనాది #రామాయణం #మహాభారతం #తెలుగు #హనుమాన్
 
 # Alternative hooks
-1. మహాభారతం లోపల రామాయణం దాగి ఉంది!
+1. ఒక యుద్ధ కావ్యం లోపల మరో కావ్యం దాగి ఉంది!
 2. హనుమంతుడు భీముడిని ఆపిన రోజు
 3. రామాయణం కంటే 4 రెట్లు పెద్దది ఏది?
+
+Credits: Voice ElevenLabs Punnamaraju (see qa_report). Fonts Noto Sans Telugu (OFL).

@@ -2,7 +2,7 @@ import numpy as np,json,scipy.io.wavfile as w
 from scipy.signal import resample_poly
 SR=44100;B=json.load(open('/tmp/work/bounds.json'));TOT=B[-1];N=int(TOT*SR);t=np.arange(N)/SR
 nar=np.zeros(N)
-for k,at in zip(['hook','f1','f2','f3','f4','f5','outro'],B[:-1]):
+for k,at in zip(['f2','hook','f1','f3','f4','f5','outro'],B[:-1]):
     sr,d=w.read(f'/tmp/work/clips/{k}.wav');d=d.astype(float)/32768
     d=resample_poly(d,SR,sr);i=int((at+.3)*SR);nar[i:i+len(d)]+=d[:N-i]
 Sa=146.83;mus=np.zeros(N)
