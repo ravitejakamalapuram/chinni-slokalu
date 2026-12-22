@@ -1,0 +1,80 @@
+{
+ "audio": "voice.mp3",
+ "audioStart": 0,
+ "duration": 64.81,
+ "scene": "scene.js",
+ "characters": [
+  "hanuman",
+  "krishna",
+  "kalash"
+ ],
+ "title": "హనుమద్ వ్రతం",
+ "hook": {
+  "until": 4.6,
+  "big": "అర్జునుడి ఒక్క తప్పు... 13 ఏళ్ల కష్టాలు!",
+  "small": "ఈ రోజు ఆ తప్పు చేయకండి"
+ },
+ "lines": [
+  {
+   "from": 0,
+   "to": 7.89,
+   "verse": "అర్జునుడి తప్పు!",
+   "mean": "ఒక్క *తోరం* తీసినందుకు పాండవులకు *13 ఏళ్ల* కష్టాలు",
+   "en": "One *thread* pulled off, and the Pandavas faced *13 years* of hardship"
+  },
+  {
+   "from": 7.89,
+   "to": 16.23,
+   "verse": "హనుమద్ వ్రతం",
+   "mean": "*ఈ రోజే*, డిసెంబర్ 22: మార్గశిర శుద్ధ త్రయోదశి",
+   "en": "*Today, 22 Dec*: Margasira Shukla Trayodashi"
+  },
+  {
+   "from": 16.23,
+   "to": 23.36,
+   "verse": "ద్రౌపది తోరం",
+   "mean": "కథ ప్రకారం, కృష్ణుడు నేర్పగా ద్రౌపది *13 ముడుల తోరం* కట్టుకుంది",
+   "en": "As the story goes, Krishna taught Draupadi, who tied the *13-knot thread*"
+  },
+  {
+   "from": 23.36,
+   "to": 31.52,
+   "verse": "ఇదేం కోతి పూజ!",
+   "mean": "అర్జునుడు ఎగతాళి చేసి, *తోరాన్ని విసిరేశాడు*",
+   "en": "Arjuna mocked it and *threw the thread away*"
+  },
+  {
+   "from": 31.52,
+   "to": 40.89,
+   "verse": "12 + 1 = 13 ఏళ్లు",
+   "mean": "*12 ఏళ్ల వనవాసం* + *1 ఏడాది అజ్ఞాతవాసం*. కారణం ఆ *తోరమే*: వ్యాసుడు",
+   "en": "*12 years* forest + *1 year* hiding. Vyasa blamed the *thread*"
+  },
+  {
+   "from": 40.89,
+   "to": 48.75,
+   "verse": "కలశం = పంపా నది",
+   "mean": "కలశంలో నీళ్లు పోసి *పంపా నదిగా* పూజించండి, *5 తమలపాకులు* పెట్టండి",
+   "en": "Water in a *kalasam* stands for the *Pampa river*; offer *5 betel leaves*"
+  },
+  {
+   "from": 48.75,
+   "to": 56.69,
+   "verse": "13 ముడుల తోరం",
+   "mean": "*పసుపు దారానికి 13 ముడులు* వేసి పూజించి, చేతికి కట్టుకోండి",
+   "en": "Tie *13 knots* in a turmeric thread, worship it, wear it; repeat yearly for *13 years*"
+  },
+  {
+   "from": 56.69,
+   "to": 60.61,
+   "verse": "జై హనుమాన్!",
+   "mean": "*హనుమద్ వ్రత* శుభాకాంక్షలు!",
+   "en": "Happy *Hanumad Vratam*!"
+  }
+ ],
+ "end": {
+  "from": 60.61,
+  "line1": "*జై హనుమాన్!* హనుమద్ వ్రత శుభాకాంక్షలు 🙏🪔",
+  "ask": "ఈ వీడియో మీ వాళ్లకు Share చేయండి"
+ }
+}
