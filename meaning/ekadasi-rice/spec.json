@@ -1,0 +1,64 @@
+{
+ "audio": "voice.mp3",
+ "audioStart": 0,
+ "duration": 50,
+ "scene": "scene.js",
+ "characters": [
+  "vishnu"
+ ],
+ "title": "వైకుంఠ ఏకాదశి",
+ "hook": {
+  "until": 3.6,
+  "big": "అన్నం ఎందుకు తినకూడదు?",
+  "small": "ఈ రోజు వైకుంఠ ఏకాదశి!"
+ },
+ "lines": [
+  {
+   "from": 0,
+   "to": 6.2,
+   "verse": "అన్నం ఎందుకు తినకూడదు?",
+   "mean": "వైకుంఠ ఏకాదశి నాడు *అన్నం* మానేస్తాం",
+   "en": "Why we skip *rice* on Vaikuntha Ekadashi"
+  },
+  {
+   "from": 6.2,
+   "to": 15.4,
+   "verse": "పాపపురుషుడు అంటే ఎవరు?",
+   "mean": "*పాపపురుషుడు*: మనుషుల *పాపాలకు* రూపం",
+   "en": "*Papa Purusha*: sin itself, personified (Padma Purana)"
+  },
+  {
+   "from": 15.4,
+   "to": 24.9,
+   "verse": "ఏకాదశి శక్తికి భయపడ్డాడు",
+   "mean": "ఉపవాసంతో పాపాలు తొలగుతాయి, అందుకే అతడు *విష్ణువును శరణు* కోరాడు",
+   "en": "Fasting on *Ekadashi* removes sins, so he sought *Vishnu's* shelter"
+  },
+  {
+   "from": 24.9,
+   "to": 30.8,
+   "verse": "ధాన్యాల్లో ఆశ్రయం పొందు",
+   "mean": "విష్ణువు: ఏకాదశి నాడు *ధాన్యాల్లో* ఉండు",
+   "en": "Vishnu: on Ekadashi, take shelter in the *grains*"
+  },
+  {
+   "from": 30.8,
+   "to": 39.3,
+   "verse": "అందుకే అన్నం తినం",
+   "mean": "ఏకాదశి నాడు *అన్నం* వద్దు, *పండ్లు, పాలు* ముద్దు",
+   "en": "So no *rice* on Ekadashi: *fruit and milk* instead"
+  },
+  {
+   "from": 39.3,
+   "to": 44.8,
+   "verse": "నారాయణ, నారాయణ!",
+   "mean": "అందరికీ *వైకుంఠ ఏకాదశి* శుభాకాంక్షలు!",
+   "en": "Happy *Vaikuntha Ekadashi* to all!"
+  }
+ ],
+ "end": {
+  "from": 44.8,
+  "line1": "*వైకుంఠ ఏకాదశి శుభాకాంక్షలు!* 🙏🪔",
+  "ask": "ఇలాంటి కథల కోసం Follow అవ్వండి"
+ }
+}
