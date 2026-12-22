@@ -1,7 +1,7 @@
 {
  "audio": "voice.mp3",
  "audioStart": 0,
- "duration": 66.45,
+ "duration": 72.71,
  "scene": "scene.js",
  "characters": [
   "vishnu"
@@ -15,126 +15,222 @@
  "lines": [
   {
    "from": 0,
-   "to": 5.25,
+   "to": 7.86,
    "verse": "16 పేర్లు, 16 సందర్భాలు",
    "mean": "*విష్ణు షోడశ నామ స్తోత్రం*: ఏ సమయంలో ఏ పేరు?",
    "en": "*16 names*, *16 moments*"
   },
   {
-   "from": 5.25,
-   "to": 8.6,
+   "from": 7.86,
+   "to": 12.76,
    "verse": "విష్ణు",
    "mean": "*మందు* వేసుకునేటప్పుడు",
-   "en": "While taking *medicine*"
+   "en": "While taking *medicine*",
+   "words": [
+    [
+     7.96,
+     8.46
+    ]
+   ]
   },
   {
-   "from": 8.6,
-   "to": 11.95,
+   "from": 12.76,
+   "to": 16.33,
    "verse": "జనార్దన",
    "mean": "*భోజనం* చేసేటప్పుడు",
-   "en": "While *eating*"
+   "en": "While *eating*",
+   "words": [
+    [
+     12.86,
+     13.36
+    ]
+   ]
   },
   {
-   "from": 11.95,
-   "to": 15.3,
+   "from": 16.33,
+   "to": 19.43,
    "verse": "పద్మనాభ",
    "mean": "*నిద్రపోయే* ముందు",
-   "en": "Before *sleeping*"
+   "en": "Before *sleeping*",
+   "words": [
+    [
+     16.43,
+     16.93
+    ]
+   ]
   },
   {
-   "from": 15.3,
-   "to": 18.65,
+   "from": 19.43,
+   "to": 22.44,
    "verse": "గోవింద",
    "mean": "*చెడు కల* వస్తే",
-   "en": "After a *bad dream*"
+   "en": "After a *bad dream*",
+   "words": [
+    [
+     19.53,
+     20.03
+    ]
+   ]
   },
   {
-   "from": 18.65,
-   "to": 22.0,
+   "from": 22.44,
+   "to": 25.45,
    "verse": "ప్రజాపతి",
    "mean": "*పెళ్లి* సమయంలో",
-   "en": "At a *wedding*"
+   "en": "At a *wedding*",
+   "words": [
+    [
+     22.54,
+     23.04
+    ]
+   ]
   },
   {
-   "from": 22.0,
-   "to": 25.35,
+   "from": 25.45,
+   "to": 29.66,
    "verse": "త్రివిక్రమ",
    "mean": "*ప్రయాణంలో*",
-   "en": "On a *journey*"
+   "en": "On a *journey*",
+   "words": [
+    [
+     25.55,
+     26.05
+    ]
+   ]
   },
   {
-   "from": 25.35,
-   "to": 28.7,
+   "from": 29.66,
+   "to": 33.51,
    "verse": "వామన",
    "mean": "*బయలుదేరేటప్పుడు*",
-   "en": "When *setting out*"
+   "en": "When *setting out*",
+   "words": [
+    [
+     29.76,
+     30.26
+    ]
+   ]
   },
   {
-   "from": 28.7,
-   "to": 32.05,
+   "from": 33.51,
+   "to": 36.52,
    "verse": "నరసింహ",
    "mean": "*అడవిలో*",
-   "en": "In a *forest*"
+   "en": "In a *forest*",
+   "words": [
+    [
+     33.61,
+     34.11
+    ]
+   ]
   },
   {
-   "from": 32.05,
-   "to": 35.4,
+   "from": 36.52,
+   "to": 40.08,
    "verse": "రఘునందన",
    "mean": "*కొండ* ఎక్కేటప్పుడు",
-   "en": "On a *mountain*"
+   "en": "On a *mountain*",
+   "words": [
+    [
+     36.62,
+     37.12
+    ]
+   ]
   },
   {
-   "from": 35.4,
-   "to": 38.75,
+   "from": 40.08,
+   "to": 43.0,
    "verse": "వరాహ",
    "mean": "*నీళ్ల* మధ్యలో",
-   "en": "In the *water*"
+   "en": "In the *water*",
+   "words": [
+    [
+     40.18,
+     40.68
+    ]
+   ]
   },
   {
-   "from": 38.75,
-   "to": 42.1,
+   "from": 43.0,
+   "to": 46.37,
    "verse": "జలశాయి",
    "mean": "*అగ్ని* దగ్గర",
-   "en": "Near *fire*"
+   "en": "Near *fire*",
+   "words": [
+    [
+     43.1,
+     43.6
+    ]
+   ]
   },
   {
-   "from": 42.1,
-   "to": 45.45,
+   "from": 46.37,
+   "to": 51.37,
    "verse": "చక్రధర",
    "mean": "*యుద్ధంలో*",
-   "en": "In *battle*"
+   "en": "In *battle*",
+   "words": [
+    [
+     46.47,
+     46.97
+    ]
+   ]
   },
   {
-   "from": 45.45,
-   "to": 48.8,
+   "from": 51.37,
+   "to": 54.74,
    "verse": "మధుసూదన",
    "mean": "*కష్టం* వచ్చినప్పుడు",
-   "en": "In *trouble*"
+   "en": "In *trouble*",
+   "words": [
+    [
+     51.47,
+     51.97
+    ]
+   ]
   },
   {
-   "from": 48.8,
-   "to": 52.15,
+   "from": 54.74,
+   "to": 58.64,
    "verse": "శ్రీధర",
    "mean": "*ప్రియమైన వారిని* కలిసేటప్పుడు",
-   "en": "Meeting *loved ones*"
+   "en": "Meeting *loved ones*",
+   "words": [
+    [
+     54.84,
+     55.34
+    ]
+   ]
   },
   {
-   "from": 52.15,
-   "to": 55.5,
+   "from": 58.64,
+   "to": 61.79,
    "verse": "నారాయణ",
    "mean": "*చివరి క్షణంలో*",
-   "en": "At the *last moment*"
+   "en": "At the *last moment*",
+   "words": [
+    [
+     58.74,
+     59.24
+    ]
+   ]
   },
   {
-   "from": 55.5,
-   "to": 58.85,
+   "from": 61.79,
+   "to": 64.75,
    "verse": "మాధవ",
    "mean": "*ప్రతి పనికి*",
-   "en": "For *every task*"
+   "en": "For *every task*",
+   "words": [
+    [
+     61.89,
+     62.39
+    ]
+   ]
   }
  ],
  "end": {
-  "from": 58.85,
+  "from": 64.75,
   "line1": "పొద్దున్నే చదివితే సర్వపాపాలు పోతాయి అని *స్తోత్రం* చెబుతుంది",
   "ask": "సేవ్ చేసి, మీ వారికి పంపండి"
  }

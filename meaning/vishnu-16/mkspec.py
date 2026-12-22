@@ -32,7 +32,7 @@ for d in dur:
 total = round(t - GAP + 1.6, 2)
 lines = [{"from": 0, "to": starts[1], "verse": "16 పేర్లు, 16 సందర్భాలు", "mean": "*విష్ణు షోడశ నామ స్తోత్రం*: ఏ సమయంలో ఏ పేరు?", "en": "*16 names*, *16 moments*"}]
 for i, (n, m, e) in enumerate(rows, 1):
-    lines.append({"from": starts[i], "to": starts[i + 1], "verse": n, "mean": m, "en": e})
+    lines.append({"from": starts[i], "to": starts[i + 1], "verse": n, "mean": m, "en": e, "words": [[round(starts[i] + 0.1, 2), round(starts[i] + 0.6, 2)]]})
 spec = {"audio": "voice.mp3", "audioStart": 0, "duration": total, "scene": "scene.js", "characters": ["vishnu"],
  "title": "విష్ణు షోడశ నామ స్తోత్రం",
  "hook": {"until": min(starts[1], 4.8) - 0.2, "big": "మందు వేసుకునేటప్పుడు ఏ పేరు చెప్పాలో తెలుసా?", "small": "విష్ణువుకు 16 పేర్లు"},

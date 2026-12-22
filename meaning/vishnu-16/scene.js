@@ -44,6 +44,7 @@ const ICON = [
   // 16 every task: checklist
   `<rect x="-150" y="-190" width="300" height="390" rx="26" fill="#FFFFFF"/><rect x="-60" y="-220" width="120" height="50" rx="14" fill="#8A5A2B"/>${[-100, -10, 80].map((y, i) => `<path d="M-110 ${y} l22 22 l42-46" fill="none" stroke="#3E9F4A" stroke-width="14"/><path d="M-30 ${y + 6} H110" stroke="#B9B0A0" stroke-width="12"/>`).join('')}<g transform="translate(110 130) rotate(40)"><rect x="-12" y="-100" width="24" height="140" fill="#F6C343"/><path d="M-12 40 L0 74 L12 40z" fill="#E9B58A"/></g>`
 ];
+const SHEET = ['మందు', 'భోజనం', 'నిద్ర', 'చెడు కల', 'పెళ్లి', 'ప్రయాణం', 'బయలుదేరుతూ', 'అడవి', 'కొండ', 'నీళ్లు', 'అగ్ని', 'యుద్ధం', 'కష్టం', 'ప్రియులతో భేటీ', 'చివరి క్షణం', 'ప్రతి పని'];
 const NAMES = ['', 'విష్ణు', 'జనార్దన', 'పద్మనాభ', 'గోవింద', 'ప్రజాపతి', 'త్రివిక్రమ', 'వామన', 'నరసింహ', 'రఘునందన', 'వరాహ', 'జలశాయి', 'చక్రధర', 'మధుసూదన', 'శ్రీధర', 'నారాయణ', 'మాధవ'];
 async function buildScene(art, tl, S) {
   const L = S.lines.map(l => l.from), END = S.end.from, D = S.duration;
@@ -60,12 +61,13 @@ async function buildScene(art, tl, S) {
       <circle id="d2" cx="560" cy="430" r="300" fill="#C9C3EA" stroke="none" opacity="0"/>
       <g id="clouds" fill="#FFFFFF" stroke="none"><path id="cl1" d="M60 190 q10-40 55-38 q20-35 65-20 q45-5 50 35 q30 5 25 30 h-215z"/><path id="cl2" d="M800 700 q10-34 48-32 q18-30 56-17 q38-4 42 30 q26 4 21 26 h-184z"/></g>
       <g id="dots">${dots}</g>
-      <circle cx="940" cy="150" r="76" fill="#E8742A"/>${counts}<text x="940" y="224" text-anchor="middle" ${F} font-size="34" fill="#2E2118" stroke="none">/ 16</text>
+      <g id="badge"><circle cx="940" cy="150" r="76" fill="#E8742A"/>${counts}<text x="940" y="264" text-anchor="middle" ${F} font-size="34" fill="#2E2118" stroke="none">/ 16</text></g>
       ${stops}
       <ellipse cx="540" cy="1040" rx="500" ry="40" fill="#E2D6BF" stroke="none"/>
       <g id="viG"></g>
       <g id="tabs">${tabs}</g>
-      <g id="hint" opacity="0"><rect x="360" y="780" width="600" height="86" rx="43" fill="#E8742A"/><text x="660" y="842" text-anchor="middle" ${F} font-size="46" fill="#fff" stroke="none">ఈ పదహారు పేర్లు సేవ్ చేసుకోండి</text></g>
+      <text id="q" x="560" y="560" text-anchor="middle" ${F} font-size="360" fill="#E8742A" stroke="none">?</text>
+      <g id="sheet" opacity="0"><rect x="60" y="100" width="960" height="560" rx="40" fill="#FFFFFF"/>${SHEET.map((t, i) => { const x = i < 8 ? 100 : 560, y = 168 + (i % 8) * 64; return `<circle cx="${x + 24}" cy="${y - 13}" r="24" fill="#E8742A" stroke="none"/><text x="${x + 24}" y="${y - 2}" text-anchor="middle" ${F} font-size="28" fill="#fff" stroke="none">${i + 1}</text><text x="${x + 62}" y="${y}" ${F} font-size="34" fill="#2E2118" stroke="none"><tspan fill="#C85A14">${NAMES[i + 1]}</tspan> · ${t}</text>`; }).join('')}</g>
     </g>
   </svg>`;
   const $ = s => art.querySelector(s);
@@ -87,8 +89,6 @@ async function buildScene(art, tl, S) {
   A('#viG', { y: 0 }, { y: -6, ...loop(2) }, 0);
   const cam = X('#cam', 540, 540);
   tl.fromTo(cam, { s: 1 }, { s: 1.04, duration: D, ease: 'sine.inOut' }, 0);
-  // hook (line 0): all 16 dots pop in a wave
-  art.querySelectorAll('.dot').forEach((d, n) => A(d, { s: 0.2 }, { s: 1, duration: 0.4, ease: 'back.out(3)' }, 0.3 + n * 0.1, +d.getAttribute('cx'), +d.getAttribute('cy')));
   for (let i = 1; i <= 16; i++) {
     const a = L[i], b = i < 16 ? L[i + 1] : END;
     tl.fromTo(`#st${i}`, { opacity: 0 }, { opacity: 1, duration: 0.2 }, a).to(`#st${i}`, { opacity: 0, duration: 0.2 }, b - 0.2);
@@ -103,8 +103,13 @@ async function buildScene(art, tl, S) {
     ['d0', 'd1', 'd2'].forEach((d, j) => tl.to('#' + d, { opacity: j === k ? 1 : 0, duration: 0.5 }, L[i]));
     [0, 1, 2].forEach(j => tl.to('#tab' + j, { opacity: j === k ? 1 : 0.45, duration: 0.4 }, L[i]));
   });
-  // end card: all dots lit, the save hint
-  tl.to(art.querySelectorAll('.dot'), { attr: { fill: '#E8742A' }, duration: 0.4 }, END);
-  tl.to('#hint', { opacity: 1, duration: 0.4 }, END + 0.3);
-  A('#hint', { s: 0.6 }, { s: 1, duration: 0.5, ease: 'back.out(3)' }, END + 0.3, 660, 822);
+  // hook: a question mark instead of the dots; end card: the 16-line sheet to save
+  const hookEnd = S.hook.until;
+  tl.set('#badge', { opacity: 0 }, 0).to('#badge', { opacity: 1, duration: 0.3 }, hookEnd);
+  tl.set('#dots', { opacity: 0 }, 0).to('#dots', { opacity: 1, duration: 0.3 }, hookEnd);
+  art.querySelectorAll('.dot').forEach((d, n) => A(d, { s: 0.2 }, { s: 1, duration: 0.3, ease: 'back.out(3)', immediateRender: false }, hookEnd + n * 0.04, +d.getAttribute('cx'), +d.getAttribute('cy')));
+  A('#q', { s: 0.85 }, { s: 1.05, duration: 0.6, yoyo: true, repeat: 11, ease: 'sine.inOut' }, 0, 560, 430);
+  tl.to('#q', { opacity: 0, duration: 0.25 }, L[1] - 0.25);
+  ['#d0', '#d1', '#d2', '#badge', '#dots'].forEach(e => tl.to(e, { opacity: 0, duration: 0.3 }, END));
+  tl.to('#sheet', { opacity: 1, duration: 0.4 }, END + 0.1);
 }
