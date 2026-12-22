@@ -2,6 +2,9 @@
 
 These are the owner's decisions. Follow them on every reel; ask before breaking one.
 
+## Layout (Instagram safe zone, owner 2026-12-22)
+- Text and faces stay in y 250-1480 and x 140-940 of the 1080x1920 frame; Instagram's caption and buttons cover the rest. Only the background may bleed past. New reels keep the `#safe` wrapper from `asatoma/asa.html`; older reels are left as they are.
+
 ## Content
 - Plan first: understand the sloka's meaning, then animate scenes that show it, so a child who can't read still gets it. The Hanuman Chalisa v2 reel is the quality bar.
 - Every line gets its own picture-story scene (the `#vis` window; copy `asatoma/`, which shows scenes in all three places), shown while the line is taught, in the listen-first chant and in the sung finale. A plain template reel (one character bobbing on a gradient) is not acceptable for a new reel.
