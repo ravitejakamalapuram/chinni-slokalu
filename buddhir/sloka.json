@@ -1,0 +1,226 @@
+{
+ "id": "buddhir",
+ "character": "hanuman",
+ "bg": "radial-gradient(circle at 50% 38%, #FFE7B8 0%, #FFB36B 30%, #C8553D 64%, #4A1C2C 100%)",
+ "petal_color": "#FFD23F",
+ "title_top": "LET'S LEARN",
+ "title_main": "BUDDHIR BALAM!",
+ "title_te": "బుద్ధిర్బలం శ్లోకం",
+ "hero_label": "HANUMAN",
+ "lines": [
+  {
+   "te": "బుద్ధిర్బలం యశో ధైర్యం",
+   "tr": "Buddhir Balam Yasho Dhairyam",
+   "mean_te": "తెలివి, బలం, మంచి పేరు, ధైర్యం",
+   "mean_en": "Wisdom, strength, good name and courage"
+  },
+  {
+   "te": "నిర్భయత్వమ్ అరోగతా",
+   "tr": "Nirbhayatvam Arogata",
+   "mean_te": "భయం లేకపోవడం, ఆరోగ్యం",
+   "mean_en": "No fear and good health"
+  },
+  {
+   "te": "అజాడ్యం వాక్పటుత్వం చ",
+   "tr": "Ajadyam Vak Patutvam Cha",
+   "mean_te": "చురుకుదనం, చక్కగా మాట్లాడే నేర్పు",
+   "mean_en": "An alert mind and speaking well"
+  },
+  {
+   "te": "హనుమత్స్మరణాద్భవేత్",
+   "tr": "Hanumat Smaranad Bhavet",
+   "mean_te": "హనుమంతుడిని తలుచుకుంటే ఇవన్నీ వస్తాయి",
+   "mean_en": "All these come by remembering Hanuman"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3",
+   "fix": {
+    "words": [
+     [
+      0.33,
+      1.64
+     ],
+     [
+      2.34,
+      3.0
+     ],
+     [
+      3.55,
+      4.35
+     ]
+    ],
+    "meaning_at": 5.1
+   }
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3",
+   "fix": {
+    "words": [
+     [
+      0.03,
+      1.13
+     ],
+     [
+      1.8,
+      2.5
+     ]
+    ],
+    "meaning_at": 3.5
+   }
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3",
+   "fix": {
+    "words": [
+     [
+      0.03,
+      0.93
+     ],
+     [
+      1.59,
+      2.6
+     ],
+     [
+      2.6,
+      3.11
+     ]
+    ],
+    "meaning_at": 4.43
+   }
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3",
+   "fix": {
+    "words": [
+     [
+      0.03,
+      3.93
+     ]
+    ],
+    "meaning_at": 6.18
+   }
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "జై హనుమాన్!",
+   "caption_en": "JAI HANUMAN!"
+  }
+ ],
+ "word_timings": {
+  "02_full.mp3": [
+   [
+    0.29,
+    2.16
+   ],
+   [
+    2.91,
+    3.48
+   ],
+   [
+    4.35,
+    5.35
+   ],
+   [
+    6.14,
+    7.4
+   ],
+   [
+    8.02,
+    8.97
+   ],
+   [
+    9.57,
+    10.28
+   ],
+   [
+    10.9,
+    11.3
+   ],
+   [
+    11.3,
+    11.57
+   ],
+   [
+    12.2,
+    16.4
+   ]
+  ],
+  "10_sung.mp3": [
+   [
+    9.8,
+    11.2
+   ],
+   [
+    11.2,
+    12.6
+   ],
+   [
+    12.6,
+    14
+   ],
+   [
+    19.2,
+    21
+   ],
+   [
+    21,
+    22.9
+   ],
+   [
+    28.8,
+    30.8
+   ],
+   [
+    30.8,
+    33
+   ],
+   [
+    33,
+    33.5
+   ],
+   [
+    33.9,
+    38
+   ]
+  ]
+ }
+}
