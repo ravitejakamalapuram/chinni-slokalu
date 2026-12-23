@@ -1768,5 +1768,45 @@
   "id": "15LHxQVqdexLu69_C048bJRET7RnqE3JS",
   "sha256": "a4ba73fa15de537508cc751ce5990410eff572e4abc28fb1f8c605c79ef1a140",
   "size": 1098322
+ },
+ "buddhir/audio/01_intro.mp3": {
+  "id": "19as3i7sOmnbq0UNA9fPBgUaykjn8Bhxp",
+  "sha256": "bd42e84c6297f7e11a62453d255be9f1862f08f6759f1f84f8e38c0df9077fcc"
+ },
+ "buddhir/audio/02_full.mp3": {
+  "id": "147Aww1PrCPVNiamHY2WlmUUylN4eICrB",
+  "sha256": "5588ab26ca550485a0f3675465df951b2232dd187f70f7f0a277a9bc7e5045cb"
+ },
+ "buddhir/audio/03_learn.mp3": {
+  "id": "17kOwbGLNxwDWdhbHk2ucpgRvnNJ7CJO1",
+  "sha256": "e2691a9939d9635e9538b8131dfa6709121dc5fb604c97c4501601580d60b72a"
+ },
+ "buddhir/audio/04_line1.mp3": {
+  "id": "1P8Wud3hYmJaqOI_Yd-GqvDbpUOX3NfFP",
+  "sha256": "3db94c20144d08814fea202f2b5a1ff88d55814ab306505d39d0ed9c4711ec15"
+ },
+ "buddhir/audio/05_line2.mp3": {
+  "id": "1hl4G5_YXDtxC9VOyKExTAt3ANdEzsiCH",
+  "sha256": "72887f302bcfc33b7e6156e0118209c929ebd6c7baea3957955d17e90e0c0dcb"
+ },
+ "buddhir/audio/06_line3.mp3": {
+  "id": "1KkTmIp_u6tJXI39EKKFxE9v_5wGOe_V6",
+  "sha256": "2ece0bbb0c825753909c04b4b59cc31b4f3928368a1de792049c19e4ae3a0a7b"
+ },
+ "buddhir/audio/08_together.mp3": {
+  "id": "1Lbn2Cow2vlOhgg46J1MrLWlaAuywTLnv",
+  "sha256": "040ba39e94c3eba441c7fd0dc697a4c05cbdc9ef47435bd959d9161fde9c01b9"
+ },
+ "buddhir/audio/10_sung.mp3": {
+  "id": "1WYIvmdILJtBXcGAF-XyKHS8jHICj9bbW",
+  "sha256": "72682263003a6255d291688de4bba0cbac06b361cd8a61e5178133b326e4aa00"
+ },
+ "buddhir/audio/07_line4.mp3": {
+  "id": "1hk2_zZW-YgFBMqAQR9CPd6ktJHYz3IDF",
+  "sha256": "5b68cfa6ec0c43910f928bfead65ac22fe9b69bba5d7f23a1fa7b1eb557de36e"
+ },
+ "buddhir/audio/09_jai.mp3": {
+  "id": "1Yl17snlQcN_jKxci2IlvQincQGbZAHTi",
+  "sha256": "8700846273def1d572f10b4167f79c053a70b852b68cefccae3adaff69f45868"
  }
 }
