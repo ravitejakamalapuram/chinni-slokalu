@@ -1,0 +1,1 @@
+window.TIMING={hook:5.64,starts:[5.64, 11.24, 16.84, 22.44, 28.04],outro:33.64,total:43.16};

@@ -1,0 +1,6 @@
+# QA report: Ayyappa reel
+A. Content: facts sourced in fact_sheet_and_hooks.md (Wikipedia pages, Kerala Tourism, thenewsminute); legend, Vavar, Azhutha and Karimala tagged "(traditional)" on screen. Women-entry issue, crowd numbers and the 2011 stampede left out. FLAG: Azhutha, Karimala route stages are from tradition and were not found in a fetched source; map positions of Azhutha, Karimala and Mahishi forest are approximate. Neelimala and the five Ayyappa temples were not used.
+B. Map: @svg-maps/india official boundary; hook still checked, J&K and Ladakh inside the outline. Mercator fit from the Jyotirlingas engine. Mini-map is a Kerala close-up with a whole-India inset. Pandalam and Pamba pins land in Kerala.
+C. Visuals: 9 place scenes, each own landscape and palette, contact sheet viewed, no console errors. Hand-drawn Ayyappa figure is simple (seated, crown, bell necklace); flag if it looks off.
+D. Audio: MMS Telugu, one take per clip (seed 7), peak -1.5 dB after mix. NOT verified by Whisper (it barely reads Telugu); pronunciation of Pandalam, Erumely, Azhutha, Karimala, Makaravilakku is UNVERIFIED, you judge by ear. Chant "Swamiye Saranam Ayyappa" is pitch-mapped TTS, soft, robotic.
+E. Delivery: 1080x1920, 30 fps, h264+aac, 67.2 s, faststart.

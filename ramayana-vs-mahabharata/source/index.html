@@ -1,0 +1,100 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:T;font-weight:400;src:url(fonts/noto-sans-telugu-telugu-400-normal.woff2)}
+@font-face{font-family:T;font-weight:700;src:url(fonts/noto-sans-telugu-telugu-700-normal.woff2)}
+html,body{margin:0;background:#000}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:T,sans-serif;color:#fff}
+.abs{position:absolute;left:0;width:1080px;text-align:center}
+.sc{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.tx{position:absolute;text-align:center;font-weight:700;text-shadow:0 4px 18px #000;line-height:1.3}
+.chip{position:absolute;left:0;width:1080px;text-align:center;top:1590px}
+.chip span{display:inline-block;background:rgba(255,200,80,.18);border:2px solid #ffc850;color:#ffd98a;border-radius:40px;padding:8px 30px;font-size:34px;font-weight:700}
+</style></head><body><div id="st">
+<svg id="bg" width="1080" height="1920" style="position:absolute;left:0;top:0"></svg>
+<div id="scs"></div></div>
+<script>
+const NS='http://www.w3.org/2000/svg';
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),eo=x=>1-Math.pow(1-cl(x),3),eb=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const P=(l,a,d)=>eo((l-a)/d),PB=(l,a,d)=>eb((l-a)/d);
+const GOLD='#ffb347',BLUE='#8fb4ff';
+// background
+const bg=document.getElementById('bg');
+bg.innerHTML=`<defs><linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0f02"/><stop offset="1" stop-color="#8a4210"/></linearGradient>
+<linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070b2c"/><stop offset="1" stop-color="#25348f"/></linearGradient></defs>
+<rect x="0" y="0" width="540" height="1920" fill="url(#gl)"/><rect x="540" y="0" width="540" height="1920" fill="url(#gr)"/>
+<rect id="dv" x="537" y="0" width="6" height="1920" fill="#fff" opacity=".5"/><g id="pt"></g>`;
+const pt=document.getElementById('pt');const PS=[];
+for(let i=0;i<40;i++){const c=document.createElementNS(NS,'circle');const s=(i*9301+49297)%233280/233280,s2=(i*7919+13)%1000/1000;c.setAttribute('r',2+s*4);c.setAttribute('fill',i%2?'#ffd98a':'#bcd0ff');pt.appendChild(c);PS.push([s,s2,c])}
+function bgUpd(t){PS.forEach(([s,s2,c],i)=>{const x=((s*1080+t*(8+s2*14))%1080),y=((s2*1920-t*(20+s*30))%1920+1920)%1920;c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('opacity',.15+.35*Math.abs(Math.sin(t*1.5+i)))})}
+const scs=document.getElementById('scs');
+function tx(sc,html,x,y,w,size,col,extra=''){const d=document.createElement('div');d.className='tx';d.style.cssText=`left:${x-w/2}px;top:${y}px;width:${w}px;font-size:${size}px;color:${col||'#fff'};${extra}`;d.innerHTML=html;sc.appendChild(d);return d}
+function svg(sc,inner,x=0,y=0,w=1080,h=1920){const s=document.createElementNS(NS,'svg');s.setAttribute('width',w);s.setAttribute('height',h);s.style.cssText=`position:absolute;left:${x}px;top:${y}px;overflow:visible`;s.innerHTML=inner;sc.appendChild(s);return s}
+function pop(el,k,dy=40){el.style.opacity=k;el.style.transform=`translateY(${(1-k)*dy}px)`}
+const SC=[];
+function mk(s,e,keepIn,keepOut){const d=document.createElement('div');d.className='sc';scs.appendChild(d);const o={s,e,d,keepIn,keepOut,u:()=>{}};SC.push(o);return o}
+function head(o,n,title){const b=tx(o.d,`నిజం ${n} / 5`,540,100,500,44,GOLD,'letter-spacing:2px');const h=tx(o.d,title,540,190,960,68);const a=tx(o.d,'రామాయణం',270,470,520,54,GOLD),c=tx(o.d,'మహాభారతం',810,470,520,54,BLUE);return [b,h,a,c]}
+function foot(o,cap,chip){const c=tx(o.d,cap,540,1470,980,46,'#fff');const ch=document.createElement('div');ch.className='chip';ch.innerHTML=`<span>${chip}</span>`;o.d.appendChild(ch);return [c,ch]}
+// ---------- HOOK 0-4.5
+{const o=mk(0,7.3,true,false);
+const t1=tx(o.d,'రామాయణం',540,430,1000,128,GOLD),vs=tx(o.d,'VS',540,610,300,96,'#fff'),t2=tx(o.d,'మహాభారతం',540,760,1000,128,BLUE);
+const t3=tx(o.d,'5 ఆశ్చర్యకరమైన నిజాలు',540,1380,980,66,'#fff'),t4=tx(o.d,'ఒక్కటైనా మీకు తెలుసా?',540,1490,980,46,'#ffd98a');
+const art=svg(o.d,`<g id="bow" transform="translate(270 1130)"><path d="M0 -190 Q150 0 0 190" fill="none" stroke="#ffb347" stroke-width="14" stroke-linecap="round"/><path id="str" d="M0 -190 L0 190" stroke="#fff" stroke-width="4"/><g id="arw"><rect x="-120" y="-4" width="220" height="8" fill="#e8c27a"/><path d="M100 -18 L150 0 L100 18Z" fill="#fff"/><path d="M-120 -4 l-26 -16 v14 h22z M-120 4 l-26 16 v-14 h22z" fill="#ff7a3a"/></g></g>
+<g id="whl" transform="translate(810 1130)"><circle r="150" fill="none" stroke="#8fb4ff" stroke-width="14"/><circle r="30" fill="#8fb4ff"/><g id="sp"></g><circle r="110" fill="none" stroke="#8fb4ff" stroke-width="4" opacity=".5"/></g>`);
+const sp=art.querySelector('#sp');for(let i=0;i<12;i++){const l=document.createElementNS(NS,'line');l.setAttribute('x1',0);l.setAttribute('y1',0);l.setAttribute('x2',0);l.setAttribute('y2',-148);l.setAttribute('stroke','#8fb4ff');l.setAttribute('stroke-width',8);l.setAttribute('transform',`rotate(${i*30})`);sp.appendChild(l)}
+o.u=l=>{pop(t1,1,0);pop(vs,PB(l,.2,.5));vs.style.transform=`scale(${.6+.4*PB(l,.2,.5)})`;pop(t2,P(l,.4,.5));pop(t3,P(l,1.3,.5));pop(t4,P(l,2,.5));
+const pull=Math.min(1,l/1.6),rel=l>2.6?cl((l-2.6)/.4):0;art.querySelector('#str').setAttribute('d',`M0 -190 L${-70*pull*(1-rel)} 0 L0 190`);art.querySelector('#arw').setAttribute('transform',`translate(${-70*pull*(1-rel)+rel*500} 0)`);art.querySelector('#arw').setAttribute('opacity',1-cl((l-3)/.8));
+art.querySelector('#whl').setAttribute('transform',`translate(810 1130) rotate(${l*90})`)}}
+// ---------- FACT 1 length
+{const o=mk(7.3,13.8,false,false);const hh=head(o,1,'మహాభారతం రామాయణం కంటే సుమారు 4 రెట్లు పెద్దది');
+const art=svg(o.d,`<rect id="b1" x="150" y="1400" width="240" height="0" rx="12" fill="#ffb347"/><rect id="b2" x="690" y="1400" width="240" height="0" rx="12" fill="#8fb4ff"/>`);
+const n1=tx(o.d,'~24,000',270,1000,500,70,GOLD),n2=tx(o.d,'1,00,000+',810,600,500,70,BLUE),lb=tx(o.d,'శ్లోకాలు (సుమారు)',540,1420,900,40,'#ffd98a');
+const f=foot(o,'మహాభారతం సుమారు 18 లక్షల పదాలు','సుమారు లెక్క · మూలం: Wikipedia');
+o.u=l=>{hh.forEach((e,i)=>pop(e,P(l,i*.12,.5)));const k=P(l,.8,1.6);const h1=290*k,h2=700*k;const b1=art.querySelector('#b1'),b2=art.querySelector('#b2');b1.setAttribute('height',h1);b1.setAttribute('y',1390-h1);b2.setAttribute('height',h2);b2.setAttribute('y',1390-h2);
+n1.style.top=(1390-h1-100)+'px';n2.style.top=(1390-h2-100)+'px';n1.style.opacity=k;n2.style.opacity=k;pop(lb,P(l,1.5,.5),0);f.forEach((e,i)=>pop(e,P(l,3+i*.2,.5)))}}
+// ---------- FACT 2 nested
+{const o=mk(13.8,20.3,false,false);const hh=head(o,2,'మహాభారతం లోపల రామాయణ కథ కూడా ఉంది!');
+hh[2].style.opacity=0;hh[3].style.opacity=0;hh[2].style.display='none';hh[3].style.display='none';
+const art=svg(o.d,`<g id="outer"><rect x="90" y="560" width="900" height="760" rx="36" fill="#1c2a7a" stroke="#8fb4ff" stroke-width="8"/></g><g id="inner"><rect x="240" y="800" width="600" height="320" rx="30" fill="#8a4210" stroke="#ffb347" stroke-width="8"/></g>`);
+const t1=tx(o.d,'మహాభారతం · వన పర్వం',540,620,860,52,BLUE),t2=tx(o.d,'రామోపాఖ్యానం',540,880,560,64,GOLD),t3=tx(o.d,'రాముడి కథ',540,990,560,44,'#fff');
+const f=foot(o,'వన పర్వంలో సుమారు 700 శ్లోకాల రామకథ','మూలం: Wikipedia (Ramopakhyana)');
+o.u=l=>{hh.slice(0,2).forEach((e,i)=>pop(e,P(l,i*.12,.5)));const a=P(l,.5,.6),b=PB(l,1.4,.7);art.querySelector('#outer').style.opacity=a;pop(t1,a,0);const inn=art.querySelector('#inner');inn.style.opacity=cl(b);inn.style.transformOrigin='540px 960px';inn.style.transform=`scale(${.4+.6*b})`;
+const g=1+.03*Math.sin(l*5);inn.style.transform=`scale(${(.4+.6*b)*(l>2.2?g:1)})`;pop(t2,cl(b),0);pop(t3,P(l,2,.5),0);f.forEach((e,i)=>pop(e,P(l,3+i*.2,.5)))}}
+// ---------- FACT 3 Hanuman & Bhima
+{const o=mk(20.3,27.3,false,false);const hh=head(o,3,'హనుమంతుడు మహాభారతంలో భీముడిని కలిశాడు!');hh[2].style.display='none';hh[3].style.display='none';
+const art=svg(o.d,`<path d="M0 1380 H1080" stroke="#3b2a12" stroke-width="40"/><g id="tail"><path id="tp" d="M820 1240 Q700 1330 540 1300 Q380 1270 250 1330" fill="none" stroke="#ffb347" stroke-width="26" stroke-linecap="round" stroke-dasharray="900" stroke-dashoffset="900"/></g>
+<g id="hn" transform="translate(850 1100)"><circle r="70" fill="#d98a3a"/><circle cx="-22" cy="-10" r="9" fill="#2a0f02"/><circle cx="22" cy="-10" r="9" fill="#2a0f02"/><path d="M-26 22 Q0 40 26 22" stroke="#2a0f02" stroke-width="6" fill="none"/><circle cx="-72" cy="-12" r="22" fill="#d98a3a"/><circle cx="72" cy="-12" r="22" fill="#d98a3a"/><rect x="-60" y="70" width="120" height="110" rx="40" fill="#d98a3a"/></g>
+<g id="bh" transform="translate(230 1100)"><circle r="62" fill="#e6b88a"/><path d="M-62 -10 Q0 -90 62 -10 Q0 -40 -62 -10Z" fill="#1a1020"/><circle cx="-20" cy="2" r="8" fill="#2a0f02"/><circle cx="20" cy="2" r="8" fill="#2a0f02"/><rect x="-62" y="62" width="124" height="120" rx="36" fill="#2c5db0"/><g id="mace" transform="translate(95 40) rotate(-20)"><rect x="-8" y="-20" width="16" height="170" rx="8" fill="#b9a36a"/><circle cy="-50" r="44" fill="#c9b27a"/></g></g>`);
+const t1=tx(o.d,'భీముడు',230,1290,300,40,'#fff'),t2=tx(o.d,'హనుమంతుడు',850,1290,340,40,'#fff');
+const f=foot(o,'భీముడు హనుమంతుడి తోకను కూడా కదపలేకపోయాడు','వన పర్వం (Vana Parva)');
+o.u=l=>{hh.slice(0,2).forEach((e,i)=>pop(e,P(l,i*.12,.5)));const k=P(l,.6,1.2);const tp=art.querySelector('#tp');tp.setAttribute('stroke-dashoffset',900*(1-k));
+const hn=art.querySelector('#hn'),bh=art.querySelector('#bh');hn.style.opacity=P(l,0,.4);bh.style.opacity=P(l,0,.4);
+const shake=l>2.4&&l<4.4?Math.sin(l*40)*(8):0;const lift=l>2.4&&l<4.4?-20:0;bh.setAttribute('transform',`translate(${230+shake} ${1100+(l>2.4&&l<4.4?-lift*0:0)}) `);
+art.querySelector('#mace').setAttribute('transform',`translate(95 40) rotate(${-20-(l>2.4?Math.sin(l*8)*25:0)})`);
+hn.setAttribute('transform',`translate(850 ${1100+Math.sin(l*3)*8})`);pop(t1,P(l,.4,.4),0);pop(t2,P(l,.4,.4),0);f.forEach((e,i)=>pop(e,P(l,3.5+i*.2,.5)))}}
+// ---------- FACT 4 structure
+{const o=mk(27.3,35.3,false,false);const hh=head(o,4,'7 కాండలు vs 18 పర్వాలు');
+const art=svg(o.d,'');const dots=[];const mkd=(x,y,r,c)=>{const e=document.createElementNS(NS,'circle');e.setAttribute('cx',x);e.setAttribute('cy',y);e.setAttribute('r',r);e.setAttribute('fill',c);art.appendChild(e);dots.push(e)};
+for(let i=0;i<7;i++)mkd(150+(i%3)*120,700+Math.floor(i/3)*130,46,GOLD);
+for(let i=0;i<18;i++)mkd(610+(i%4)*85,640+Math.floor(i/4)*100,34,BLUE);
+const n1=tx(o.d,'7',270,1150,300,160,GOLD),n2=tx(o.d,'18',810,1150,300,160,BLUE);const l1=tx(o.d,'కాండలు',270,1330,400,44,'#ffd98a'),l2=tx(o.d,'పర్వాలు',810,1330,400,44,'#c8d8ff');
+const f=foot(o,'భగవద్గీత ఉన్నది మహాభారతంలోనే!','భీష్మ పర్వం');
+o.u=l=>{hh.forEach((e,i)=>pop(e,P(l,i*.12,.5)));dots.forEach((e,i)=>{const k=i<7?PB(l,.5+i*.12,.4):PB(l,.5+i*.1,.4);e.style.transformOrigin=`${e.getAttribute('cx')}px ${e.getAttribute('cy')}px`;e.style.transform=`scale(${cl(k,0,1.2)})`});
+pop(n1,P(l,1.8,.5));pop(n2,P(l,2.4,.5));pop(l1,P(l,2,.5));pop(l2,P(l,2.6,.5));f.forEach((e,i)=>pop(e,P(l,3.6+i*.2,.5)))}}
+// ---------- FACT 5 authors
+{const o=mk(35.3,41.8,false,false);const hh=head(o,5,'రచయితలు: వాల్మీకి vs వ్యాసుడు');
+const art=svg(o.d,`<g id="q1" transform="translate(270 780)"><path d="M-50 120 Q-10 40 60 -120 Q40 0 -20 130Z" fill="#ffd98a"/><path d="M-50 120 L-70 150" stroke="#ffd98a" stroke-width="6"/></g><g id="q2" transform="translate(810 780)"><path d="M-50 120 Q-10 40 60 -120 Q40 0 -20 130Z" fill="#cfe0ff"/><path d="M-50 120 L-70 150" stroke="#cfe0ff" stroke-width="6"/></g>`);
+const a1=tx(o.d,'వాల్మీకి',270,980,480,60,'#fff'),a2=tx(o.d,'వ్యాసుడు',810,980,480,60,'#fff'),b1=tx(o.d,'ఆదికవి<br>రామాయణం = ఆదికావ్యం',270,1080,470,38,'#ffd98a'),b2=tx(o.d,'చెప్పగా వినాయకుడు రాశాడని సంప్రదాయం',810,1080,470,38,'#c8d8ff');
+const f=foot(o,'ఒకరు ఆదికవి, ఇంకొకరు మహర్షి వ్యాసుడు','సంప్రదాయం (traditional)');
+o.u=l=>{hh.forEach((e,i)=>pop(e,P(l,i*.12,.5)));const w=Math.sin(l*3)*6;art.querySelector('#q1').setAttribute('transform',`translate(270 ${780+w}) rotate(${Math.sin(l*2)*4})`);art.querySelector('#q2').setAttribute('transform',`translate(810 ${780-w}) rotate(${-Math.sin(l*2)*4})`);
+[a1,b1].forEach(e=>pop(e,P(l,.8,.5)));[a2,b2].forEach(e=>pop(e,P(l,1.6,.5)));f.forEach((e,i)=>pop(e,P(l,3.4+i*.2,.5)))}}
+// ---------- OUTRO 37-42
+{const o=mk(41.8,47.0,false,true);const t1=tx(o.d,'రామాయణం',540,430,1000,128,GOLD),vs=tx(o.d,'VS',540,610,300,96,'#fff'),t2=tx(o.d,'మహాభారతం',540,760,1000,128,BLUE);
+const c1=tx(o.d,'మీకు ఏది ఇష్టం?',540,1250,980,70,'#fff'),c2=tx(o.d,'కామెంట్ చేయండి · ఫాలో అవ్వండి',540,1380,980,48,'#ffd98a');
+o.u=l=>{pop(c1,P(l,.3,.5));pop(c2,P(l,.8,.5))}}
+window.DUR=47;
+function render(t,cover){if(cover)t=.5;bgUpd(t);document.getElementById('dv').setAttribute('opacity',.35+.3*Math.sin(t*3));
+SC.forEach(o=>{const l=t-o.s;let a=1;if(t<o.s||t>=o.e){a=0}else{const fi=o.keepIn?1:cl(l/.4),fo=o.keepOut?1:cl((o.e-t)/.4);a=Math.min(fi,fo)}
+o.d.style.opacity=a;o.d.style.display=a>0?'block':'none';if(a>0)o.u(l);});
+// cover keeps the hook's big text; ensure hook text visible at 0.5
+}
+window.ready=true;
+</script></body></html>
