@@ -1,0 +1,92 @@
+{
+ "id": "apadam",
+ "character": "rama",
+ "bg": "radial-gradient(circle at 50% 38%, #FFF0C2 0%, #FFB870 30%, #3F6FB5 64%, #172447 100%)",
+ "petal_color": "#FFD23F",
+ "title_top": "LET'S LEARN",
+ "title_main": "APADAMAPAHARTARAM!",
+ "title_te": "ఆపదామపహర్తారం",
+ "hero_label": "SRI RAMA",
+ "lines": [
+  {
+   "te": "ఆపదామపహర్తారం",
+   "tr": "Apadam Apahartaram",
+   "mean_te": "కష్టాలను తొలగించేవాడు",
+   "mean_en": "He takes away our troubles"
+  },
+  {
+   "te": "దాతారం సర్వసంపదామ్",
+   "tr": "Dataram Sarva Sampadam",
+   "mean_te": "మంచివన్నీ ఇచ్చేవాడు",
+   "mean_en": "He gives us all good things"
+  },
+  {
+   "te": "లోకాభిరామం శ్రీరామం",
+   "tr": "Lokabhiramam Shri Ramam",
+   "mean_te": "అందరూ ఇష్టపడే శ్రీరాముడు",
+   "mean_en": "Sri Rama, loved by all"
+  },
+  {
+   "te": "భూయో భూయో నమామ్యహమ్",
+   "tr": "Bhuyo Bhuyo Namamyaham",
+   "mean_te": "ఆయనకు మళ్ళీ మళ్ళీ నమస్కరిస్తాను",
+   "mean_en": "I bow to him again and again"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3"
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3"
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3"
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3"
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "జై శ్రీరామ్!",
+   "caption_en": "JAI SHRI RAM!"
+  }
+ ]
+}

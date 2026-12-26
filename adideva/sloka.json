@@ -1,0 +1,92 @@
+{
+ "id": "adideva",
+ "character": "surya",
+ "bg": "radial-gradient(circle at 50% 38%, #FFF1B8 0%, #FFB347 30%, #E4572E 62%, #2E2A5B 100%)",
+ "petal_color": "#FFD23F",
+ "title_top": "LET'S LEARN",
+ "title_main": "ADIDEVA NAMASTUBHYAM!",
+ "title_te": "ఆదిదేవ నమస్తుభ్యం",
+ "hero_label": "SURYA",
+ "lines": [
+  {
+   "te": "ఆదిదేవ నమస్తుభ్యం",
+   "tr": "Adideva Namastubhyam",
+   "mean_te": "ఓ ఆదిదేవా, నీకు నమస్కారం",
+   "mean_en": "First of the gods, I bow to you"
+  },
+  {
+   "te": "ప్రసీద మమ భాస్కర",
+   "tr": "Praseeda Mama Bhaskara",
+   "mean_te": "భాస్కరా, నా మీద దయ చూపు",
+   "mean_en": "Bhaskara, be kind to me"
+  },
+  {
+   "te": "దివాకర నమస్తుభ్యం",
+   "tr": "Divakara Namastubhyam",
+   "mean_te": "పగటిని తెచ్చే దేవా, నీకు నమస్కారం",
+   "mean_en": "Maker of the day, I bow to you"
+  },
+  {
+   "te": "ప్రభాకర నమోస్తుతే",
+   "tr": "Prabhakara Namostute",
+   "mean_te": "వెలుగునిచ్చే దేవా, నీకు వందనం",
+   "mean_en": "Giver of light, I bow to you"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3"
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3"
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3"
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3"
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "జై సూర్యదేవా!",
+   "caption_en": "JAI SURYA DEVA!"
+  }
+ ]
+}
