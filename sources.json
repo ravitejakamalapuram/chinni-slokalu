@@ -1808,5 +1808,205 @@
  "buddhir/audio/09_jai.mp3": {
   "id": "1Yl17snlQcN_jKxci2IlvQincQGbZAHTi",
   "sha256": "8700846273def1d572f10b4167f79c053a70b852b68cefccae3adaff69f45868"
+ },
+ "adideva/audio/01_intro.mp3": {
+  "id": "1BM2LwDHuUXM3J-KQ5RL6r_luwCmCLR6L",
+  "sha256": "80e162f12bb7210551cea6171dd0ce2f133bd9b05a40d78371262154203e5456",
+  "size": 184749
+ },
+ "adideva/audio/02_full.mp3": {
+  "id": "1DwTdzvkSC46-uVDysNPrM8ZLQFGWSWlK",
+  "sha256": "a0a5d032b19a5d1e6719c4b7d83684969a0cb24eca3c785333755c5886c33eb3",
+  "size": 231597
+ },
+ "adideva/audio/03_learn.mp3": {
+  "id": "1h4NGQcQG_ky21rPYhByzpyKX10iv5oWy",
+  "sha256": "e2691a9939d9635e9538b8131dfa6709121dc5fb604c97c4501601580d60b72a",
+  "size": 53037
+ },
+ "adideva/audio/04_line1.mp3": {
+  "id": "1PLc_IQEqMr97G9laKGpiy69tGmkRglZr",
+  "sha256": "5d36316a6f3cde1064f9e75ce29aa2931ec3bd26af32c123dba5330d4038043f",
+  "size": 123693
+ },
+ "adideva/audio/05_line2.mp3": {
+  "id": "1CtQXY9zqvNw4FIF9L4XRvLB5fWXRUkzo",
+  "sha256": "be3a0c3edf0b8d5ee3ef0745a2e57a193341c1a92a594f8e83bb0e01ea2e6c5d",
+  "size": 143661
+ },
+ "adideva/audio/06_line3.mp3": {
+  "id": "1CVfY4u8Ofj8Qre9CVlG4ZKBs6nMmBF5k",
+  "sha256": "ca9f114bbb1a845e409aefa0317e45d4c0d8b0ddf3ffe911d696f67005b584de",
+  "size": 185133
+ },
+ "adideva/audio/07_line4.mp3": {
+  "id": "14C6sfetHiMZ4Ioqx1ZTQNd6kKXqr9Btx",
+  "sha256": "1462e6bc8a00f7d1eada1cc601146c475db5f2d0e1a9150b974c24305b9fbdff",
+  "size": 175149
+ },
+ "adideva/audio/08_together.mp3": {
+  "id": "1uvnFAB118OE1XYJ71deVTZdLaTewvlUY",
+  "sha256": "040ba39e94c3eba441c7fd0dc697a4c05cbdc9ef47435bd959d9161fde9c01b9",
+  "size": 41901
+ },
+ "adideva/audio/09_jai.mp3": {
+  "id": "1n4aVoltC-X16ir-gqDq93TZ1-URY286B",
+  "sha256": "ef8fe1187d870afaaabb3c686b6318a081eac1e43164ef4f148e11a6326d5cd9",
+  "size": 128301
+ },
+ "adideva/audio/10_sung.mp3": {
+  "id": "1DciA20vmi1LSmQ1cvb2uzZK2YZuCkXwt",
+  "sha256": "7bfc8aac7da0faaa6ace6c83bc4eae85590d97c8672f665965c6ada28df05b7f",
+  "size": 1018989
+ },
+ "tulasi/audio/01_intro.mp3": {
+  "id": "1L_lmRxa-hagrQjzXTTafpHhqXgmIv7lw",
+  "sha256": "b8d137ed2bafb60fe26928dec16a3ec0c67be016526efbf4da41e4e42a758dd2",
+  "size": 168621
+ },
+ "tulasi/audio/02_full.mp3": {
+  "id": "1JDbDyow4Gw00i6od6j1Cm3elGj2wHX2e",
+  "sha256": "2ac68a270e3292ab9feac59171934f1ceb17fe7b8a6622c7b91c91f7fe100f14",
+  "size": 279213
+ },
+ "tulasi/audio/03_learn.mp3": {
+  "id": "1lBhtuAurHgdeHdCKCxD9IBeX_-TMeytE",
+  "sha256": "e2691a9939d9635e9538b8131dfa6709121dc5fb604c97c4501601580d60b72a",
+  "size": 53037
+ },
+ "tulasi/audio/04_line1.mp3": {
+  "id": "1HsiutCTSGr6fCe4OSRwLi0QUWl5KB6CF",
+  "sha256": "3e5084cbfd01decd91369d3f49daca3f0f6c8f2885390b3cfcd75b02accfc8d4",
+  "size": 151341
+ },
+ "tulasi/audio/05_line2.mp3": {
+  "id": "1VxHpJffAk5I8NYrDCM_RWyvfFG4eWE7A",
+  "sha256": "47574229b31f4c50e5011318a84afa57a195e32da152f00cfd415d8fb7930b9b",
+  "size": 139053
+ },
+ "tulasi/audio/06_line3.mp3": {
+  "id": "1URRdL8klQkXuoe71F5qEWsbpjonliog_",
+  "sha256": "edb8ba50ea88afe3dbd93a92b879baffea6c2dc2a7f107e9ca4d4ed137425aa2",
+  "size": 168621
+ },
+ "tulasi/audio/07_line4.mp3": {
+  "id": "1wHugGx13GWfnGBt6TR8TuVhd5OkN9KSY",
+  "sha256": "fe022295cb82e2d927b20edc0d6c36809f8145136cf33f73c1d2d76d150dfe76",
+  "size": 170541
+ },
+ "tulasi/audio/08_together.mp3": {
+  "id": "1T38qFdpsHFx8UPYY9W-ePysquPcOE2Se",
+  "sha256": "040ba39e94c3eba441c7fd0dc697a4c05cbdc9ef47435bd959d9161fde9c01b9",
+  "size": 41901
+ },
+ "tulasi/audio/09_jai.mp3": {
+  "id": "1wMwoRl2TktIXXoyfVUbi24hecs7fbaBz",
+  "sha256": "b6d1c8e06b682ff702d66d23eb4c25b38f7ec0b85f6eef5400c121dc0cb85e14",
+  "size": 140973
+ },
+ "tulasi/audio/10_sung.mp3": {
+  "id": "14Ny1nEA8qiyXj8kCFxsAxUB_4Iirowkk",
+  "sha256": "a24e87c4269bf71fdae6213550ab8014574d29f25e0c0ef5300bba5b6164f447",
+  "size": 1098322
+ },
+ "vidya/audio/01_intro.mp3": {
+  "id": "114ukcxnPQhg7mahqGBqzuOYncHhKRgdt",
+  "sha256": "1476959c6be978558bddca84dcf322efeaf8d0c874f40032c95c1e159db385a4",
+  "size": 166701
+ },
+ "vidya/audio/02_full.mp3": {
+  "id": "1i80noiSnO2XKquow11D7daVjp_uHBZKE",
+  "sha256": "e30496192ba98397dffc8776f88dd2c202f679e7d09363fda2513b3f5a230284",
+  "size": 369837
+ },
+ "vidya/audio/03_learn.mp3": {
+  "id": "17Tc_IEuc5xsfVt-yVo31a9076YKe26fF",
+  "sha256": "e2691a9939d9635e9538b8131dfa6709121dc5fb604c97c4501601580d60b72a",
+  "size": 53037
+ },
+ "vidya/audio/04_line1.mp3": {
+  "id": "1sMFt5PiiF7QxZRy39fRmJxPasCMt8ZH0",
+  "sha256": "d53edd79ad74394c6d41fdbb88938c85b933d565d09f5d88296404cc75d18073",
+  "size": 110253
+ },
+ "vidya/audio/05_line2.mp3": {
+  "id": "1GRHOfw3_O1G6IvvqE-EWT9UPgt3YYhEO",
+  "sha256": "4e1b4f8d904729db976d90afde528f973a99cf755a00cd1e839d7eac3ddf1270",
+  "size": 130989
+ },
+ "vidya/audio/06_line3.mp3": {
+  "id": "1geww1RamPgjOcFzI3GAyCwWIL9oWvJtH",
+  "sha256": "d186db4bd1faca078b45ef3cda15785dbcece28a9c94ffc18917acc8effd7c90",
+  "size": 117933
+ },
+ "vidya/audio/07_line4.mp3": {
+  "id": "1gK4y_np9GD7ap8T2iCVc_qb2VvTOnI8V",
+  "sha256": "bad12e93514547c81815f144d2bb4a7a592a9b7534753178bca2ad4700a91c6c",
+  "size": 137901
+ },
+ "vidya/audio/08_together.mp3": {
+  "id": "1mOePynjQEIon5w_sbI4WVh19c-DessFp",
+  "sha256": "040ba39e94c3eba441c7fd0dc697a4c05cbdc9ef47435bd959d9161fde9c01b9",
+  "size": 41901
+ },
+ "vidya/audio/09_jai.mp3": {
+  "id": "1a_9Mg3i4qWt3I2hH4n76PUDBAKiYMTbK",
+  "sha256": "791e23f820cf91e81897542c01141f79fe736daff7d5fb9989380ac29287d8b0",
+  "size": 126381
+ },
+ "vidya/audio/10_sung.mp3": {
+  "id": "1o0XbOA8nZ7uOOziovK0rTuDVjRchSCJm",
+  "sha256": "63503733b4cf21de0dd1103191a81946290ea59cfe1c5261881dbcf5ceb0e6e7",
+  "size": 1066797
+ },
+ "apadam/audio/01_intro.mp3": {
+  "id": "1wzOZd1aptMe9mgNf_jSWMTNh_aUTt_3C",
+  "sha256": "baf32ca2ca443e43e099c15f3935d489056d97b49a684ce0c2c56605f454284d",
+  "size": 172461
+ },
+ "apadam/audio/02_full.mp3": {
+  "id": "1UThi82IBW4P6tUvQpFQdMGyKrhwGZT_g",
+  "sha256": "cdfecaaa3265abdd836e3817ab4db0104ade30560a02068b0d6d671f9d721b2b",
+  "size": 274605
+ },
+ "apadam/audio/03_learn.mp3": {
+  "id": "1tyx-91MG0SanxRjIrDFu3NqL0vGnToen",
+  "sha256": "e2691a9939d9635e9538b8131dfa6709121dc5fb604c97c4501601580d60b72a",
+  "size": 53037
+ },
+ "apadam/audio/04_line1.mp3": {
+  "id": "1HEw24xhxle0tGE7yr7ETVjXxqx7NkDmd",
+  "sha256": "6292643846f4b111495626d62c6eb6d691536fdcde90195b570623b2b0f37846",
+  "size": 148269
+ },
+ "apadam/audio/05_line2.mp3": {
+  "id": "1Qg-OEFxlfaVYYTMSlRv8Z4oHhQ2W7kR-",
+  "sha256": "93c4a2d3f0dbc18e2799c0d01fca513e4b5451ff454162e7ab0a136cb746aef9",
+  "size": 109101
+ },
+ "apadam/audio/06_line3.mp3": {
+  "id": "13qswQaIJrN--cNcxMf5CfvAcY0GxTkO7",
+  "sha256": "201d99fbbc1d2bbfff0fa1f2bd4fa36046d15b94bd048836dc10baee09f28c07",
+  "size": 155949
+ },
+ "apadam/audio/07_line4.mp3": {
+  "id": "1L5xDDS7n7V-0KecnkxYT2GeFIp4MgheC",
+  "sha256": "0bbe85a5040d5edecf0db1ea61eb6820a650fd9b22a1c486a8bcaa250e29345f",
+  "size": 252333
+ },
+ "apadam/audio/08_together.mp3": {
+  "id": "1d2RQxwHWHaWZEvf_TQIyivvpb-2So7YK",
+  "sha256": "040ba39e94c3eba441c7fd0dc697a4c05cbdc9ef47435bd959d9161fde9c01b9",
+  "size": 41901
+ },
+ "apadam/audio/09_jai.mp3": {
+  "id": "1RhP_updYYBifwA1ldopaefH0oRSDwBsP",
+  "sha256": "3f7927b8feea913d39b86e401faaf28973d1f8cff11e9e22131a4da636788a75",
+  "size": 147501
+ },
+ "apadam/audio/10_sung.mp3": {
+  "id": "1jbo6s0wqVioQKdkTTsKKRry3ecR3-Ft3",
+  "sha256": "434573446310f2469904615d3f0977ee2a6b440894e29019b9684eef62c7a1e2",
+  "size": 1043757
  }
 }
