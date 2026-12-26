@@ -48,7 +48,7 @@
   .dot.on { background: #FFD23F; }
   .burst { left: 540px; top: 900px; width: 0; height: 0; }
   .burst svg { position: absolute; left: -40px; top: -40px; width: 80px; height: 80px; }
-  .full .row { font-size: 30px !important; line-height: 1.7; }
+  .full .row { position: absolute; left: 0; width: 100%; opacity: 0; font-size: 72px; line-height: 1.35; }
   .big .row { font-size: 70px !important; line-height: 1.25; }
   .big .tr { font-size: 40px !important; }
 </style>
@@ -150,18 +150,18 @@ D.segments.forEach((seg, si) => {
     tl.fromTo(sc.querySelector('.title'), { rotation: -2 }, { rotation: 2, duration: 0.8, ease: 'sine.inOut', repeat: Math.max(1, Math.floor((seg.span - 1) / 0.8)), yoyo: true }, t0 + 0.6);
   } else if (seg.type === 'full') {
     el('div', 'title abs', seg.caption_en, sc);
-    const p = el('div', 'panel full te abs', D.lines.map(l => `<span class="row">${words(l.te)}</span>`).join(''), sc);
+    const p = el('div', 'panel full te abs', D.lines.map(l => `<span class="row">${names(l.te)}</span>`).join(''), sc);
+    const rows = [...p.querySelectorAll('.row')];
     p.style.top = '1110px';
     if (true) {  // spoken and sung chants both show the scenes; a song may repeat the sloka
       // song may repeat the sloka: one scene per sung line, cycling through the scenes
       const o = t0 + seg.audio_offset, nw = D.lines.reduce((n, l) => n + l.te.split(' ').length, 0), passes = Math.max(1, Math.floor(seg.words.length / nw));
       const st = []; let k = 0;
       for (let p = 0; p < passes; p++) D.lines.forEach(l => { st.push(o + seg.words[k][0]); k += l.te.split(' ').length; });
-      st.forEach((s, i) => { const a = i ? s - 0.3 : t0, b = i < st.length - 1 ? st[i + 1] - 0.3 : t1; vis(i % D.lines.length, a, a + Math.min(2.2, (b - a) * 0.4), b, i === 0); });
+      st.forEach((s, i) => { const a = i ? s - 0.3 : t0, b = i < st.length - 1 ? st[i + 1] - 0.3 : t1; vis(i % D.lines.length, a, a + Math.min(2.2, (b - a) * 0.4), b, i === 0);
+        tl.set(rows, { opacity: 0 }, a); tl.set(rows[i % rows.length], { opacity: 1 }, a + 0.01); });
     } else hero('mid', t0);
     popIn(sc.querySelector('.title'), t0 + 0.05);
-    const rows = [...p.querySelectorAll('.row')];
-    rows.forEach((r, i) => popIn(r, t0 + 0.15 + i * 0.12));
     { const sp = [...p.querySelectorAll('.w')], n = sp.length;
       for (let q = 0; q * n < seg.words.length; q++) { const ws = seg.words.slice(q * n, q * n + n);
         if (q) tl.set(sp, { color: '#fff' }, t0 + seg.audio_offset + ws[0][0] - 0.4);
