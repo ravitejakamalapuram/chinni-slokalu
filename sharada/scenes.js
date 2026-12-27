@@ -52,13 +52,13 @@ const SC = (() => {
     tl.set('#s0d', { opacity: 0, y: 80 }, a); tl.to('#s0d', { opacity: 1, y: 0, duration: 0.9, ease: 'back.out(1.4)' }, r); pop(tl, 's0s', 4, r + 0.5);
     folded(tl, 's0k', r + 0.8); bow(tl, 's0k', r + 1.1);
   };
-  const s1 = scene(1, ['#9AD7F5', '#FFE9C9'], `${g('s1sun', sun('s1su', 250, 140, 0.9), 1)}${peaks}<rect y="440" width="${W}" height="100" fill="#fff" stroke="${O}" stroke-width="6"/>${at(520, 450, temple)}${g('s1n', `<rect width="${W}" height="${H}" fill="#10142F" opacity=".55"/>`, 1)}${g('s1l', tx('కాశ్మీరం', 800, 190, 58))}${sparks('s1s', [[440, 200], [610, 180], [520, 130], [700, 300]], 1.3)}`);
+  const s1 = scene(1, ['#9AD7F5', '#FFE9C9'], `${g('s1sun', sun('s1su', 250, 140, 0.9), 1)}${peaks}<rect y="440" width="${W}" height="100" fill="#fff" stroke="${O}" stroke-width="6"/>${at(520, 450, temple)}${g('s1n', `<rect width="${W}" height="${H}" fill="#10142F" opacity=".55"/>`, 1)}${g('s1l', tx('కాశ్మీరం', 800, 210, 58))}${sparks('s1s', [[440, 200], [610, 180], [520, 130], [700, 300]], 1.3)}`);
   const a1 = (tl, a, m, b, r) => {
     tl.set('#s1sun', { y: 250 }, a); tl.set('#s1n', { opacity: 1 }, a); tl.set('#s1l', { opacity: 0 }, a);
     tl.to('#s1sun', { y: 0, duration: 1.3, ease: 'sine.out' }, r); tl.to('#s1n', { opacity: 0, duration: 1.2 }, r + 0.2); show(tl, '#s1l', r + 1.0); pop(tl, 's1s', 4, r + 1.1);
   };
   const s2 = scene(2, ['#BDE6FF', '#FFF1C9'], `${floor2}${g('s2sun', sun('s2su', 500, 150, 0.7), 1)}${g('s2n', `<rect width="${W}" height="440" fill="#10142F" opacity=".65"/>`)}${at(300, 265, stand('s2k', { mood: 'sm' }))}${g('s2b', at(420, 400, ST.book()), 1)}${devi('s2m', 750, 225)}
-    ${[0, 1, 2].map(i => g('s2d' + i, tx(['సోమ', 'మంగళ', 'బుధ'][i], 300 + i * 200, 170, 48))).join('')}`);
+    ${[0, 1, 2].map(i => g('s2d' + i, tx(['సోమ', 'మంగళ', 'బుధ'][i], 300 + i * 200, 205, 48))).join('')}`);
   const a2 = (tl, a, m, b, r) => {
     tl.set('#s2n', { opacity: 0 }, a); tl.set([0, 1, 2].map(i => '#s2d' + i), { opacity: 0 }, a); tl.set('#s2sun', { x: 0, y: 0 }, a); folded(tl, 's2k', a + 0.3);
     const step = Math.max(0.7, Math.min(1.3, (b - a - 0.9) / 3));
@@ -67,7 +67,7 @@ const SC = (() => {
       tl.to('#s2sun', { y: 0, duration: step * 0.25 }, t + step * 0.75); tl.to('#s2n', { opacity: 0, duration: step * 0.25 }, t + step * 0.75); });
   };
   const s3 = scene(3, ['#FFE7B8', '#FFB36B'], `${floor2}${at(730, 440, lotus)}${devi('s3m', 730, 190)}${at(280, 265, stand('s3k', { mood: 'sd' }))}${g('s3b', at(620, 310, ST.book()), 1)}
-    ${['అ', 'ఆ', 'ఇ', 'ఈ'].map((c, i) => g('s3l' + i, tx(c, [220, 320, 420, 510][i], [250, 180, 220, 160][i], 84))).join('')}${sparks('s3s', [[150, 130], [470, 220], [860, 130], [600, 100]], 1.3)}`);
+    ${['అ', 'ఆ', 'ఇ', 'ఈ'].map((c, i) => g('s3l' + i, tx(c, [220, 320, 420, 510][i], [290, 235, 265, 225][i], 84))).join('')}${sparks('s3s', [[150, 130], [470, 220], [860, 130], [600, 100]], 1.3)}`);
   const a3 = (tl, a, m, b, r) => {
     tl.set('#s3b', { x: 0, y: 0, scale: 0.6, transformOrigin: '50% 50%' }, a); tl.set([0, 1, 2, 3].map(i => '#s3l' + i), { opacity: 0 }, a); face(tl, 's3k', 'sd', a); armsDown(tl, 's3k', a);
     tl.to('#s3b', { x: -270, y: 40, scale: 1.3, duration: 1.0, ease: 'sine.inOut' }, r); face(tl, 's3k', 'sm', r + 0.9); arms(tl, 's3k', 55, r + 0.5);
