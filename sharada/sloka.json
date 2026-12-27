@@ -1,0 +1,92 @@
+{
+ "id": "sharada",
+ "character": "saraswati",
+ "bg": "radial-gradient(circle at 50% 38%, #FFF7E0 0%, #FFD58A 30%, #7A6FD0 64%, #241F52 100%)",
+ "petal_color": "#FFF59D",
+ "title_top": "LET'S LEARN",
+ "title_main": "NAMASTE SHARADE!",
+ "title_te": "నమస్తే శారదే దేవి",
+ "hero_label": "SHARADA DEVI",
+ "lines": [
+  {
+   "te": "నమస్తే శారదే దేవి",
+   "tr": "Namaste Sharade Devi",
+   "mean_te": "శారదా దేవీ, నీకు నమస్కారం",
+   "mean_en": "Goddess Sharada, I bow to you"
+  },
+  {
+   "te": "కాశ్మీరపురవాసిని",
+   "tr": "Kashmira Pura Vasini",
+   "mean_te": "కాశ్మీరంలో ఉండే అమ్మా",
+   "mean_en": "You who live in Kashmir"
+  },
+  {
+   "te": "త్వామహం ప్రార్థయే నిత్యం",
+   "tr": "Tvam Aham Prarthaye Nityam",
+   "mean_te": "రోజూ నిన్ను వేడుకుంటాను",
+   "mean_en": "I pray to you every day"
+  },
+  {
+   "te": "విద్యాదానం చ దేహి మే",
+   "tr": "Vidya Danam Cha Dehi Me",
+   "mean_te": "నాకు చదువు అనే వరం ఇవ్వు",
+   "mean_en": "Please give me the gift of learning"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3"
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3"
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3"
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3"
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "జై శారదా మాతా!",
+   "caption_en": "JAI SHARADA MATA!"
+  }
+ ]
+}
