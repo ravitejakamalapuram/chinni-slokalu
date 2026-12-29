@@ -1,0 +1,170 @@
+{
+ "id": "vidya",
+ "character": "book",
+ "bg": "radial-gradient(circle at 50% 38%, #FFF4CC 0%, #FFC971 30%, #5B5FC7 64%, #1F1B4B 100%)",
+ "petal_color": "#FFD23F",
+ "title_top": "LET'S LEARN",
+ "title_main": "VIDYA DADATI VINAYAM!",
+ "title_te": "విద్యా దదాతి వినయం",
+ "hero_label": "VIDYA",
+ "lines": [
+  {
+   "te": "విద్యా దదాతి వినయం",
+   "tr": "Vidya Dadati Vinayam",
+   "mean_te": "చదువు వినయాన్ని ఇస్తుంది",
+   "mean_en": "Learning makes us humble"
+  },
+  {
+   "te": "వినయాద్యాతి పాత్రతామ్",
+   "tr": "Vinayad Yati Patratam",
+   "mean_te": "వినయం ఉంటే యోగ్యత వస్తుంది",
+   "mean_en": "A humble person becomes worthy"
+  },
+  {
+   "te": "పాత్రత్వాద్ధనమాప్నోతి",
+   "tr": "Patratvad Dhanam Apnoti",
+   "mean_te": "యోగ్యత ఉంటే ధనం వస్తుంది",
+   "mean_en": "The worthy earn wealth"
+  },
+  {
+   "te": "ధనాద్ధర్మం తతః సుఖమ్",
+   "tr": "Dhanad Dharmam Tatah Sukham",
+   "mean_te": "ధనంతో మంచి చేస్తే సుఖం కలుగుతుంది",
+   "mean_en": "Doing good with it brings happiness"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3"
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3"
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3"
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3"
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "శుభం!",
+   "caption_en": "WELL DONE!"
+  }
+ ],
+ "word_timings": {
+  "10_sung.mp3": [
+   [
+    0.3,
+    2.0
+   ],
+   [
+    2.15,
+    3.56
+   ],
+   [
+    3.68,
+    5.1
+   ],
+   [
+    10.49,
+    12.67
+   ],
+   [
+    12.86,
+    14.64
+   ],
+   [
+    20.71,
+    24.67
+   ],
+   [
+    30.01,
+    32.21
+   ],
+   [
+    32.4,
+    33.06
+   ],
+   [
+    33.12,
+    34.21
+   ]
+  ],
+  "02_full.mp3": [
+   [
+    1.15,
+    2.69
+   ],
+   [
+    2.82,
+    4.1
+   ],
+   [
+    4.21,
+    5.49
+   ],
+   [
+    6.73,
+    8.96
+   ],
+   [
+    9.16,
+    10.98
+   ],
+   [
+    12.07,
+    17.14
+   ],
+   [
+    17.98,
+    19.48
+   ],
+   [
+    19.61,
+    20.06
+   ],
+   [
+    20.1,
+    20.85
+   ]
+  ]
+ }
+}

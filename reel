@@ -44,6 +44,8 @@ def fetch(rid):
     got = 0
     for rel, f in sorted(src.items()):
         top = rel.split('/')[0]
+        if top == 'meaning':   # meaning reels' songs have no sloka-<dir> Inbox item
+            continue
         if dirs and top not in dirs:
             continue
         dst = os.path.join(ROOT, rel)

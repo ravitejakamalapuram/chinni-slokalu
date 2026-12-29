@@ -1,0 +1,144 @@
+{
+ "character": "ganesha",
+ "bg": "radial-gradient(circle at 50% 38%, #FFF7E0 0%, #FFD58A 34%, #D9662B 68%, #5A1E10 100%)",
+ "petal_color": "#FFF59D",
+ "title_main": "GAJANANAM!",
+ "title_te": "గజాననం భూతగణాది",
+ "hero_label": "SRI GANESHA",
+ "id": "gajananam",
+ "title_top": "LET'S LEARN",
+ "lines": [
+  {
+   "te": "గజాననం భూతగణాది సేవితం",
+   "tr": "Gajananam Bhutaganadi Sevitam",
+   "mean_te": "ఏనుగు ముఖం గల స్వామికి గణాలు సేవ చేస్తాయి",
+   "mean_en": "The elephant-faced Lord, served by his ganas"
+  },
+  {
+   "te": "కపిత్థ జంబూ ఫలసార భక్షితం",
+   "tr": "Kapittha Jambu Phalasara Bhakshitam",
+   "mean_te": "వెలగ, నేరేడు పండ్లు ఇష్టంగా తింటాడు",
+   "mean_en": "He happily eats wood apple and jamun fruits"
+  },
+  {
+   "te": "ఉమాసుతం శోకవినాశకారణం",
+   "tr": "Umasutam Shokavinasha Karanam",
+   "mean_te": "పార్వతి కొడుకు, బాధలు పోగొడతాడు",
+   "mean_en": "Uma's son, who takes away sadness"
+  },
+  {
+   "te": "నమామి విఘ్నేశ్వర పాదపంకజం",
+   "tr": "Namami Vighneshwara Padapankajam",
+   "mean_te": "అడ్డంకులు తీసే స్వామి పాదాలకు నమస్కారం",
+   "mean_en": "I bow at the lotus feet of the remover of obstacles"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3"
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3"
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3"
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3"
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "జై గణేశా!",
+   "caption_en": "JAI GANESHA!"
+  }
+ ],
+ "word_timings": {
+  "10_sung.mp3": [
+   [
+    1.2,
+    5.4
+   ],
+   [
+    5.4,
+    9.1
+   ],
+   [
+    9.1,
+    11.7
+   ],
+   [
+    11.7,
+    14.0
+   ],
+   [
+    14.0,
+    15.5
+   ],
+   [
+    15.5,
+    18.5
+   ],
+   [
+    18.5,
+    21.4
+   ],
+   [
+    21.4,
+    24.6
+   ],
+   [
+    24.6,
+    30.9
+   ],
+   [
+    30.9,
+    34.0
+   ],
+   [
+    34.0,
+    37.7
+   ],
+   [
+    37.7,
+    42.3
+   ]
+  ]
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "id": "tulasi",
+ "character": "tulasi",
+ "bg": "radial-gradient(circle at 50% 38%, #EAF7C8 0%, #9CD08F 30%, #2F7D5B 64%, #123524 100%)",
+ "petal_color": "#FFF59D",
+ "title_top": "LET'S LEARN",
+ "title_main": "TULASI NAMASKARAM!",
+ "title_te": "తులసి నమస్కార శ్లోకం",
+ "hero_label": "TULASI",
+ "lines": [
+  {
+   "te": "యన్మూలే సర్వతీర్థాని",
+   "tr": "Yanmoole Sarva Teerthani",
+   "mean_te": "వేళ్ళ దగ్గర పుణ్య నదులన్నీ ఉంటాయి",
+   "mean_en": "All holy waters are at your roots"
+  },
+  {
+   "te": "యన్మధ్యే సర్వదేవతాః",
+   "tr": "Yanmadhye Sarva Devatah",
+   "mean_te": "మధ్యలో దేవతలందరూ ఉంటారు",
+   "mean_en": "All the gods are in your middle"
+  },
+  {
+   "te": "యదగ్రే సర్వవేదాశ్చ",
+   "tr": "Yadagre Sarva Vedashcha",
+   "mean_te": "పై కొనలో వేదాలన్నీ ఉంటాయి",
+   "mean_en": "All the Vedas are at your top"
+  },
+  {
+   "te": "తులసి త్వాం నమామ్యహం",
+   "tr": "Tulasi Tvam Namamyaham",
+   "mean_te": "ఓ తులసీ, నీకు నేను నమస్కరిస్తున్నాను",
+   "mean_en": "O Tulasi, I bow to you"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3"
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3"
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3"
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3"
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "జై తులసి మాతా!",
+   "caption_en": "JAI TULASI MATA!"
+  }
+ ],
+ "word_timings": {
+  "10_sung.mp3": [
+   [
+    0.28,
+    1.74
+   ],
+   [
+    1.87,
+    4.37
+   ],
+   [
+    9.88,
+    11.64
+   ],
+   [
+    11.8,
+    14.0
+   ],
+   [
+    20.6,
+    22.01
+   ],
+   [
+    22.13,
+    24.72
+   ],
+   [
+    30.33,
+    31.43
+   ],
+   [
+    31.52,
+    32.62
+   ],
+   [
+    32.71,
+    34.47
+   ]
+  ],
+  "02_full.mp3": [
+   [
+    0.27,
+    1.64
+   ],
+   [
+    1.76,
+    4.11
+   ],
+   [
+    4.8,
+    6.47
+   ],
+   [
+    6.62,
+    8.7
+   ],
+   [
+    9.38,
+    10.53
+   ],
+   [
+    10.63,
+    12.73
+   ],
+   [
+    13.44,
+    14.46
+   ],
+   [
+    14.55,
+    15.56
+   ],
+   [
+    15.65,
+    17.28
+   ]
+  ]
+ }
+}
