@@ -2213,5 +2213,55 @@
   "id": "1qF6-4KdtzlOWvQF2ReSxnH15j6T2X3Ug",
   "sha256": "ec3c0e56630c9db7f4efc32a34d47e590d43207c35435e6ced60ece2753c0844",
   "size": 821437
+ },
+ "mangalam/audio/01_intro.mp3": {
+  "id": "1OdG5aZ5J5XymP8363ADb1xDdiOZNZGdH",
+  "sha256": "3f9d8559f8c7bde65f9163717b7758699b93a22857be0a6dc9aef44a71eabcf1",
+  "size": 169389
+ },
+ "mangalam/audio/02_full.mp3": {
+  "id": "1ElpcJGzc-uvzmsj_AYVYbryPNN-grPsr",
+  "sha256": "fee73c081e47f2840b2570cbd9cfeb77c963f59c3a6339ab66f647eac7b7981a",
+  "size": 260781
+ },
+ "mangalam/audio/03_learn.mp3": {
+  "id": "1My7kNWmE6aEB-DFFn_MzB0oKwirLEROz",
+  "sha256": "542b99241dc8e8189b9af198d796db4b827c05912ebde272876fbff0e3904d0c",
+  "size": 52269
+ },
+ "mangalam/audio/04_line1.mp3": {
+  "id": "1hxHLhP-_6BJPHdvP4e2V2b7rKp3S8acj",
+  "sha256": "3000d47f968fab2692e8d6fb7449fffc930f4b9cfc5089739b386dbbcafac048",
+  "size": 154029
+ },
+ "mangalam/audio/05_line2.mp3": {
+  "id": "1XieBYg_dQo_-5rLvRhIDth4GGKB9qsvW",
+  "sha256": "0d55b88cbc5bfc35f7fb109f7f69676ee70af76dd48e7a4ebdaa10507efd0c00",
+  "size": 159021
+ },
+ "mangalam/audio/06_line3.mp3": {
+  "id": "1YXSOlj1yMQZO70nAlQvgQukjOlGAPqbH",
+  "sha256": "1f0938d90a8a24ac002d353ca9e3f267cb6db85edb58aef24f1e5e6179b391e7",
+  "size": 155181
+ },
+ "mangalam/audio/07_line4.mp3": {
+  "id": "1kXleFFnThdz61_OoVN7-O6aY5JN5Cejt",
+  "sha256": "025180388451d85e86159028cabba617e90b9e2fa3f6905f82f671d0ee50c7b7",
+  "size": 144813
+ },
+ "mangalam/audio/08_together.mp3": {
+  "id": "151zPeCkFrzeT2Sf2Zm_kcO4TljLAS0Gh",
+  "sha256": "a477402ec5b898ad9611466bd240cc55fdd6403ceac8292feae072827b262bf0",
+  "size": 47661
+ },
+ "mangalam/audio/09_jai.mp3": {
+  "id": "1o4CAr-_IvXrXUNaygt4-zjrwak402Hco",
+  "sha256": "e538a4059411ce18907c435b7ec41939bfbb12fb1913961937ee3ff02312add3",
+  "size": 169773
+ },
+ "mangalam/audio/10_sung.mp3": {
+  "id": "162ItQx2xSEfLwxzaGyIKXdqjENntEN8Y",
+  "sha256": "e0afef8d78ec9ea79340e6ed556f243792279fa515af7d0f058f3c92475e0856",
+  "size": 741503
  }
 }

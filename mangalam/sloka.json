@@ -1,0 +1,132 @@
+{
+ "character": "krishna",
+ "bg": "radial-gradient(circle at 50% 38%, #FFF7E0 0%, #FFD58A 30%, #3D6AB8 68%, #14204A 100%)",
+ "petal_color": "#FFE27A",
+ "title_main": "MANGALAM!",
+ "title_te": "మంగళం భగవాన్ విష్ణుః",
+ "hero_label": "SRI HARI",
+ "id": "mangalam",
+ "title_top": "LET'S LEARN",
+ "lines": [
+  {
+   "te": "మంగళం భగవాన్ విష్ణుః",
+   "tr": "Mangalam Bhagavan Vishnuh",
+   "mean_te": "విష్ణుమూర్తి అంటేనే శుభం",
+   "mean_en": "Lord Vishnu is goodness itself"
+  },
+  {
+   "te": "మంగళం గరుడధ్వజః",
+   "tr": "Mangalam Garudadhwajah",
+   "mean_te": "గరుడుని జెండా ఉన్న స్వామి శుభాలు ఇస్తాడు",
+   "mean_en": "He whose flag carries Garuda brings good things"
+  },
+  {
+   "te": "మంగళం పుండరీకాక్షః",
+   "tr": "Mangalam Pundarikakshah",
+   "mean_te": "తామరపువ్వు లాంటి కళ్ళ స్వామి శుభాలు ఇస్తాడు",
+   "mean_en": "The lotus-eyed Lord brings good things"
+  },
+  {
+   "te": "మంగళాయతనో హరిః",
+   "tr": "Mangalayatano Harih",
+   "mean_te": "హరి అన్ని శుభాలకు నిలయం",
+   "mean_en": "Hari is the home of everything good"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3"
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3"
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3"
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3"
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "ఓం నమో నారాయణాయ!",
+   "caption_en": "OM NAMO NARAYANAYA!"
+  }
+ ],
+ "word_timings": {
+  "10_sung.mp3": [
+   [
+    0.5,
+    1.8
+   ],
+   [
+    1.8,
+    3.4
+   ],
+   [
+    3.4,
+    5.2
+   ],
+   [
+    8.8,
+    10.7
+   ],
+   [
+    10.7,
+    14.2
+   ],
+   [
+    18.2,
+    19.8
+   ],
+   [
+    19.8,
+    23.6
+   ],
+   [
+    27.5,
+    31.7
+   ],
+   [
+    31.7,
+    33.5
+   ]
+  ]
+ }
+}
