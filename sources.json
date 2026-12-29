@@ -2163,5 +2163,55 @@
   "id": "1CZzQMX5PWCHRhFq9cRhsWthol9Zz5vbh",
   "sha256": "2a564e30458d5cae737c0bb766362d5ec9c4dadc2d12e1bc9d7d23d276bfe8e5",
   "size": 1034056
+ },
+ "lingashtakam/audio/01_intro.mp3": {
+  "id": "1DrjQPTcUIMEP52lK_OwlcS6UDyTneT95",
+  "sha256": "029c6b58ba7087899d974c96b279ad18ff7c98453929b36dc74894c550a78047",
+  "size": 228141
+ },
+ "lingashtakam/audio/02_full.mp3": {
+  "id": "1LclMgYmkE-33YFLHH0WffMLBC9TJD-00",
+  "sha256": "6953b3054148c8db335bac10ae9d6d2e36edd44db9547f2429b442a4b20b1c7b",
+  "size": 352557
+ },
+ "lingashtakam/audio/03_learn.mp3": {
+  "id": "1FXZG09FK4bT1pp6uQ_O6RjA_5gOIPiuz",
+  "sha256": "c20756c23c04a0fe20ac1a8da92427b42184ab6c4caf4102afbb432ead612308",
+  "size": 46509
+ },
+ "lingashtakam/audio/04_line1.mp3": {
+  "id": "1hB_ef96ostjRZZDmkSnHxrrEhH754hq5",
+  "sha256": "0722e23301572893528bce2e43a29d2390f0d287adb104ed53f4db44610aab73",
+  "size": 202029
+ },
+ "lingashtakam/audio/05_line2.mp3": {
+  "id": "1g5PIUBmsvbGK4RaLyhjJaoEbP4VQFtdD",
+  "sha256": "1b8fe67333b2e3a6c11286d1710b1c464145240600f0379b6c72c26427409d87",
+  "size": 230061
+ },
+ "lingashtakam/audio/06_line3.mp3": {
+  "id": "1FUU1N9SoFxG2uJwlJRrWGZ2bpmAjB6QL",
+  "sha256": "5663ac80aa93e007327e0ae694b53c6e438dbf4e80b4d22389641320b0dd2f87",
+  "size": 321069
+ },
+ "lingashtakam/audio/07_line4.mp3": {
+  "id": "1_yTHZ14WJmjpM_1RVVq8lZebdLN2L3Uq",
+  "sha256": "25332d105b89d97ab83b67e59cc5026cf323809d1ebe66d21d9f7d389a201916",
+  "size": 226221
+ },
+ "lingashtakam/audio/08_together.mp3": {
+  "id": "1MfscuSgJKBBrQa1DeHWhsr-5EERWgNmA",
+  "sha256": "d3f80217a1100922c8fb6bff13fa3228e74372dbd5b8c0d6360cf1ba01b70719",
+  "size": 47661
+ },
+ "lingashtakam/audio/09_jai.mp3": {
+  "id": "1k8aJLRFd5Hc08r-y8mxGly83-CSaZQlL",
+  "sha256": "a706e80e5f66abc68a45294bb36fa3e24b1c2ae2c1f6456f1a7c7d7eb8dfbac1",
+  "size": 117549
+ },
+ "lingashtakam/audio/10_sung.mp3": {
+  "id": "1qF6-4KdtzlOWvQF2ReSxnH15j6T2X3Ug",
+  "sha256": "ec3c0e56630c9db7f4efc32a34d47e590d43207c35435e6ced60ece2753c0844",
+  "size": 821437
  }
 }

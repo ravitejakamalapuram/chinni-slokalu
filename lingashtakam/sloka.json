@@ -1,0 +1,160 @@
+{
+ "character": "shiva",
+ "bg": "radial-gradient(circle at 50% 38%, #EAF6FF 0%, #9CC9F0 34%, #3D5AA8 68%, #141C4A 100%)",
+ "petal_color": "#FFFFFF",
+ "title_main": "LINGASHTAKAM!",
+ "title_te": "బ్రహ్మమురారి సురార్చిత",
+ "hero_label": "SADA SHIVA",
+ "id": "lingashtakam",
+ "title_top": "LET'S LEARN",
+ "lines": [
+  {
+   "te": "బ్రహ్మమురారి సురార్చిత లింగం",
+   "tr": "Brahma Murari Surarchita Lingam",
+   "mean_te": "బ్రహ్మ, విష్ణువు, దేవతలు పూజించే లింగం",
+   "mean_en": "The Lingam that Brahma, Vishnu and the gods worship"
+  },
+  {
+   "te": "నిర్మల భాసిత శోభిత లింగం",
+   "tr": "Nirmala Bhasita Shobhita Lingam",
+   "mean_te": "మచ్చలేని, మెరిసే అందమైన లింగం",
+   "mean_en": "The spotless, shining, beautiful Lingam"
+  },
+  {
+   "te": "జన్మజ దుఃఖ వినాశక లింగం",
+   "tr": "Janmaja Duhkha Vinashaka Lingam",
+   "mean_te": "పుట్టుకతో వచ్చే బాధలు పోగొట్టే లింగం",
+   "mean_en": "The Lingam that takes away the sorrows we are born with"
+  },
+  {
+   "te": "తత్ ప్రణమామి సదా శివ లింగం",
+   "tr": "Tat Pranamami Sada Shiva Lingam",
+   "mean_te": "ఆ సదాశివ లింగానికి ఎప్పుడూ నమస్కారం",
+   "mean_en": "I always bow to that Sadashiva Lingam"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3"
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3"
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3"
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3"
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "హర హర మహాదేవ!",
+   "caption_en": "HARA HARA MAHADEVA!"
+  }
+ ],
+ "word_timings": {
+  "10_sung.mp3": [
+   [
+    0.2,
+    2.1
+   ],
+   [
+    2.1,
+    3.6
+   ],
+   [
+    3.6,
+    4.4
+   ],
+   [
+    4.4,
+    5.8
+   ],
+   [
+    5.8,
+    7.0
+   ],
+   [
+    7.0,
+    8.1
+   ],
+   [
+    8.1,
+    9.3
+   ],
+   [
+    9.3,
+    10.5
+   ],
+   [
+    10.5,
+    11.5
+   ],
+   [
+    11.5,
+    12.9
+   ],
+   [
+    12.9,
+    14.1
+   ],
+   [
+    14.1,
+    14.8
+   ],
+   [
+    14.8,
+    16.7
+   ],
+   [
+    16.7,
+    17.4
+   ],
+   [
+    17.4,
+    18.1
+   ],
+   [
+    18.1,
+    19.3
+   ]
+  ]
+ }
+}
