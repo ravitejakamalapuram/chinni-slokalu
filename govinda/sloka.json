@@ -1,0 +1,93 @@
+{
+ "character": "krishna",
+ "bg": "radial-gradient(circle at 50% 38%, #FFF7E0 0%, #9FE3D0 32%, #2E6FA8 68%, #14204A 100%)",
+ "petal_color": "#FFE27A",
+ "title_main": "KRISHNA GOVINDA!",
+ "title_te": "శ్రీ కృష్ణ గోవింద",
+ "hero_label": "SRI KRISHNA",
+ "id": "govinda",
+ "title_top": "LET'S LEARN",
+ "lines": [
+  {
+   "te": "శ్రీ కృష్ణ గోవింద",
+   "tr": "Sri Krishna Govinda",
+   "mean_te": "ఆవులను కాపాడే కృష్ణుడు, గోవిందుడు",
+   "mean_en": "Krishna, Govinda who looks after the cows"
+  },
+  {
+   "te": "హరే మురారే",
+   "tr": "Hare Murare",
+   "mean_te": "కష్టాలు తీసే హరి, ముర అనే రాక్షసుడిని ఓడించినవాడు",
+   "mean_en": "Hari who takes away troubles, who defeated the demon Mura"
+  },
+  {
+   "te": "హే నాథ నారాయణ",
+   "tr": "He Natha Narayana",
+   "mean_te": "ఓ స్వామీ, నారాయణా",
+   "mean_en": "O Lord Narayana"
+  },
+  {
+   "te": "వాసుదేవ",
+   "tr": "Vasudeva",
+   "mean_te": "వసుదేవుని కొడుకు వాసుదేవుడు",
+   "mean_en": "Son of Vasudeva"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3"
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3"
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3"
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3"
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "జై శ్రీ కృష్ణ!",
+   "caption_en": "JAI SRI KRISHNA!"
+  }
+ ],
+ "word_timings": {}
+}
