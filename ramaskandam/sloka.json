@@ -1,0 +1,92 @@
+{
+ "character": "rama",
+ "bg": "radial-gradient(circle at 50% 38%, #E8E4FF 0%, #9C8CE0 30%, #2E3478 68%, #0E1030 100%)",
+ "petal_color": "#FFE9A8",
+ "title_main": "GOOD NIGHT!",
+ "title_te": "రామం స్కందం హనూమంతం",
+ "hero_label": "BEDTIME",
+ "id": "ramaskandam",
+ "title_top": "LET'S LEARN",
+ "lines": [
+  {
+   "te": "రామం స్కందం హనూమంతం",
+   "tr": "Ramam Skandam Hanumantam",
+   "mean_te": "రాముడిని, కుమారస్వామిని, హనుమంతుడిని తలచుకో",
+   "mean_en": "Remember Rama, Skanda and Hanuman"
+  },
+  {
+   "te": "వైనతేయం వృకోదరం",
+   "tr": "Vainateyam Vrikodaram",
+   "mean_te": "గరుత్మంతుడిని, భీముడిని కూడా తలచుకో",
+   "mean_en": "And Garuda and Bhima too"
+  },
+  {
+   "te": "శయనే యః స్మరేన్నిత్యం",
+   "tr": "Shayane Yah Smarennityam",
+   "mean_te": "పడుకునే ముందు రోజూ తలచుకుంటే",
+   "mean_en": "Whoever remembers them daily at bedtime"
+  },
+  {
+   "te": "దుఃస్వప్నస్తస్య నశ్యతి",
+   "tr": "Duhswapnastasya Nashyati",
+   "mean_te": "చెడ్డ కలలు పారిపోతాయి",
+   "mean_en": "Their bad dreams go away"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3"
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3"
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3"
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3"
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "జై శ్రీ రామ్!",
+   "caption_en": "JAI SHRI RAM!"
+  }
+ ]
+}

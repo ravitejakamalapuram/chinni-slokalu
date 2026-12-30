@@ -1,0 +1,92 @@
+{
+ "character": "krishna",
+ "bg": "radial-gradient(circle at 50% 38%, #FFF7E0 0%, #FFD58A 30%, #2F8F7A 68%, #0C2E36 100%)",
+ "petal_color": "#FFE27A",
+ "title_main": "KRISHNA!",
+ "title_te": "కస్తూరీతిలకం",
+ "hero_label": "GOPALA",
+ "id": "kasturi-tilakam",
+ "title_top": "LET'S LEARN",
+ "lines": [
+  {
+   "te": "కస్తూరీతిలకం లలాటఫలకే వక్షఃస్థలే కౌస్తుభం",
+   "tr": "Kasturi Tilakam Lalataphalake Vakshasthale Kaustubham",
+   "mean_te": "నుదుట కస్తూరి బొట్టు, గుండెపై కౌస్తుభ మణి",
+   "mean_en": "A musk tilak on his forehead, the Kaustubha gem on his chest"
+  },
+  {
+   "te": "నాసాగ్రే నవమౌక్తికం కరతలే వేణుం కరే కంకణమ్",
+   "tr": "Nasagre Navamauktikam Karatale Venum Kare Kankanam",
+   "mean_te": "ముక్కున ముత్యం, చేతిలో మురళి, కంకణం",
+   "mean_en": "A pearl on his nose, a flute in his hand, a bangle on his wrist"
+  },
+  {
+   "te": "సర్వాంగే హరిచందనం చ కలయన్ కంఠే చ ముక్తావళిం",
+   "tr": "Sarvange Harichandanam Cha Kalayan Kanthe Cha Muktavalim",
+   "mean_te": "ఒంటినిండా గంధం, మెడలో ముత్యాల హారం",
+   "mean_en": "Sandal paste all over, a string of pearls on his neck"
+  },
+  {
+   "te": "గోపస్త్రీపరివేష్టితో విజయతే గోపాలచూడామణిః",
+   "tr": "Gopastri Pariveshtito Vijayate Gopalachudamanih",
+   "mean_te": "గోపికల మధ్య మెరిసే గోపాలుడికి జయం",
+   "mean_en": "Victory to the jewel of cowherds, circled by the gopis"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3"
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3"
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3"
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3"
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "జై శ్రీ కృష్ణ!",
+   "caption_en": "JAI SHRI KRISHNA!"
+  }
+ ]
+}

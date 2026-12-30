@@ -1,0 +1,92 @@
+{
+ "character": "vishnu",
+ "bg": "radial-gradient(circle at 50% 38%, #FFF7E0 0%, #FFCF70 30%, #A8431F 68%, #3A1208 100%)",
+ "petal_color": "#FFE27A",
+ "title_main": "GOVINDA!",
+ "title_te": "శ్రియః కాంతాయ",
+ "hero_label": "SRINIVASA",
+ "id": "sriyah-kantaya",
+ "title_top": "LET'S LEARN",
+ "lines": [
+  {
+   "te": "శ్రియః కాంతాయ",
+   "tr": "Sriyah Kantaya",
+   "mean_te": "లక్ష్మీదేవికి ఇష్టమైన స్వామికి",
+   "mean_en": "To the beloved of Goddess Lakshmi"
+  },
+  {
+   "te": "కళ్యాణనిధయే నిధయేఽర్థినామ్",
+   "tr": "Kalyana Nidhaye Nidhaye Arthinam",
+   "mean_te": "శుభాల గని, అడిగినవారికి పెన్నిధి",
+   "mean_en": "A treasure of goodness for all who ask"
+  },
+  {
+   "te": "శ్రీవేంకటనివాసాయ",
+   "tr": "Sri Venkata Nivasaya",
+   "mean_te": "ఏడుకొండల మీద ఉండే స్వామికి",
+   "mean_en": "To the Lord who lives on the Venkata hill"
+  },
+  {
+   "te": "శ్రీనివాసాయ మంగళమ్",
+   "tr": "Srinivasaya Mangalam",
+   "mean_te": "శ్రీనివాసుడికి మంగళం",
+   "mean_en": "Auspiciousness to Srinivasa"
+  }
+ ],
+ "segments": [
+  {
+   "type": "intro",
+   "audio": "01_intro.mp3"
+  },
+  {
+   "type": "full",
+   "audio": "02_full.mp3",
+   "caption": "ముందు వినండి",
+   "caption_en": "LISTEN FIRST"
+  },
+  {
+   "type": "learn",
+   "audio": "03_learn.mp3",
+   "caption": "ఒక్కో వరుస నేర్చుకుందాం",
+   "caption_en": "LINE BY LINE"
+  },
+  {
+   "type": "line",
+   "line": 0,
+   "audio": "04_line1.mp3"
+  },
+  {
+   "type": "line",
+   "line": 1,
+   "audio": "05_line2.mp3"
+  },
+  {
+   "type": "line",
+   "line": 2,
+   "audio": "06_line3.mp3"
+  },
+  {
+   "type": "line",
+   "line": 3,
+   "audio": "07_line4.mp3"
+  },
+  {
+   "type": "learn",
+   "audio": "08_together.mp3",
+   "caption": "నాతో కలిసి చెప్పండి!",
+   "caption_en": "SAY IT WITH ME!"
+  },
+  {
+   "type": "full",
+   "audio": "10_sung.mp3",
+   "caption": "పాడుకుందాం!",
+   "caption_en": "SING ALONG!"
+  },
+  {
+   "type": "outro",
+   "audio": "09_jai.mp3",
+   "caption": "గోవిందా! గోవిందా!",
+   "caption_en": "GOVINDA! GOVINDA!"
+  }
+ ]
+}
